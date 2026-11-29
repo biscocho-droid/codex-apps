@@ -6,6 +6,7 @@ GitHub Pages branch for personal Codex web apps.
 
 | App | Folder | Live URL |
 | --- | --- | --- |
+| Car Payoff Lab | `car-payoff-lab/` | `https://biscocho-droid.github.io/codex-apps/car-payoff-lab/` |
 | Portfolio Command Center | `portfolio-command-center-live/` | `https://biscocho-droid.github.io/codex-apps/portfolio-command-center-live/` |
 | Monthly Budget | `monthly-budget/` | `https://biscocho-droid.github.io/codex-apps/monthly-budget/` |
 | S&P 500 Value Finder | `sp500-value-finder/` | `https://biscocho-droid.github.io/codex-apps/sp500-value-finder/` |
