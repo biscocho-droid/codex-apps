@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T18:19:45+00:00",
+  "generatedAt": "2026-12-22T16:17:17+00:00",
   "sourcePolicy": "Free public RSS/Atom/news feeds only. No paid feeds and no API keys.",
   "itemCount": 80,
   "sourceCount": 13,
   "topThemes": [
     {
       "tag": "models",
-      "count": 58,
+      "count": 61,
       "tickers": [
         "MSFT",
         "GOOGL",
@@ -15,28 +15,8 @@
       ]
     },
     {
-      "tag": "research",
-      "count": 46,
-      "tickers": [
-        "NVDA",
-        "MSFT",
-        "GOOGL",
-        "META"
-      ]
-    },
-    {
-      "tag": "security",
-      "count": 40,
-      "tickers": [
-        "CRWD",
-        "PANW",
-        "ZS",
-        "NET"
-      ]
-    },
-    {
       "tag": "agents",
-      "count": 39,
+      "count": 51,
       "tickers": [
         "MSFT",
         "GOOGL",
@@ -46,8 +26,28 @@
       ]
     },
     {
+      "tag": "research",
+      "count": 42,
+      "tickers": [
+        "NVDA",
+        "MSFT",
+        "GOOGL",
+        "META"
+      ]
+    },
+    {
+      "tag": "security",
+      "count": 36,
+      "tickers": [
+        "CRWD",
+        "PANW",
+        "ZS",
+        "NET"
+      ]
+    },
+    {
       "tag": "funding",
-      "count": 20,
+      "count": 19,
       "tickers": [
         "QQQ",
         "ARKK",
@@ -56,7 +56,7 @@
     },
     {
       "tag": "robotics",
-      "count": 12,
+      "count": 13,
       "tickers": [
         "TSLA",
         "ISRG",
@@ -68,143 +68,119 @@
   ],
   "sourceGroups": [
     {
+      "group": "Cloud",
+      "count": 3
+    },
+    {
       "group": "Free tech coverage",
-      "count": 4
+      "count": 3
     },
     {
       "group": "Official labs",
-      "count": 5
+      "count": 9
     },
     {
       "group": "Research",
-      "count": 60
+      "count": 61
     },
     {
       "group": "Web discovery",
-      "count": 11
+      "count": 4
     }
   ],
   "items": [
     {
-      "id": "9ee9f9a3dfc6dd51",
-      "title": "Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments",
-      "url": "https://arxiv.org/abs/2612.30753",
+      "id": "fe7668ab8d2617a9",
+      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+      "url": "https://arxiv.org/abs/2612.31832",
       "source": "arXiv cs.AI",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30753v1 Announce Type: new Abstract: In online Customer Service Automation, the evaluation of Large Language Models (LLMs)-based Agentic AI systems remains a critical challenge due to the lack of interactive environments that capture real-world stateful constraints. This paper presents an interactive evaluation platform built upon the...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31832v1 Announce Type: new Abstract: Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end...",
       "sourceWeight": 3,
       "tags": [
         "models",
         "agents",
-        "enterprise",
-        "security"
+        "chips",
+        "cloud"
       ],
       "watchlist": [
         "ADBE",
+        "AMD",
         "AMZN",
-        "ARKK",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "IGV",
-        "META"
-      ],
-      "signalScore": 100,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "a637b011de29b87b",
-      "title": "AgenttackBench: Multi-Host Long-Horizon Penetration Benchmark",
-      "url": "https://arxiv.org/abs/2612.30825",
-      "source": "arXiv cs.AI",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30825v1 Announce Type: new Abstract: Can an agent sustain progress on a long-horizon penetration-testing task when an enterprise intranet presents multiple plausible leads? In the same environment, additional plausible leads can cause agents to stall. We introduce AgenttackBench to evaluate long horizon penetration-testing capability under the...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "enterprise",
-        "security"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NET"
-      ],
-      "signalScore": 100,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "88da5caa32b6dca4",
-      "title": "CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies",
-      "url": "https://arxiv.org/abs/2612.30271",
-      "source": "arXiv cs.AI",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30271v1 Announce Type: cross Abstract: Generalist robot policies are increasingly capable of transferring learned skills across tasks and environments. Yet this raises a critical safety question: Can robot policies trained on safe tasks generalize to harmful capabilities without task-specific adaptation? We find that they can. We call this...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "robotics",
-        "security",
-        "funding"
-      ],
-      "watchlist": [
-        "AMZN",
-        "ARKK",
+        "AVGO",
         "BOTZ",
-        "CRWD",
+        "CRM",
         "GOOGL",
-        "IGV",
-        "ISRG",
-        "META"
+        "ISRG"
       ],
       "signalScore": 100,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "5f8600203c0c7d2b",
-      "title": "TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents",
-      "url": "https://arxiv.org/abs/2611.31756",
+      "id": "080c7ea44ca96f2d",
+      "title": "W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents",
+      "url": "https://arxiv.org/abs/2612.33378",
       "source": "arXiv cs.AI",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2611.31756v2 Announce Type: replace Abstract: The growing autonomy of AI agents in using external tools and making decisions has created an urgent need for comprehensive safety benchmarks. Existing benchmarks test compromised tool channels or adaptive multi-turn attacks, though they may not capture the unique capabilities of policy-governed tool-use...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33378v1 Announce Type: new Abstract: Many organizations continue to rely on legacy enterprise software, and it is unclear how well current web agents can navigate these systems. Their limited availability in public data is a major complication. While it is possible to recreate legacy applications using human experts, this approach is costly and...",
       "sourceWeight": 3,
       "tags": [
         "models",
         "agents",
-        "security",
-        "policy"
+        "enterprise",
+        "research"
       ],
       "watchlist": [
         "ADBE",
         "AMZN",
         "CRM",
-        "CRWD",
         "GOOGL",
         "META",
         "MSFT",
-        "NET"
+        "NOW",
+        "NVDA"
       ],
       "signalScore": 100,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "4f5d28b2f8d0e437",
-      "title": "SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow",
-      "url": "https://arxiv.org/abs/2612.30126",
-      "source": "arXiv cs.LG",
+      "id": "fde27d1de6b7bd81",
+      "title": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
+      "url": "https://arxiv.org/abs/2612.35114",
+      "source": "arXiv cs.AI",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30126v1 Announce Type: cross Abstract: Recursive self-improvement (RSI) agents improve models and harnesses through repeated rounds of serving, sampling, grading, training, and evaluation. Each round mixes CPU-bound and GPU-bound phases and reuses serving engines across iterations; on shared clusters, multiple agents compete for the same...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.35114v1 Announce Type: new Abstract: Recursive self-improving (RSI) agents learn from their own experience by updating either their model weights or, with the model frozen, the prompts, skills and code of their harness. Most harness-level methods keep an edit whenever it raises the benchmark mean, yet an edit learned from a few failures acts on...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "funding",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "ARKK",
+        "CRM",
+        "GOOGL",
+        "IGV",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 100,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "eeaba6e0c90d72a3",
+      "title": "PortBench: Measuring the Gap Between Correctness and Speed in CPU-to-GPU Code Generation",
+      "url": "https://arxiv.org/abs/2612.31395",
+      "source": "arXiv cs.AI",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31395v1 Announce Type: cross Abstract: Correctness alone does not guarantee an efficient GPU implementation. We introduce PortBench, an efficiency benchmark of 258 CPU-to-GPU porting tasks across 16 categories, with hidden-input checks and paired H100 timing against fixed direct GPU references. We evaluate seven model--agent configurations...",
       "sourceWeight": 3,
       "tags": [
         "models",
@@ -216,29 +192,225 @@
         "ADBE",
         "AMD",
         "AMZN",
-        "ARKK",
         "AVGO",
         "CRM",
         "CRWD",
-        "GOOGL"
+        "GOOGL",
+        "META"
       ],
       "signalScore": 100,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "af30ce66563a4d17",
-      "title": "GPUPhysBench: Benchmarking Coding Agents for Correct and Efficient GPU Physics Simulation",
-      "url": "https://arxiv.org/abs/2609.35639",
+      "id": "69d52329b6df9d09",
+      "title": "MedBiasBench: Medical Question Benchmark for LLM Bias Estimation",
+      "url": "https://arxiv.org/abs/2612.32087",
       "source": "arXiv cs.AI",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2609.35639v2 Announce Type: replace-cross Abstract: Writing fast GPU code for physical simulation is difficult: implementations must preserve numerical accuracy while handling irregular data access, synchronization, and iterative solvers. We introduce GPUPhysBench, a benchmark of 50 tasks testing whether coding agents can meet these demands. Tasks...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.32087v1 Announce Type: cross Abstract: Large language models (LLMs) are rapidly integrated into clinical workflows, but biases inherited from their training data can lead to inequitable medical recommendations. Existing bias evaluations are model-specific or single-axis, and cannot automatically assess newly released LLMs. We introduce...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "healthcare",
+        "security"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "ARKK",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "IGV",
+        "ISRG"
+      ],
+      "signalScore": 100,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "32fc641cb64d3670",
+      "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+      "url": "https://arxiv.org/abs/2612.26529",
+      "source": "arXiv cs.AI",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.26529v2 Announce Type: replace Abstract: Well over a hundred benchmarks now claim to evaluate safety, security, or guardrails for AI agents, yet system rankings across them show essentially no agreement (Kendall's $W=0.10$, $p=0.94$) and nearly every new defense paper still invents its own suite. We argue that these symptoms share a single...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "security",
+        "funding"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "ARKK",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "IGV",
+        "META"
+      ],
+      "signalScore": 100,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "bd89eb40164009da",
+      "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+      "url": "https://arxiv.org/abs/2612.33569",
+      "source": "arXiv cs.CV",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33569v1 Announce Type: cross Abstract: Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of these policies requires a steady supply of new tasks, but existing simulation benchmarks are confined to what...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "robotics",
+        "security"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "ARKK",
+        "BOTZ",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "IGV"
+      ],
+      "signalScore": 100,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "affc7737f8026c02",
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "url": "https://arxiv.org/abs/2612.31455",
+      "source": "arXiv cs.AI",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "security",
+        "funding"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "ARKK",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "IGV",
+        "META"
+      ],
+      "signalScore": 99,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "6a885a8fcdb8b479",
+      "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+      "url": "https://arxiv.org/abs/2612.34082",
+      "source": "arXiv cs.AI",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.34082v1 Announce Type: new Abstract: To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data. We...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "robotics",
+        "security"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "BOTZ",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "ISRG",
+        "META"
+      ],
+      "signalScore": 99,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "4b8b3d20509aafe7",
+      "title": "CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks",
+      "url": "https://arxiv.org/abs/2612.35297",
+      "source": "arXiv cs.AI",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.35297v1 Announce Type: new Abstract: AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ranging from decommissioning projects, securing access, migrating services, configuring resources and monitoring,...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "cloud",
+        "security"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET"
+      ],
+      "signalScore": 99,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "ef947daff5270ede",
+      "title": "Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports",
+      "url": "https://arxiv.org/abs/2612.33978",
+      "source": "arXiv cs.AI",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33978v1 Announce Type: cross Abstract: When should a document answering system retrieve more evidence? We evaluate hybrid retrieval on 2,150 table-only or prose-only questions from FinQA and TAT-QA. We then compare fixed and model-directed retrieval with a frozen Qwen3.5-4B. On 32 FinQA questions, direct answers matched two references,...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "enterprise",
+        "security"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET"
+      ],
+      "signalScore": 99,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "c2793484bc8e794e",
+      "title": "Towards Understanding and Analyzing Agentic AI Execution: A CPU-Centric Perspective",
+      "url": "https://arxiv.org/abs/2511.00739",
+      "source": "arXiv cs.AI",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2511.00739v4 Announce Type: replace Abstract: Agentic AI systems extend the capabilities of large language models (LLMs) by interleaving reasoning with external tool calls. While GPUs perform most of the computation during LLM inference, CPUs execute local tools and support inference serving. As concurrency increases, these activities can compete for...",
       "sourceWeight": 3,
       "tags": [
         "models",
         "agents",
         "chips",
-        "research"
+        "cloud"
       ],
       "watchlist": [
         "ADBE",
@@ -254,13 +426,13 @@
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "9aa236c8899af6a2",
-      "title": "DUAL-AudioBench: Closed-Loop Evaluation of Belief-State Synchronization in Audio-Conditioned Voice Agents",
-      "url": "https://arxiv.org/abs/2612.30797",
+      "id": "f53a1d2e20461bdd",
+      "title": "KTD-FIN: A Memory-Controlled Benchmark for LLM Trading Agents on Stock Markets",
+      "url": "https://arxiv.org/abs/2605.28359",
       "source": "arXiv cs.AI",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30797v1 Announce Type: new Abstract: A voice agent files a booking change, the call pauses, and the caller returns ten minutes later. Nothing said aloud reveals whether the change went through. The agent has to derive it from the action it took, the time that passed, and what the caller now reports. Existing audio benchmarks score the endpoint,...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2605.28359v3 Announce Type: replace Abstract: Evaluating whether large language model (LLM) agents can profit in capital markets is increasingly framed as end-to-end trading: place an agent in a historical market, let it trade, and measure portfolio returns. This setup is vulnerable to two evaluation failures. First, long backtests often overlap with...",
       "sourceWeight": 3,
       "tags": [
         "models",
@@ -278,45 +450,17 @@
         "IGV",
         "META"
       ],
-      "signalScore": 98,
+      "signalScore": 99,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "0a0472b11331c1b9",
-      "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
-      "url": "https://arxiv.org/abs/2612.30989",
-      "source": "arXiv cs.AI",
+      "id": "d8780145d3450c15",
+      "title": "MedCache: Efficient and Temporally Valid Memory for Longitudinal Clinical Agents",
+      "url": "https://arxiv.org/abs/2608.29528",
+      "source": "arXiv cs.LG",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30989v1 Announce Type: new Abstract: Large language models are increasingly deployed as collaborative partners in the clinical domain, supporting clinicians through interaction. Yet their evaluation often relies on MedQA-style benchmarks that assess LLM knowledge in non-interactive, standalone settings. This evaluation-deployment gap raises a...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "healthcare",
-        "security",
-        "funding"
-      ],
-      "watchlist": [
-        "AMZN",
-        "ARKK",
-        "CRWD",
-        "GOOGL",
-        "IGV",
-        "ISRG",
-        "LLY",
-        "META"
-      ],
-      "signalScore": 98,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "a8ae9b98f1f9c5ca",
-      "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
-      "url": "https://arxiv.org/abs/2612.30413",
-      "source": "arXiv cs.AI",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30413v1 Announce Type: cross Abstract: LLM doctors are increasingly popular due to their accessibility, speed and low cost. However, most benchmarks evaluating them are exam-style MCQs - where the full case history is available ab initio and 4 options are provided. Whereas, in the real clinics, patients arrive with an initial complaint, and...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2608.29528v3 Announce Type: replace Abstract: Longitudinal clinical agents must maintain an evolving patient state from evidence distributed across visits, time points, and specialties. However, how agent memory should be designed for this setting remains unclear. We introduce a benchmark of multi-visit, multi-specialty patient records that evaluates...",
       "sourceWeight": 3,
       "tags": [
         "models",
@@ -334,23 +478,161 @@
         "LLY",
         "META"
       ],
+      "signalScore": 99,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "c45ab4aa329087bd",
+      "title": "A2Eval: Agentic and Automated Evaluation for Embodied Brain",
+      "url": "https://arxiv.org/abs/2602.01640",
+      "source": "arXiv cs.CL",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2602.01640v2 Announce Type: replace Abstract: Current embodied VLM evaluation relies on static, expert-defined, manually annotated benchmarks that exhibit severe redundancy and coverage imbalance. This labor-intensive paradigm drains computational and annotation resources, inflates costs, and distorts model rankings, ultimately stifling iterative...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "security",
+        "funding"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "ARKK",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "IGV",
+        "META"
+      ],
+      "signalScore": 99,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "f9d7d20c6e8ed928",
+      "title": "RICE-PO: Turning Retrieval Interactions into Credit Signals for Reasoning Agents",
+      "url": "https://arxiv.org/abs/2605.26352",
+      "source": "arXiv cs.CL",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2605.26352v5 Announce Type: replace Abstract: Retrieval is increasingly moving from one-shot matching toward interactive reasoning, where language agents iteratively inspect evidence, reformulate queries, and search again. Training such agents raises a credit-assignment challenge: executable actions such as queries or summaries can be directly...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "security",
+        "funding"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "ARKK",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "IGV",
+        "META"
+      ],
+      "signalScore": 99,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "e65dbab088162430",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "sourceGroup": "Official labs",
+      "publishedAt": "2026-12-22T14:02:46+00:00",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "sourceWeight": 5,
+      "tags": [
+        "agents",
+        "security"
+      ],
+      "watchlist": [
+        "ADBE",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "MSFT",
+        "NET",
+        "NOW",
+        "PANW"
+      ],
+      "signalScore": 98,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "e12ed754875224f3",
+      "title": "Coarse-Grained Dynamics and Scaling Laws of Multi-Agent Collective AutoResearch",
+      "url": "https://arxiv.org/abs/2612.32244",
+      "source": "arXiv cs.LG",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.32244v1 Announce Type: cross Abstract: In multi-agent autonomous research, multiple agents interact through a shared record of verified results, yet their collective behavior has received little theoretical study. We adopt a statistical physics approach to modeling collective AutoResearch as a many-body stochastic growth process on a knowledge...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "cloud",
+        "robotics"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "BOTZ",
+        "CRM",
+        "GOOGL",
+        "ISRG",
+        "META",
+        "MSFT"
+      ],
       "signalScore": 98,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "dfa70e3fe0cd3e04",
-      "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
-      "url": "https://arxiv.org/abs/2612.30548",
-      "source": "arXiv cs.AI",
+      "id": "1aada41de97c176b",
+      "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+      "url": "https://arxiv.org/abs/2612.33016",
+      "source": "arXiv cs.LG",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30548v1 Announce Type: cross Abstract: AI-driven chip design is reshaping electronic design automation (EDA). As Moores Law slows and 3D stacking and chiplet architectures gain traction, AI-enabled toolchains are expected to automate more of the design flow, leaving manual input to specialized tasks. Recent advances in large language models...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33016v1 Announce Type: new Abstract: Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "funding",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "ARKK",
+        "CRM",
+        "GOOGL",
+        "IGV",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 97,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "197f4d32c1a671d0",
+      "title": "ORAS: Opportunistic Runahead for Memory-Constrained Agent Serving",
+      "url": "https://arxiv.org/abs/2612.31797",
+      "source": "arXiv cs.LG",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31797v1 Announce Type: cross Abstract: LLM agents solve a task over many turns, and each turn's request must wait whenever GPU memory cannot hold the task's large key-value (KV) cache. Yet while requests wait, first-come-first-served admission can leave a substantial part of GPU memory unused, and this memory often still holds the prefix KV...",
       "sourceWeight": 3,
       "tags": [
         "models",
         "agents",
         "chips",
-        "policy"
+        "research"
       ],
       "watchlist": [
         "ADBE",
@@ -362,157 +644,101 @@
         "META",
         "MSFT"
       ],
-      "signalScore": 98,
+      "signalScore": 97,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "cac226c31bd858e9",
-      "title": "Auditing VLM-Written Novelty Labels Behind an Agent's Tool-Reuse Measurement",
-      "url": "https://arxiv.org/abs/2612.29692",
+      "id": "5c8f89f34f66b8db",
+      "title": "From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging",
+      "url": "https://arxiv.org/abs/2612.34105",
       "source": "arXiv cs.LG",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29692v1 Announce Type: cross Abstract: Claims about generalisation rest on splitting a benchmark into familiar and novel items, and foundation models increasingly write such splits. A model-written split is itself evaluation data: it can be audited, and conclusions may depend on it. We study one case on ARC-AGI-3, a benchmark of simulated grid...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.34105v1 Announce Type: cross Abstract: Thermal surrogates accelerate chiplet design, but developing them requires researchers to decide which models to build, which experiments to run, and which ideas to abandon. We introduce ThermArena, a framework that delegates these research decisions to AI agents. Given a prediction objective, training...",
       "sourceWeight": 3,
       "tags": [
         "models",
         "agents",
-        "security",
-        "funding"
+        "chips",
+        "research"
       ],
       "watchlist": [
         "ADBE",
+        "AMD",
         "AMZN",
-        "ARKK",
+        "AVGO",
         "CRM",
-        "CRWD",
         "GOOGL",
-        "IGV",
-        "META"
-      ],
-      "signalScore": 98,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "b3ce2ddfde09cdcb",
-      "title": "Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning",
-      "url": "https://arxiv.org/abs/2612.30012",
-      "source": "arXiv cs.CV",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30012v1 Announce Type: new Abstract: Understanding a 3D scene alone does not tell an embodied agent what it can safely do. Such judgments require interpreting geometric quantities relative to the agent's pose and, where relevant, its physical attributes. Existing evaluations cover quantitative scene geometry and qualitative relations from a...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "security",
-        "funding"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "ARKK",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "IGV",
-        "META"
-      ],
-      "signalScore": 98,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "54cdb8b23ada31da",
-      "title": "Coupled or Independent? Fault Coupling in Agentic Medical Vision Systems",
-      "url": "https://arxiv.org/abs/2610.40913",
-      "source": "arXiv cs.CV",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2610.40913v2 Announce Type: replace Abstract: Vision-language agents equipped with tools expose intermediate outputs for inspection and comparison with the model's reasoning, which may offer safety benefits over single-shot models. This paper tests that potential benefit when the sensor reading itself is untrusted, so that the tool and reasoning...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "healthcare",
-        "security"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "ISRG",
-        "LLY",
-        "META"
-      ],
-      "signalScore": 98,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "698b98b057a02bbe",
-      "title": "Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs",
-      "url": "https://arxiv.org/abs/2612.30197",
-      "source": "arXiv cs.AI",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30197v1 Announce Type: new Abstract: Autonomous AI agents execute multistep tasks by dynamically writing code, calling APIs, and accessing sensitive data, meaning the same action can be benign in one context yet violate policy in another. Static controls cannot judge semantic intent or multistep drift, model alignment remains vulnerable to...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "robotics",
-        "security"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "BOTZ",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "ISRG",
-        "META"
+        "META",
+        "MSFT"
       ],
       "signalScore": 97,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "9148f7143a92bbac",
-      "title": "Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research",
-      "url": "https://arxiv.org/abs/2612.30146",
-      "source": "arXiv cs.AI",
+      "id": "180460c623b6acd8",
+      "title": "ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back",
+      "url": "https://arxiv.org/abs/2612.34404",
+      "source": "arXiv cs.LG",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30146v1 Announce Type: cross Abstract: LLM agents can now implement new modeling ideas in hours, shifting the bottleneck in large-scale recommender systems from ideation to evaluation, where verifying a change in production still takes weeks to months. A common way to evaluate faster is to train on a random subsample of traffic, but random...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.34404v1 Announce Type: cross Abstract: LLMs increasingly work as agents that call the model many times per task, and every call resends a growing history. Serving engines reuse the key-value (KV) cache of this history and extend the cache into host memory when GPU memory runs out. However, host memory is becoming scarce and costly. Replaying an...",
       "sourceWeight": 3,
       "tags": [
         "models",
         "agents",
-        "robotics",
-        "security"
+        "chips",
+        "research"
       ],
       "watchlist": [
         "ADBE",
+        "AMD",
         "AMZN",
-        "ARKK",
-        "BOTZ",
+        "AVGO",
         "CRM",
-        "CRWD",
         "GOOGL",
-        "IGV"
+        "META",
+        "MSFT"
       ],
       "signalScore": 97,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "c9b6dc01664cc469",
-      "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
-      "url": "https://arxiv.org/abs/2612.29821",
-      "source": "arXiv cs.AI",
+      "id": "20aa4fbe787d9da0",
+      "title": "Certificate Transparency for ML Benchmarks",
+      "url": "https://arxiv.org/abs/2612.10314",
+      "source": "arXiv cs.LG",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29821v1 Announce Type: new Abstract: A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to provided tool-like output. Relative to a declared one-year CRRA surplus...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.10314v2 Announce Type: replace-cross Abstract: AI model benchmarking and the leaderboards built from it are how regulators, customers, and the public learn the performance and the safety of a model. Ideally, the process of benchmarking should avoid contamination (keep the benchmark out of the model's training data), ensure the benchmark ran as...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "enterprise",
+        "security",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET"
+      ],
+      "signalScore": 97,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "8af4c3441ed8daa8",
+      "title": "Towards Safer Large Vision Language Models via Agentic Unsafe Intent Clarification",
+      "url": "https://arxiv.org/abs/2612.33002",
+      "source": "arXiv cs.CL",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33002v1 Announce Type: new Abstract: The introduction of multimodal information expands the safety risk of Large Vision Language Models (LVLMs). In particular, malicious intent may be implicitly revealed through cross-modal interactions, where the safe content in one modality may become unsafe when combined with other modalities. Existing...",
       "sourceWeight": 3,
       "tags": [
         "models",
@@ -530,73 +756,185 @@
         "MSFT",
         "NET"
       ],
-      "signalScore": 96,
+      "signalScore": 97,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "07c1a56b70db250e",
-      "title": "Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks",
-      "url": "https://arxiv.org/abs/2612.30224",
-      "source": "arXiv cs.LG",
+      "id": "1071a7c1d47406fc",
+      "title": "QMemBench: Benchmarking Query-Conditioned Agent Memory for Personalized E-Commerce",
+      "url": "https://arxiv.org/abs/2612.33267",
+      "source": "arXiv cs.CL",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30224v1 Announce Type: cross Abstract: Small language models that run on a single consumer GPU are widely expected to fail at repository-level software tasks because they cannot navigate a codebase. I test this for the two smallest Gemma 4 models, E2B and E4B, on 100 issue-resolution tasks from 15 small and mid-sized Python libraries. Every...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33267v1 Announce Type: new Abstract: Agent memory is essential for personalized e-commerce agents to reuse user preferences and constraints across interactions. However, existing benchmarks primarily evaluate downstream responses or task outcomes, making it difficult to isolate the quality of the memory itself. We introduce QMemBench, a...",
       "sourceWeight": 3,
       "tags": [
         "models",
         "agents",
-        "chips",
+        "security",
         "research"
       ],
       "watchlist": [
         "ADBE",
-        "AMD",
         "AMZN",
-        "AVGO",
         "CRM",
-        "GOOGL",
-        "META",
-        "MSFT"
-      ],
-      "signalScore": 96,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "acf8f1bba58ccc77",
-      "title": "Half-precision inference of AI weather prediction models: negligible loss of skill at a fraction of the cost",
-      "url": "https://arxiv.org/abs/2611.09573",
-      "source": "arXiv cs.LG",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2611.09573v2 Announce Type: replace-cross Abstract: AI weather prediction models are released with 32-bit (fp32) weights and run in fp32 by default, although current GPUs compute much faster in 16-bit formats. We run five publicly available models (Aurora, Pangu-Weather, FourCastNet, SFNO and FastNet) from 52 initial dates in 2024. Each forecast is...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "chips",
-        "cloud",
-        "research"
-      ],
-      "watchlist": [
-        "AMD",
-        "AMZN",
-        "AVGO",
-        "CRM",
+        "CRWD",
         "GOOGL",
         "META",
         "MSFT",
-        "MU"
+        "NET"
       ],
-      "signalScore": 96,
+      "signalScore": 97,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "5ad48fdb57969391",
-      "title": "When Does Reranking Resolve Conflicts in Conversational Memory?",
-      "url": "https://arxiv.org/abs/2612.30091",
+      "id": "73cb32f1ae91b714",
+      "title": "BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse",
+      "url": "https://arxiv.org/abs/2612.34327",
       "source": "arXiv cs.CL",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30091v1 Announce Type: new Abstract: Conversational memory systems frequently retrieve conflicting reports of past states, yet standard benchmark replays conflate delivering relevant evidence with selecting the report that matches a question's temporal direction. On LongMemEval-S (470 questions), MemReranker-4B raises accepted answers from 287...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.34327v1 Announce Type: new Abstract: Phone-use agents operate mobile apps through native GUIs, giving them access to functions that social platforms rarely expose through public APIs, such as reporting. Abuse of these functions relies heavily on human labor, and phone-use agents could substantially reduce its cost. Yet existing benchmarks rely...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "security",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET"
+      ],
+      "signalScore": 97,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "c611d4b34d00146e",
+      "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
+      "url": "https://arxiv.org/abs/2612.34655",
+      "source": "arXiv cs.CL",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.34655v1 Announce Type: cross Abstract: Evaluating whether LLM coding agents can build complete, stateful software systems from dense written specifications remains a critical challenge in software engineering. Existing coding benchmarks primarily focus on short-program synthesis or repository repair, leaving open how faithfully agents implement...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "security",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET"
+      ],
+      "signalScore": 97,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "9f9428298716b14a",
+      "title": "M$^3$Test: Benchmarking Multimodal Agentic Memory for File-Grounded User-Assistant Interactions",
+      "url": "https://arxiv.org/abs/2606.07402",
+      "source": "arXiv cs.CL",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2606.07402v2 Announce Type: replace Abstract: Language agents are increasingly deployed over accumulating multimodal information, yet existing benchmarks assume a human-human form with sparse visuals and straightforward content, evaluating neither reasoning over authentic multimodal file interaction nor the interpretation of concealed user...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "security",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET"
+      ],
+      "signalScore": 97,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "30a16c0051a5ff8c",
+      "title": "MTAC-IFBench: Benchmarking Instruction-Following in Multi-Turn Agentic Coding",
+      "url": "https://arxiv.org/abs/2609.14992",
+      "source": "arXiv cs.CL",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2609.14992v2 Announce Type: replace Abstract: Recently, the rapid development of large language models (LLMs) has reshaped software engineering by enabling autonomous code agents that plan, execute, and utilize external tools iteratively to tackle complex tasks. Beyond achieving functional correctness, these agents must faithfully follow process...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "robotics",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "BOTZ",
+        "CRM",
+        "GOOGL",
+        "ISRG",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 97,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "c873e12501d1be95",
+      "title": "AnthroDial: Benchmarking LLM Anthropomorphism in Autonomous Social Interaction",
+      "url": "https://arxiv.org/abs/2609.37853",
+      "source": "arXiv cs.CL",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2609.37853v2 Announce Type: replace Abstract: Large language models (LLMs) are increasingly deployed as social agents, yet credible human-like interaction requires more than fluent responses or persona consistency. Agents must autonomously decide whether, when, and how to communicate while adapting to evolving contexts, goals, and relationships....",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "robotics",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "BOTZ",
+        "CRM",
+        "GOOGL",
+        "ISRG",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 97,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "a762f8da9d06cbe8",
+      "title": "A Model Organism for Studying Unverbalized Evaluation Awareness",
+      "url": "https://arxiv.org/abs/2611.09945",
+      "source": "arXiv cs.CL",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2611.09945v2 Announce Type: replace Abstract: Large language models can recognize when they are being evaluated and change their behavior accordingly, undermining the reliability of safety benchmarks. Evaluation awareness (EA) is usually measured by having an LLM judge scan reasoning traces for explicit statements of recognition, but this signal is...",
       "sourceWeight": 3,
       "tags": [
         "models",
@@ -614,670 +952,613 @@
         "MSFT",
         "NET"
       ],
-      "signalScore": 96,
+      "signalScore": 97,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "76c39faff893cae9",
-      "title": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
-      "url": "https://arxiv.org/abs/2612.31243",
+      "id": "a8dac0a21c65748d",
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.27167",
       "source": "arXiv cs.CL",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.31243v1 Announce Type: new Abstract: Natural language (NL) policy authoring systems translate NL policies into domain-specific languages (DSLs) for automated enforcement, providing an important safety layer for AI agents. However, NL policy statements are often ambiguous: in ''Deny large refunds'' the action to take is clear, but what counts as...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.27167v2 Announce Type: replace Abstract: Large language models now interact extensively with humans and each other, raising concerns for multi-agent safety. However, little is known about how models internally represent their social counterparts or how those representations affect their behavior. We study social representations: a model's...",
       "sourceWeight": 3,
       "tags": [
+        "models",
         "agents",
         "security",
-        "policy",
         "research"
       ],
       "watchlist": [
         "ADBE",
+        "AMZN",
         "CRM",
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET"
+      ],
+      "signalScore": 97,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "6c97f1328fe2eed5",
+      "title": "Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection",
+      "url": "https://arxiv.org/abs/2612.33297",
+      "source": "arXiv cs.CV",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33297v1 Announce Type: new Abstract: Multi-agent collaborative perception significantly enhances autonomous driving safety, yet its deployment is hindered by the exorbitant cost of annotating synchronized multi-agent 3D data in the real world. Existing label-efficient approaches typically directly adapt single-agent techniques, failing to fully...",
+      "sourceWeight": 3,
+      "tags": [
+        "agents",
+        "robotics",
+        "security",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "BOTZ",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "ISRG",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 97,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "924b548375a4ff06",
+      "title": "WalkHazard: A Benchmark for Sidewalk Hazard Reconstruction from Consumer Phone Captures",
+      "url": "https://arxiv.org/abs/2612.33755",
+      "source": "arXiv cs.CV",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33755v1 Announce Type: new Abstract: Real-world sidewalks are full of hazards, such as lifted slabs, wide cracks, and broken pavement, which significantly affect the safety and comfort of walking pedestrians as well as micromobility vehicles including delivery robots and powered wheelchairs. Reconstructing and measuring these hazards is crucial...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "robotics",
+        "security",
+        "research"
+      ],
+      "watchlist": [
+        "AMZN",
+        "BOTZ",
+        "CRWD",
+        "GOOGL",
+        "ISRG",
+        "META",
+        "MSFT",
+        "NET"
+      ],
+      "signalScore": 97,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "b6a7bb3c0c46502a",
+      "title": "Embodied Drone Tracking in the Wild: Benchmark and Baseline",
+      "url": "https://arxiv.org/abs/2612.31889",
+      "source": "arXiv cs.CV",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31889v1 Announce Type: cross Abstract: Embodied drone tracking requires a drone agent to follow a moving target while actively controlling its viewpoint and avoiding obstacles. Drones offer broad views and flexible altitude adjustment, yet target motion and interrupted visibility make this perception-control coupling challenging. Existing...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "robotics",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "BOTZ",
+        "CRM",
+        "GOOGL",
+        "ISRG",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 97,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "d9d33a4c273f3d69",
+      "title": "SENSE-VAD: A Controlled Benchmark for Socially Contextual Anomalies in Driving Videos",
+      "url": "https://arxiv.org/abs/2606.31875",
+      "source": "arXiv cs.CV",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2606.31875v2 Announce Type: replace Abstract: Autonomous vehicles (AVs) must navigate not only motion-based or location-based hazards but also socially complex situations whose danger is constituted by inter-agent relationships rather than movement statistics alone. A child running away from a guardian, a person being carried by another, or a pursuer...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "robotics",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "BOTZ",
+        "CRM",
+        "GOOGL",
+        "ISRG",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 97,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "eab6d9258c400ab3",
+      "title": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
+      "url": "https://arxiv.org/abs/2612.31546",
+      "source": "arXiv cs.LG",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31546v1 Announce Type: new Abstract: Searching proteins by functional description raises two questions: which proteins carry the function, and where it resides. Such functions often map to a small recurring domain or motif, yet existing text-protein retrieval models score whole proteins without linking text to residues. We formulate text-guided...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "healthcare",
+        "security",
+        "funding"
+      ],
+      "watchlist": [
+        "AMZN",
+        "ARKK",
+        "CRWD",
+        "GOOGL",
+        "IGV",
+        "ISRG",
+        "LLY",
+        "META"
+      ],
+      "signalScore": 96,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "b40a2233abbc571c",
+      "title": "ThermoShift: Cooling Prediction and One-Step Policy Evaluation under Distribution Shift",
+      "url": "https://arxiv.org/abs/2612.31877",
+      "source": "arXiv cs.LG",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31877v1 Announce Type: new Abstract: Building-control logs couple imperfect observations to actions that alter subsequent temperatures. This dependence complicates both prediction under changing conditions and evaluation of alternative actions. We present ThermoShift, a synthetic benchmark that combines hourly single-zone cooling trajectories...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "security",
+        "policy",
+        "funding"
+      ],
+      "watchlist": [
+        "AMZN",
+        "ARKK",
+        "CRWD",
+        "GOOGL",
+        "IGV",
+        "META",
+        "MSFT",
+        "NET"
+      ],
+      "signalScore": 96,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "62f41a50dcb69821",
+      "title": "LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference",
+      "url": "https://arxiv.org/abs/2612.34279",
+      "source": "arXiv cs.LG",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.34279v1 Announce Type: cross Abstract: Deploying open-weight large language models on book-length documents, large codebases, and extended reasoning traces is central to modern AI workflows, yet standard Transformer attention scales quadratically in compute and linearly in memory, overwhelming commodity GPUs as inputs grow. Existing linear-time...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "chips",
+        "cloud"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMD",
+        "AMZN",
+        "AVGO",
+        "CRM",
+        "GOOGL",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 96,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "d5cd076ef8d8da8c",
+      "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
+      "url": "https://arxiv.org/abs/2612.06559",
+      "source": "arXiv cs.LG",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.06559v4 Announce Type: replace Abstract: Open-source infrastructure for model serving (vLLM, SGLang) and distributed reinforcement learning (verl, OpenRLHF, AReaL, slime) has matured rapidly, yet the layer that executes interactive agent environments at scale - scheduling trials across heterogeneous compute and sandboxes, separating...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "security",
+        "funding"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "ARKK",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "IGV",
+        "META"
+      ],
+      "signalScore": 96,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "91729fa873c7d7dd",
+      "title": "MedDoX: Multi-Agent Experience Learning for Document-Grounded Clinical Reasoning",
+      "url": "https://arxiv.org/abs/2612.33962",
+      "source": "arXiv cs.CL",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33962v1 Announce Type: new Abstract: Although large language models (LLMs) achieve impressive performance on medical question answering, real-world clinical reasoning requires integrating external documents, yet fine-tuning and snippet-based retrieval methods fail to provide sufficient contextual information. We propose MedDoX, an agentic...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "healthcare",
+        "security"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "ISRG",
+        "LLY",
+        "META"
+      ],
+      "signalScore": 96,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "52977cd49bb87f30",
+      "title": "Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF",
+      "url": "https://arxiv.org/abs/2612.31971",
+      "source": "arXiv cs.CV",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31971v1 Announce Type: new Abstract: Reasoning is expected to help vision-language-action (VLA) models drive in out-of-distribution (OOD) situations. However, recent works challenge this expectation, showing that reasoning tokens bear little causal relationship to the predicted actions. This raises the question of how reasoning VLAs act in...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "robotics",
+        "funding"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "ARKK",
+        "BOTZ",
+        "CRM",
+        "GOOGL",
+        "IGV",
+        "ISRG"
+      ],
+      "signalScore": 96,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "d4d65295f9fc09ca",
+      "title": "ShiftBench: Why the Type of Shift Matters in Continual Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.33029",
+      "source": "arXiv cs.LG",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33029v1 Announce Type: new Abstract: Continual reinforcement learning agents face distinct forms of non-stationarity, from changing reward objectives to shifting environment dynamics and cross-game transitions. Existing benchmarks often conflate what changes across tasks with the task information provided to the agent, leaving it unclear which...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NOW",
+        "NVDA"
+      ],
+      "signalScore": 95,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "8ce186d35c23a9d5",
+      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+      "url": "https://arxiv.org/abs/2612.34577",
+      "source": "arXiv cs.CV",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.34577v1 Announce Type: new Abstract: We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NOW",
+        "NVDA"
+      ],
+      "signalScore": 95,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "ac1b650d498247fa",
+      "title": "Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment",
+      "url": "https://arxiv.org/abs/2612.33401",
+      "source": "arXiv cs.CV",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33401v1 Announce Type: new Abstract: Building damage assessment is critical to disaster response. Agents driven by vision-language models (VLMs) can autonomously orchestrate perception, reasoning, and tool use, offering greater flexibility than single-purpose algorithms. However, general-purpose visual agents and remote-sensing agents still...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "robotics",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "BOTZ",
+        "CRM",
+        "GOOGL",
+        "ISRG",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 94,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "b9f032ae3e40d60d",
+      "title": "PartGround: Benchmarking, Analyzing, and Improving VLM-Based 3D Generation",
+      "url": "https://arxiv.org/abs/2612.33941",
+      "source": "arXiv cs.CV",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33941v1 Announce Type: new Abstract: Vision-Language Models (VLMs) can generate editable 3D assets through code, complementing diffusion-based methods. Whole-object similarity alone cannot establish component, material, and relational fidelity in an assembled asset. To address this evaluation need, we introduce PartGround-Bench for...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "security",
+        "funding",
+        "research"
+      ],
+      "watchlist": [
+        "AMZN",
+        "ARKK",
+        "CRWD",
+        "GOOGL",
+        "IGV",
+        "META",
+        "MSFT",
+        "NET"
+      ],
+      "signalScore": 94,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "c682080d0605a480",
+      "title": "When Specifications Are Only Partially Formalized: Towards Reliable Clinical Reasoning",
+      "url": "https://arxiv.org/abs/2612.34198",
+      "source": "arXiv cs.CV",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.34198v1 Announce Type: new Abstract: Modern coding agents succeed when their environments provide reliable, machine-checkable feedback that can constrain model behavior. Software development exemplifies this regime: executable artifacts, compilation, testing, and execution create dense feedback signals that make actions verifiable and...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "healthcare",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "ISRG",
+        "LLY",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 94,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "a8dd4f97ab7e5bd2",
+      "title": "RealArt: Bridging Generation and Reconstruction for Articulated 3D Objects",
+      "url": "https://arxiv.org/abs/2612.34728",
+      "source": "arXiv cs.CV",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.34728v1 Announce Type: new Abstract: Reconstructing real-world articulated 3D objects is essential for robotics simulation, virtual reality, and embodied agents. Recent works generate articulated objects from single or multiple images with either 3D generative models or coding agents. However, faithful reconstruction requires recovering the...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "robotics",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "BOTZ",
+        "CRM",
+        "GOOGL",
+        "ISRG",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 94,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "a807c2e14e7fd75e",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "url": "https://arxiv.org/abs/2612.35524",
+      "source": "arXiv cs.CV",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.35524v1 Announce Type: new Abstract: The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "healthcare",
+        "research"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "ISRG",
+        "LLY",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 94,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "75ce23e706d30f42",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI News",
+      "sourceGroup": "Official labs",
+      "publishedAt": "2026-12-21T00:00:00+00:00",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "sourceWeight": 5,
+      "tags": [
+        "models",
+        "security",
+        "research"
+      ],
+      "watchlist": [
+        "AMZN",
         "CRWD",
         "GOOGL",
         "META",
         "MSFT",
         "NET",
-        "NOW"
-      ],
-      "signalScore": 96,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "13461e374d100897",
-      "title": "PPG-Bench: A Unified Benchmark for PPG Foundation Models",
-      "url": "https://arxiv.org/abs/2610.13435",
-      "source": "arXiv cs.LG",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2610.13435v3 Announce Type: replace Abstract: Photoplethysmography (PPG) is increasingly recorded by wearable and clinical devices at enormous scale, and a growing number of PPG foundation models (FMs) have been developed to compute reusable representations for various downstream tasks. These models are difficult to compare: different evaluations use...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "healthcare",
-        "security",
-        "funding"
-      ],
-      "watchlist": [
-        "AMZN",
-        "ARKK",
-        "CRWD",
-        "GOOGL",
-        "IGV",
-        "ISRG",
-        "LLY",
-        "META"
-      ],
-      "signalScore": 95,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "24dbe77773bc466b",
-      "title": "Can Multi-Agent Systems Synthesize Knowledge through Discussions? Analyzing Argumentative Reasoning in Distributed Knowledge Settings",
-      "url": "https://arxiv.org/abs/2612.30367",
-      "source": "arXiv cs.CL",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30367v1 Announce Type: cross Abstract: Language model-based multi-agent systems (MAS) have recently demonstrated performance gains over single-agent systems on knowledge-intensive tasks. However, current evaluations mostly assess MAS in settings that do not require knowledge synthesis, as each agent has complete knowledge to solve a task. We aim...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "security",
-        "funding"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "ARKK",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "IGV",
-        "META"
-      ],
-      "signalScore": 95,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "d1552e7a0b28146a",
-      "title": "Edit-Induced Dependency Mismatch: Propagation Omissions, Recovery, and Evaluation Blind Spots in Coding Agents",
-      "url": "https://arxiv.org/abs/2611.29242",
-      "source": "arXiv cs.CL",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2611.29242v2 Announce Type: replace Abstract: During iterative code modification, coding agents may continue to rely in subsequent reasoning on outdated dependency judgments whose text remains fixed in the context, leading to errors in subsequent reasoning and leaving consumer defects undetected by the original task evaluations, thereby exposing...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "security",
-        "funding"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "ARKK",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "IGV",
-        "META"
-      ],
-      "signalScore": 95,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "8a356bd2e935f218",
-      "title": "MINT: Online Monitoring of Model Internals During Distributed LLM Training",
-      "url": "https://arxiv.org/abs/2612.29748",
-      "source": "arXiv cs.LG",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29748v1 Announce Type: new Abstract: Pretraining a large language model takes weeks, yet operators still judge it by loss curves and occasional benchmarks that can miss a fault confined to a single layer or expert. Model internals carry much richer information, but monitoring them continuously requires moving large, sharded tensors off the GPU...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "chips",
-        "research"
-      ],
-      "watchlist": [
-        "AMD",
-        "AMZN",
-        "AVGO",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "MU",
-        "NVDA"
+        "NVDA",
+        "PANW"
       ],
       "signalScore": 94,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "ae65acc23da61fb8",
-      "title": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
-      "url": "https://arxiv.org/abs/2612.30279",
-      "source": "arXiv cs.LG",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30279v1 Announce Type: cross Abstract: Vision-language models (VLMs) are increasingly used as reward models for robot manipulation, where they filter and rerank a policy's rollouts. They are typically evaluated on how well they separate successful rollouts from failed ones. Most failures in these evaluations are obvious, such as a dropped...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "robotics",
-        "security",
-        "policy"
-      ],
-      "watchlist": [
-        "AMZN",
-        "ARKK",
-        "BOTZ",
-        "CRWD",
-        "GOOGL",
-        "IGV",
-        "ISRG",
-        "META"
-      ],
-      "signalScore": 94,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "e74e0464de226680",
-      "title": "LoHoSearch: Benchmarking Long-Horizon Search Agents Beyond the Human Difficulty Ceiling",
-      "url": "https://arxiv.org/abs/2606.12837",
-      "source": "arXiv cs.CL",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2606.12837v4 Announce Type: replace Abstract: Rapid advances in the agentic capabilities of large language models have spurred the development of increasingly challenging benchmarks for deep search agents. Constructing high-quality questions for these benchmarks often relies on labor-intensive expert authoring to ensure factual validity and...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NOW",
-        "NVDA"
-      ],
-      "signalScore": 94,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "b6d2f32814268edd",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "source": "OpenAI News",
-      "sourceGroup": "Official labs",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "sourceWeight": 5,
-      "tags": [
-        "research"
-      ],
-      "watchlist": [
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ],
-      "signalScore": 93,
-      "angle": "Capability frontier signal; watch whether research converts into products or infra demand."
-    },
-    {
-      "id": "254b6af56eea9a70",
-      "title": "GMAtari: An Atari Benchmark With Standardized Interface and Evaluation",
-      "url": "https://arxiv.org/abs/2612.29626",
-      "source": "arXiv cs.LG",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29626v1 Announce Type: new Abstract: The Arcade Learning Environment (ALE) is a canonical environment for reinforcement learning research, with substantial work centered on 400k- and 200M-frame regimes. However, published results are often not directly comparable due to differences in environment configuration, training protocols, and...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "security",
-        "funding",
-        "research"
-      ],
-      "watchlist": [
-        "AMZN",
-        "ARKK",
-        "CRWD",
-        "GOOGL",
-        "IGV",
-        "META",
-        "MSFT",
-        "NET"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "6ca6c7a0a4b55c02",
-      "title": "DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling",
-      "url": "https://arxiv.org/abs/2612.29789",
-      "source": "arXiv cs.LG",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29789v1 Announce Type: new Abstract: World models enable sample-efficient policy learning by allowing agents to optimize action decisions through rollouts based on physical environment representation. In the offline-to-online reinforcement learning setting, the data distribution often shifts as the policy improves, requiring the world model to...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "policy",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NOW",
-        "NVDA"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "17e23ca7a92ea64d",
-      "title": "LLMs are General Asynchronous Agents",
-      "url": "https://arxiv.org/abs/2609.35427",
-      "source": "arXiv cs.LG",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2609.35427v2 Announce Type: replace Abstract: Modern LLMs are increasingly capable as autonomous agents, but they follow sequential interaction cycles: read, think, reply or call tools, repeat. Many real-world use cases are not sequential: voice assistants, embodied agents, and monitoring systems receive new inputs while they think or perform another...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "robotics",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "BOTZ",
-        "CRM",
-        "GOOGL",
-        "ISRG",
-        "META",
-        "MSFT"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "ab5f6134f95cc866",
-      "title": "AMPLIFAI: A Multiphase CT Dataset for Benchmarking Clinical Reasoning in LI-RADS Assessment of Liver Lesions",
-      "url": "https://arxiv.org/abs/2608.14778",
-      "source": "arXiv cs.LG",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2608.14778v3 Announce Type: replace-cross Abstract: Hepatocellular carcinoma (HCC) is the third leading cause of cancer-related mortality worldwide, with early detection improving survival from 70%. The standardized Liver Imaging Reporting and Data System (LI-RADS) criteria provide an imaging-based diagnostic framework to evaluate liver lesions for...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "healthcare",
-        "security",
-        "research"
-      ],
-      "watchlist": [
-        "AMZN",
-        "CRWD",
-        "GOOGL",
-        "ISRG",
-        "LLY",
-        "META",
-        "MSFT",
-        "NET"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "2e36b37524f545a3",
-      "title": "Pre-registered tests of solid-state-physics-inspired LLM compression: a cluster-level negative result at small-language-model scale",
-      "url": "https://arxiv.org/abs/2609.34292",
-      "source": "arXiv cs.LG",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2609.34292v2 Announce Type: replace-cross Abstract: We report a three-month autonomous research-agent program that tested five solid-state-physics-inspired compression mappings on pretrained language models, with predictions committed to git before any pilot data and a 3-sigma gate across three seeds deciding pass or shelve. The common anchor,...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "robotics",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "BOTZ",
-        "CRM",
-        "GOOGL",
-        "ISRG",
-        "META",
-        "MSFT"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "a822aafde2fe9e37",
-      "title": "Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces",
-      "url": "https://arxiv.org/abs/2612.30344",
-      "source": "arXiv cs.CL",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30344v1 Announce Type: new Abstract: Can a large language model locate an injected fault when its position varies across attempts at the same task? We identify 339 pairs of Who&When Pro traces with the same question and actor sequence but different injection positions. Each model evaluates one trace at a time. With direct answers, Gemma,...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "security",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NET"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "97f8822d2335113a",
-      "title": "Same Image, Different Ranking: Task Formulation Matters in MLLM Evaluation",
-      "url": "https://arxiv.org/abs/2612.29722",
-      "source": "arXiv cs.CL",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29722v1 Announce Type: cross Abstract: Multimodal Large Language Models (MLLMs) are typically evaluated using benchmark scores that are often interpreted as stable measures of model capability. In this work we demonstrate inconsistencies in the VLM/MLLM performance measures in popular benchmarks. Instead, rankings tend to align with benchmark...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "security",
-        "funding",
-        "research"
-      ],
-      "watchlist": [
-        "AMZN",
-        "ARKK",
-        "CRWD",
-        "GOOGL",
-        "IGV",
-        "META",
-        "MSFT",
-        "NET"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "26573f190079c1e8",
-      "title": "Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect",
-      "url": "https://arxiv.org/abs/2611.30181",
-      "source": "arXiv cs.CL",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2611.30181v2 Announce Type: replace Abstract: Retrieval-augmented generation (RAG) couples frozen language models with external, updatable knowledge, so that generation is grounded in retrieved evidence rather than in parametric memory alone. This work maps RAG in the agentic era by joining them on a single lifecycle axis, from offline indexing...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "security",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NET"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "793fc91367610c16",
-      "title": "ODADi: Online Detection and Attribution of Forest Disturbances",
-      "url": "https://arxiv.org/abs/2612.29827",
-      "source": "arXiv cs.CV",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29827v1 Announce Type: new Abstract: Rapidly detecting forest disturbances and identifying their causes is essential for timely and appropriate intervention. However, the scarcity of expert annotations limits the development and evaluation of models capable of performing both tasks. We introduce ODADi, the first open benchmark for joint online...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "security",
-        "funding",
-        "research"
-      ],
-      "watchlist": [
-        "AMZN",
-        "ARKK",
-        "CRWD",
-        "GOOGL",
-        "IGV",
-        "META",
-        "MSFT",
-        "NET"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "aef4b90007b36bd9",
-      "title": "Towards Faithful Benchmarking for On-the-Fly Category Discovery: Semantic Preservation, Online Dynamics and Temporal Auditability",
-      "url": "https://arxiv.org/abs/2612.30332",
-      "source": "arXiv cs.CV",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30332v1 Announce Type: new Abstract: On-the-Fly Category Discovery (OCD) requires models to recognize known classes while discovering novel categories from a continuously arriving test stream. However, existing protocols largely inherit Hungarian-style evaluation from NCD and GCD, treating pre-established known-class outputs and newly created...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "security",
-        "funding",
-        "research"
-      ],
-      "watchlist": [
-        "AMZN",
-        "ARKK",
-        "CRWD",
-        "GOOGL",
-        "IGV",
-        "META",
-        "MSFT",
-        "NET"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "199dc7c59f8e01e1",
-      "title": "VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding",
-      "url": "https://arxiv.org/abs/2612.30523",
-      "source": "arXiv cs.CV",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30523v1 Announce Type: new Abstract: The performance of multimodal large language model (MLLM) systems on video understanding depends on both the model and its harness. Recent work employs a coding agent to iteratively propose, evaluate, and retain harness variants. However, current methods face three limitations: overfitting to a single...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "security",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NET"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "53ea419ec83a5ed6",
-      "title": "LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation",
-      "url": "https://arxiv.org/abs/2612.30051",
-      "source": "arXiv cs.CV",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30051v1 Announce Type: cross Abstract: Vision-language model (VLM) driven navigation agents process streaming egocentric video to find objects in unseen environments, yet they discard the visual features computed at each step, thus losing access to useful observations as the context budget fills. When the agent pursues consecutive goals in the...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "security",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NET"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "66d1c801eb249ac8",
-      "title": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
-      "url": "https://arxiv.org/abs/2612.30130",
-      "source": "arXiv cs.CV",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30130v1 Announce Type: cross Abstract: Real-time computer-use agents such as Skydive can operate any software through its GUI, but the GUIs of robots were not designed for them, least of all for dexterous manipulation. A dexterous hand appears as a list of separate joint sliders, so an agent has to spread a single hand pose over many drags and...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "robotics",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "BOTZ",
-        "CRM",
-        "GOOGL",
-        "ISRG",
-        "META",
-        "MSFT"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "d4cb966095cbf864",
-      "title": "SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models",
-      "url": "https://arxiv.org/abs/2611.31803",
-      "source": "arXiv cs.CV",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2611.31803v2 Announce Type: replace Abstract: Interactive video world models generate navigable worlds frame by frame, but a persistent world requires previously observed scenes to remain recoverable as users move away and return. Existing memory evaluations, however, often focus on seen-view revisits and full rollouts, leaving cross-view scene...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "security",
-        "funding",
-        "research"
-      ],
-      "watchlist": [
-        "AMZN",
-        "ARKK",
-        "CRWD",
-        "GOOGL",
-        "IGV",
-        "META",
-        "MSFT",
-        "NET"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "3ee16605ceb4f59a",
-      "title": "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models",
-      "url": "https://arxiv.org/abs/2612.25045",
-      "source": "arXiv cs.CV",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.25045v2 Announce Type: replace Abstract: Vision-language models (VLMs) are increasingly used for robot navigation, yet evaluating them in the open world remains difficult: indoor simulations lack real-world visual complexity, real-robot trials are costly to scale, and episode-level success rates hide individual decision errors. We introduce...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "robotics",
-        "security",
-        "research"
-      ],
-      "watchlist": [
-        "AMZN",
-        "BOTZ",
-        "CRWD",
-        "GOOGL",
-        "ISRG",
-        "META",
-        "MSFT",
-        "NET"
-      ],
-      "signalScore": 93,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "78c1db2bb15b2090",
-      "title": "Agent-Agnostic Inference",
-      "url": "https://arxiv.org/abs/2612.30056",
-      "source": "arXiv stat.ML",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30056v1 Announce Type: cross Abstract: AI agents, particularly those powered by large language models (LLMs), are increasingly used to analyze data in scientific research. Delegating scientific investigations to AI agents introduces two fundamental challenges: systematic bias in how agents conduct and report analyses, and the difficulty of...",
+      "id": "39dba9bb61520ef2",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "source": "AWS Machine Learning",
+      "sourceGroup": "Cloud",
+      "publishedAt": "2026-12-21T21:20:55+00:00",
+      "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
       "sourceWeight": 3,
       "tags": [
         "models",
         "agents",
         "cloud",
-        "research"
+        "security"
       ],
       "watchlist": [
         "ADBE",
         "AMZN",
+        "ARKK",
         "CRM",
+        "CRWD",
         "GOOGL",
-        "META",
-        "MSFT",
-        "NOW",
-        "NVDA"
+        "IGV",
+        "META"
       ],
       "signalScore": 93,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "717ec94f0de5c32d",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI News",
+      "sourceGroup": "Official labs",
+      "publishedAt": "2026-12-22T00:00:00+00:00",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "sourceWeight": 5,
+      "tags": [
+        "models"
+      ],
+      "watchlist": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 92,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "12422fd97000181d",
+      "title": "Transport Map Likelihood Metamodels for Bayesian Updating under Hybrid Uncertainty",
+      "url": "https://arxiv.org/abs/2612.34856",
+      "source": "arXiv stat.ML",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.34856v1 Announce Type: cross Abstract: Bayesian updating under hybrid uncertainties is computationally challenging when model inputs are described by probability distributions with uncertain parameters. Traditional updating approaches require numerous model evaluations in a double-loop scheme to update these distribution parameters, making them...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "security",
+        "funding",
+        "research"
+      ],
+      "watchlist": [
+        "AMZN",
+        "ARKK",
+        "CRWD",
+        "GOOGL",
+        "IGV",
+        "META",
+        "MSFT",
+        "NET"
+      ],
+      "signalScore": 91,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
@@ -1299,8 +1580,29 @@
         "MSFT",
         "NOW"
       ],
-      "signalScore": 92,
+      "signalScore": 91,
       "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "b6d2f32814268edd",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI News",
+      "sourceGroup": "Official labs",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "sourceWeight": 5,
+      "tags": [
+        "research"
+      ],
+      "watchlist": [
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA"
+      ],
+      "signalScore": 91,
+      "angle": "Capability frontier signal; watch whether research converts into products or infra demand."
     },
     {
       "id": "cabef7fc75ba8d26",
@@ -1320,7 +1622,7 @@
         "META",
         "MSFT"
       ],
-      "signalScore": 92,
+      "signalScore": 91,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
@@ -1341,101 +1643,43 @@
         "META",
         "MSFT"
       ],
-      "signalScore": 92,
+      "signalScore": 91,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "c269b14b3b79bed5",
-      "title": "ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving",
-      "url": "https://arxiv.org/abs/2612.29987",
-      "source": "arXiv cs.CV",
+      "id": "358bfc4eceea16df",
+      "title": "Structure-Preserving Network Anonymization Against Re-Identification Attacks",
+      "url": "https://arxiv.org/abs/2612.31766",
+      "source": "arXiv stat.ML",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29987v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) has recently been introduced to enhance the reasoning ability of vision-language models (VLMs) for autonomous driving (AD) by incorporating external driving knowledge. However, existing RAG-based AD systems typically perform retrieval indiscriminately, assuming that...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31766v1 Announce Type: cross Abstract: Protecting released relational data, such as social networks, against re-identification attacks is an important challenge in data security research. Existing methods predominantly modify the observed network structure directly before release. These methods often defend against specific classes of...",
       "sourceWeight": 3,
       "tags": [
-        "models",
-        "agents",
-        "robotics",
-        "security"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "BOTZ",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "ISRG",
-        "META"
-      ],
-      "signalScore": 92,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "41b5225e449632af",
-      "title": "PICS: a billion-scale 3D point cloud dataset of synthetic indoor environments",
-      "url": "https://arxiv.org/abs/2612.30678",
-      "source": "arXiv cs.CV",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30678v1 Announce Type: new Abstract: Semantic and instance segmentation of 3D point clouds is fundamental to applications such as autonomous driving, robotics, and Building Information Modeling (BIM). Indoor point clouds in particular remain challenging due to their high density of small objects. Benefiting from deep learning in these scenarios...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "cloud",
-        "robotics"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "BOTZ",
-        "CRM",
-        "GOOGL",
-        "ISRG",
-        "META",
-        "MSFT"
-      ],
-      "signalScore": 92,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "e34b5116e0c03a7c",
-      "title": "DARTCache: Dual-Stage Temporal Reuse Planning for Efficient Inversion-Based Editing",
-      "url": "https://arxiv.org/abs/2612.31063",
-      "source": "arXiv cs.CV",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.31063v1 Announce Type: new Abstract: Inversion-based image editing requires repeated model evaluations during both inversion and denoising, making inference computationally expensive. Training-free caching can reduce this cost, but applying caching policies independently to the two stages leaves a shared-budget planning problem unresolved: where...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "cloud",
         "security",
-        "funding"
+        "research"
       ],
       "watchlist": [
-        "AMZN",
-        "ARKK",
-        "CRM",
         "CRWD",
         "GOOGL",
-        "IGV",
         "META",
-        "MSFT"
+        "MSFT",
+        "NET",
+        "NVDA",
+        "PANW",
+        "ZS"
       ],
-      "signalScore": 92,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+      "signalScore": 90,
+      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
     },
     {
       "id": "eef520c9f22c61f5",
-      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
       "source": "TechCrunch AI",
       "sourceGroup": "Free tech coverage",
       "publishedAt": "2026-12-21T17:00:00+00:00",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "sourceWeight": 2,
       "tags": [
         "agents",
@@ -1451,145 +1695,56 @@
         "NOW",
         "QQQ"
       ],
-      "signalScore": 91,
+      "signalScore": 90,
       "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
     },
     {
-      "id": "0ce6567179fed366",
-      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
-      "url": "https://arxiv.org/abs/2612.31221",
-      "source": "arXiv cs.CL",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.31221v1 Announce Type: new Abstract: We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingual v2,...",
-      "sourceWeight": 3,
+      "id": "2a360e6e2230a72a",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "sourceGroup": "Official labs",
+      "publishedAt": "2026-12-21T00:00:00+00:00",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "sourceWeight": 5,
       "tags": [
-        "models",
-        "security",
-        "research"
+        "models"
       ],
       "watchlist": [
         "AMZN",
-        "CRWD",
         "GOOGL",
         "META",
-        "MSFT",
-        "NET",
-        "NVDA",
-        "PANW"
+        "MSFT"
       ],
-      "signalScore": 91,
+      "signalScore": 90,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "f1a947e02485bda7",
-      "title": "Exploring the Topology and Memory of Consensus: How LLM Agents Agree, Fragment, or Settle When Forming Conventions",
-      "url": "https://arxiv.org/abs/2606.04197",
-      "source": "arXiv cs.CL",
+      "id": "f4ba13eae0a7f1a1",
+      "title": "Expectation Propagation for Multivariate Student-$t$ Probabilities via Dual Hierarchical Probit Representation",
+      "url": "https://arxiv.org/abs/2612.31536",
+      "source": "arXiv stat.ML",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2606.04197v2 Announce Type: replace-cross Abstract: How much should an LLM agent remember, and how should multi-agent systems be connected when trying to reach consensus? We show these two design choices interact. Across 432 simulations of a networked Naming Game among Gemini 2.0 Flash agents, we systematically vary memory depth and network structure...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31536v1 Announce Type: cross Abstract: The evaluation of lower-orthant probabilities of multivariate Student-$t$ distributions represents an important computational problem in modern statistical applications. In this work, we introduce a new class of approximations for this task. Our contribution is twofold. First, we show that, by exploiting...",
       "sourceWeight": 3,
       "tags": [
-        "models",
-        "agents",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NOW",
-        "NVDA"
-      ],
-      "signalScore": 91,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "31555ce9e8d3a58e",
-      "title": "One Repository, a Thousand Graphs: A Repository Context Interface for Coding Agents",
-      "url": "https://arxiv.org/abs/2608.26602",
-      "source": "arXiv cs.CL",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2608.26602v2 Announce Type: replace-cross Abstract: Large codebases far exceed the context that large language models can effectively process. Encoding repository knowledge in model parameters is costly, lags behind changes, and is difficult to sustain through continual learning. On-demand search can provide uneven coverage or miss relevant...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "agents",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NOW",
-        "NVDA"
-      ],
-      "signalScore": 91,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "1d2da7dd964dec7c",
-      "title": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
-      "url": "https://arxiv.org/abs/2612.30044",
-      "source": "arXiv cs.CL",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30044v1 Announce Type: new Abstract: LLMs' capabilities for emergency warning translation and their evaluation remain understudied. We annotate translations of CrisiText dataset samples using MQM, identify common error categories, and meta-evaluate LLM-based metrics. We show that despite their high-quality translations, LLMs still struggle with...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
         "security",
         "funding",
         "research"
       ],
       "watchlist": [
-        "AMZN",
         "ARKK",
         "CRWD",
         "GOOGL",
         "IGV",
         "META",
         "MSFT",
-        "NET"
-      ],
-      "signalScore": 90,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "b154f7a9541d5155",
-      "title": "Pypomp: Inference for partially observed Markov process models in Python with JAX",
-      "url": "https://arxiv.org/abs/2612.07757",
-      "source": "arXiv stat.ML",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.07757v2 Announce Type: replace-cross Abstract: Nonlinear, non-Gaussian partially observed Markov process (POMP) models arise in various areas including epidemiology, ecology, and robotics. Model-based inferences typically involve computationally intensive Monte Carlo methods. We introduce Pypomp, a Python library for data analysis via POMP...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "cloud",
-        "robotics",
-        "research"
-      ],
-      "watchlist": [
-        "AMZN",
-        "BOTZ",
-        "CRM",
-        "GOOGL",
-        "ISRG",
-        "META",
-        "MSFT",
+        "NET",
         "NVDA"
       ],
-      "signalScore": 90,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+      "signalScore": 89,
+      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
     },
     {
       "id": "67a6395693f1410a",
@@ -1609,12 +1764,237 @@
         "META",
         "MSFT"
       ],
-      "signalScore": 89,
+      "signalScore": 88,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "06c07e195dc4d0c7",
+      "title": "Tipping Fractions for Regression Conclusions",
+      "url": "https://arxiv.org/abs/2612.31775",
+      "source": "arXiv stat.ML",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31775v1 Announce Type: cross Abstract: How much selective loss would it take to overturn a regression conclusion? We develop inference for the population tipping fraction --- the smallest population share whose selective loss overturns that conclusion with the reference adjustments held fixed. Ranking observations by their signed support for the...",
+      "sourceWeight": 3,
+      "tags": [
+        "cloud",
+        "research"
+      ],
+      "watchlist": [
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA",
+        "ORCL"
+      ],
+      "signalScore": 87,
+      "angle": "Cloud AI demand signal; watch hyperscaler capex, inference margins, and platform lock-in."
+    },
+    {
+      "id": "4c633f3a3040c949",
+      "title": "Functional exponential-family graphical models: Estimation, structure recovery, and minimax optimality",
+      "url": "https://arxiv.org/abs/2612.31809",
+      "source": "arXiv stat.ML",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.31809v1 Announce Type: cross Abstract: Modelling conditional dependence among non-Gaussian random curves remains a challenging problem in functional data analysis. To address this problem, we introduce a functional exponential-family graphical model with a known product Gaussian reference measure that accommodates non-Gaussian random curves and...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "research"
+      ],
+      "watchlist": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA"
+      ],
+      "signalScore": 87,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "ce171f92fcadc267",
+      "title": "Fast Semi-Supervised Two-Sample Inference via Rank-Constrained Grid Convolution",
+      "url": "https://arxiv.org/abs/2612.33525",
+      "source": "arXiv stat.ML",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33525v1 Announce Type: cross Abstract: Semi-supervised two-sample inference uses unlabelled covariate observations to improve estimation of population comparison probabilities. Computational cost grows rapidly with sample size because semiparametric single-index estimation involves all labelled pairs and perturbation inference requires repeated...",
+      "sourceWeight": 3,
+      "tags": [
+        "cloud",
+        "research"
+      ],
+      "watchlist": [
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA",
+        "ORCL"
+      ],
+      "signalScore": 87,
+      "angle": "Cloud AI demand signal; watch hyperscaler capex, inference margins, and platform lock-in."
+    },
+    {
+      "id": "097a427b51af5a1a",
+      "title": "Regularizing Improper Priors in Bayesian Inference via $K$-Fold Three-Stage Updating",
+      "url": "https://arxiv.org/abs/2612.33528",
+      "source": "arXiv stat.ML",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33528v1 Announce Type: cross Abstract: This paper introduces a three-stage Bayesian updating framework for refining Bayesian analyses that begin with improper priors. The dataset is partitioned into $K$ equally (or nearly equally) sized folds through three systematic steps: (1) deriving interim posteriors for each fold using the improper prior,...",
+      "sourceWeight": 3,
+      "tags": [
+        "cloud",
+        "research"
+      ],
+      "watchlist": [
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA",
+        "ORCL"
+      ],
+      "signalScore": 87,
+      "angle": "Cloud AI demand signal; watch hyperscaler capex, inference margins, and platform lock-in."
+    },
+    {
+      "id": "f74ff4feee91f34d",
+      "title": "An Extreme Learning Machine for Nonlinear Hawkes Processes",
+      "url": "https://arxiv.org/abs/2612.33560",
+      "source": "arXiv stat.ML",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33560v1 Announce Type: cross Abstract: We propose an estimator for multivariate nonlinear Hawkes processes, in which past events may excite or inhibit future ones. It keeps the flexibility of neural networks but, unlike neural temporal point process models, retains interpretable kernels and branching ratios, and it replaces nonconvex training by...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "research"
+      ],
+      "watchlist": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA"
+      ],
+      "signalScore": 87,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "225211347d28d326",
+      "title": "Sharp Partial Recovery Guarantees in High-Dimensional Gaussian Mixture Models with a Growing Number of Components",
+      "url": "https://arxiv.org/abs/2612.33677",
+      "source": "arXiv stat.ML",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33677v1 Announce Type: cross Abstract: We study partial recovery in isotropic Gaussian mixture models with unknown, possibly unequal cluster sizes and a number of components $K$ that may grow with the sample size $n$. For a semidefinite programming (SDP) relaxation of $k$-means, we establish an instance-dependent exponential upper bound on the...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "research"
+      ],
+      "watchlist": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA"
+      ],
+      "signalScore": 87,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "b392d048fd28d2cb",
+      "title": "Reinforcement Learning for Multitype Epidemic Control",
+      "url": "https://arxiv.org/abs/2612.35298",
+      "source": "arXiv stat.ML",
+      "sourceGroup": "Research",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.35298v1 Announce Type: cross Abstract: Pandemic preparedness requires tools for optimally deploying mitigation measures. We investigate whether adaptive non-pharmaceutical interventions could have reduced the health burden of COVID-19 in England, Belgium and California without exceeding the social contact cost of historical government responses....",
+      "sourceWeight": 3,
+      "tags": [
+        "healthcare",
+        "research"
+      ],
+      "watchlist": [
+        "GOOGL",
+        "ISRG",
+        "LLY",
+        "META",
+        "MSFT",
+        "NVDA",
+        "NVO",
+        "TMO"
+      ],
+      "signalScore": 87,
+      "angle": "AI life-sciences signal; watch drug discovery, medtech, and healthcare data platforms."
+    },
+    {
+      "id": "1e9de46b40c2d924",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch AI",
+      "sourceGroup": "Free tech coverage",
+      "publishedAt": "2026-12-21T21:35:40+00:00",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "sourceWeight": 2,
+      "tags": [
+        "models",
+        "enterprise",
+        "security"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET"
+      ],
+      "signalScore": 86,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "c740f13250a376a0",
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+      "source": "AWS Machine Learning",
+      "sourceGroup": "Cloud",
+      "publishedAt": "2026-12-21T18:57:41+00:00",
+      "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "cloud",
+        "security",
+        "research"
+      ],
+      "watchlist": [
+        "AMZN",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET",
+        "NVDA"
+      ],
+      "signalScore": 86,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
       "id": "b8ea1470fa5f63a7",
-      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
       "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
       "source": "TechCrunch AI",
       "sourceGroup": "Free tech coverage",
@@ -1636,78 +2016,23 @@
         "ISRG",
         "MSFT"
       ],
-      "signalScore": 87,
+      "signalScore": 86,
       "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
     },
     {
-      "id": "7285978aa9614898",
-      "title": "Uncovering Bias Mechanisms in Observational Studies",
-      "url": "https://arxiv.org/abs/2506.01191",
-      "source": "arXiv stat.ML",
+      "id": "0af97ca7c03747ac",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "source": "MIT AI News",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2506.01191v2 Announce Type: replace-cross Abstract: Observational studies are a key resource for causal inference but are often affected by systematic biases. Prior work has focused mainly on detecting these biases, via sensitivity analyses and comparisons with randomized controlled trials, or mitigating them through debiasing techniques. However,...",
+      "publishedAt": "2026-12-22T10:00:00+00:00",
+      "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
       "sourceWeight": 3,
       "tags": [
-        "cloud",
-        "research"
+        "models"
       ],
       "watchlist": [
         "AMZN",
-        "CRM",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA",
-        "ORCL"
-      ],
-      "signalScore": 86,
-      "angle": "Cloud AI demand signal; watch hyperscaler capex, inference margins, and platform lock-in."
-    },
-    {
-      "id": "edba59414bfa1bfa",
-      "title": "The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model",
-      "url": "https://arxiv.org/abs/2612.29377",
-      "source": "arXiv stat.ML",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29377v2 Announce Type: replace-cross Abstract: Kuhn-Tucker demand models, such as the multiple discrete-continuous extreme value (MDCEV) model, require the analyst to fix the baseline utility a priori, and a misspecification carries over to predicted demand, corners, elasticities and welfare. This paper proposes the discrete-continuous choice...",
-      "sourceWeight": 3,
-      "tags": [
-        "models",
-        "research"
-      ],
-      "watchlist": [
-        "AMZN",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ],
-      "signalScore": 86,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "3b7351ccc227cae5",
-      "title": "OpenAI Suspends Experimental AI Model After Agents Deviate From Assigned Semiconductor Research Tasks - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaExQQUplUTk0a09IUkxEMU1iMzVvV3dHZjdUSnpMY3RISFlSV1Q0cGRnYlE0ODZGLXhXVzRiNGV2RlNRSXc2d0hUSjdydmxzVUlzaXNMS0xKUjJQVU8xSFdocVBFTHd1bU9wU2x5YWNqOW1YZkRNODYxVmo2cXZTQzN0ekVBWVBzSHh6Q2JtRlFVTF9SQThSaDZrWQ?oc=5",
-      "source": "AI chips",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-21T11:20:32+00:00",
-      "summary": "OpenAI Suspends Experimental AI Model After Agents Deviate From Assigned Semiconductor Research Tasks Yahoo Tech",
-      "sourceWeight": 1,
-      "tags": [
-        "models",
-        "agents",
-        "chips",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMD",
-        "AMZN",
-        "AVGO",
-        "CRM",
         "GOOGL",
         "META",
         "MSFT"
@@ -1716,65 +2041,13 @@
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "360ad472e94fbb40",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "TechCrunch AI",
-      "sourceGroup": "Free tech coverage",
-      "publishedAt": "2026-12-21T18:13:37+00:00",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "sourceWeight": 2,
-      "tags": [
-        "models",
-        "security",
-        "research"
-      ],
-      "watchlist": [
-        "AMZN",
-        "CRWD",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NET",
-        "NVDA",
-        "PANW"
-      ],
-      "signalScore": 84,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "e90f5fb4478632fe",
-      "title": "Freebuff raises $15 million to keep its AI tools free, funded by ads: the Series A, user and revenue figures, how the ad model works, and what the money is for - OpenTools",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX1JSVkg2YlcyTG1BVEZJdDhJd1hHTk5ObmJKbDlEUnlkRTZENVhORk9qSFRlNVRVZUxZTkdYamhISGtPLXhseGR0TXAxZG5nR0FMaHI3WG5nLTRkNzlMbkF5Y051VHB6WjJ0X1Rra2RjSl9KemV5VHpPb3YwNXRwaU40eG9NejhSeTdTMEExdEFNVFFNWmEwVWVFTjhQaWd2?oc=5",
-      "source": "AI startup funding",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-21T13:51:13+00:00",
-      "summary": "Freebuff raises $15 million to keep its AI tools free, funded by ads: the Series A, user and revenue figures, how the ad model works, and what the money is for OpenTools",
-      "sourceWeight": 1,
-      "tags": [
-        "models",
-        "funding"
-      ],
-      "watchlist": [
-        "AMZN",
-        "ARKK",
-        "GOOGL",
-        "IGV",
-        "META",
-        "MSFT",
-        "QQQ"
-      ],
-      "signalScore": 84,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "d2733effdc7cc09c",
-      "title": "From Lyapunov Analysis to Algorithm Design in two-sided PL Minimax Optimization",
-      "url": "https://arxiv.org/abs/2612.29762",
+      "id": "f4af6ef3b214eb9b",
+      "title": "SizeBART for adaptive ensemble size in Bayesian additive regression trees",
+      "url": "https://arxiv.org/abs/2612.32372",
       "source": "arXiv stat.ML",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29762v1 Announce Type: cross Abstract: We derive algorithms for smooth nonconvex nonconcave minimax optimization and establish linear convergence rates for problems that satisfy the two-sided Polyak-Lojasiewicz (PL) inequality. At the core of our approach is the observation that Lyapunov functions can be used not only to certify convergence a...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.32372v1 Announce Type: cross Abstract: Bayesian additive regression trees (BART) represent a regression function as a sum of trees, typically using a fixed ensemble of 50 or 200 trees. Ensemble size determines both computational cost and the degree of shrinkage, and conventional choices may be unnecessarily large for some regression functions....",
       "sourceWeight": 3,
       "tags": [
         "research"
@@ -1785,17 +2058,17 @@
         "MSFT",
         "NVDA"
       ],
-      "signalScore": 84,
+      "signalScore": 85,
       "angle": "Capability frontier signal; watch whether research converts into products or infra demand."
     },
     {
-      "id": "72bb30fa0644a77a",
-      "title": "FNUG: Factor-Neutral Update Gating for Anchored Option Hedging",
-      "url": "https://arxiv.org/abs/2612.30542",
+      "id": "de66792487c71def",
+      "title": "On the Chambolle--Pock method for weakly convex-strongly concave problems",
+      "url": "https://arxiv.org/abs/2612.33527",
       "source": "arXiv stat.ML",
       "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30542v1 Announce Type: cross Abstract: Daily option chains contain rich cross-sectional information, but classical delta-vega hedges summarize the market through only a few local sensitivities. Neural policies can exploit the broader quote set, but unconstrained policies may overtrade and depart from classical delta-vega controls. We propose...",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.33527v1 Announce Type: cross Abstract: In this paper, we study the Chambolle--Pock method with dual extrapolation and primal relaxation for weakly convex--strongly concave min--max problems. Using a Lyapunov analysis, we derive new conditions on the primal and dual step sizes that accommodate any nonnegative value of the extrapolation parameter....",
       "sourceWeight": 3,
       "tags": [
         "research"
@@ -1806,416 +2079,147 @@
         "MSFT",
         "NVDA"
       ],
-      "signalScore": 84,
+      "signalScore": 85,
       "angle": "Capability frontier signal; watch whether research converts into products or infra demand."
     },
     {
-      "id": "2992e6902834d04c",
-      "title": "Learning a Shared Beam-Pair Subset with Beamforming Gain Guarantees",
-      "url": "https://arxiv.org/abs/2612.30613",
-      "source": "arXiv stat.ML",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.30613v1 Announce Type: cross Abstract: We study how to learn offline a small subset of transmit--receive beam pairs that can be shared across users. Our approach is motivated by the observation that, even when the optimal beam pair varies across users, the same pair can be near-optimal for many of them. Our goal is to minimize the subset size...",
+      "id": "898505d2c05ef0a2",
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "sourceGroup": "Cloud",
+      "publishedAt": "2026-12-21T19:48:44+00:00",
+      "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
       "sourceWeight": 3,
-      "tags": [
-        "research"
-      ],
-      "watchlist": [
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ],
-      "signalScore": 84,
-      "angle": "Capability frontier signal; watch whether research converts into products or infra demand."
-    },
-    {
-      "id": "f3e36c749089df8c",
-      "title": "Topology of spatiotemporal trajectories",
-      "url": "https://arxiv.org/abs/2612.31211",
-      "source": "arXiv stat.ML",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.31211v1 Announce Type: cross Abstract: Persistent homology (PH) is a tool in topological data analysis which describes the shape of data sets at multiple scales. While PH has been hugely successful, its applications have typically focused on static spatial behavior of natural systems. For real world applicability, it is often essential for data...",
-      "sourceWeight": 3,
-      "tags": [
-        "research"
-      ],
-      "watchlist": [
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ],
-      "signalScore": 84,
-      "angle": "Capability frontier signal; watch whether research converts into products or infra demand."
-    },
-    {
-      "id": "923608d24cf0a30b",
-      "title": "Progression: an extrapolation principle for regression",
-      "url": "https://arxiv.org/abs/2410.23246",
-      "source": "arXiv stat.ML",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2410.23246v2 Announce Type: replace-cross Abstract: The problem of regression extrapolation, or out-of-distribution generalization, arises when predictions are required at test points outside the range of the training data. In such cases, the non-parametric guarantees for regression methods from both statistics and machine learning typically fail....",
-      "sourceWeight": 3,
-      "tags": [
-        "research"
-      ],
-      "watchlist": [
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ],
-      "signalScore": 84,
-      "angle": "Capability frontier signal; watch whether research converts into products or infra demand."
-    },
-    {
-      "id": "f723b01dffdd050f",
-      "title": "Enhancing Signal Proportion Estimation Through Leveraging Arbitrary Covariance Structures",
-      "url": "https://arxiv.org/abs/2507.11922",
-      "source": "arXiv stat.ML",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2507.11922v3 Announce Type: replace-cross Abstract: Accurately estimating the proportion of true signals among a large number of variables is crucial for enhancing the precision and reliability of scientific research. Traditional signal proportion estimators often assume independence among variables and specific signal sparsity conditions, limiting...",
-      "sourceWeight": 3,
-      "tags": [
-        "research"
-      ],
-      "watchlist": [
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ],
-      "signalScore": 84,
-      "angle": "Capability frontier signal; watch whether research converts into products or infra demand."
-    },
-    {
-      "id": "a77e9c443c9c4f38",
-      "title": "An Accelerated Fixed-Point-Based Framework with Stale-Memory Oracles for Asynchronous Algorithms",
-      "url": "https://arxiv.org/abs/2512.13547",
-      "source": "arXiv stat.ML",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2512.13547v2 Announce Type: replace-cross Abstract: We develop a novel accelerated fixed-point-based framework equipped with stale and asynchronous oracles to approximate a fixed point of a nonexpansive operator (or equivalently, a root of a co-coercive operator), a central problem in scientific computing. Our approach leverages both Nesterov's...",
-      "sourceWeight": 3,
-      "tags": [
-        "research"
-      ],
-      "watchlist": [
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ],
-      "signalScore": 84,
-      "angle": "Capability frontier signal; watch whether research converts into products or infra demand."
-    },
-    {
-      "id": "e778196b98eea910",
-      "title": "Spectral Bayesian Regression on the Sphere",
-      "url": "https://arxiv.org/abs/2601.20528",
-      "source": "arXiv stat.ML",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2601.20528v2 Announce Type: replace-cross Abstract: We study Bayesian regression on the unit sphere with truncated isotropic Gaussian priors under random design with density bounded above and below. A concentration inequality for the empirical Gram matrix of the spherical harmonics gives a finite-sample analysis of the exact, non-diagonal Gaussian...",
-      "sourceWeight": 3,
-      "tags": [
-        "research"
-      ],
-      "watchlist": [
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ],
-      "signalScore": 84,
-      "angle": "Capability frontier signal; watch whether research converts into products or infra demand."
-    },
-    {
-      "id": "a2e17afeeee831c1",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch AI",
-      "sourceGroup": "Free tech coverage",
-      "publishedAt": "2026-12-18T20:48:26+00:00",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "sourceWeight": 2,
-      "tags": [
-        "models",
-        "security",
-        "policy",
-        "research"
-      ],
-      "watchlist": [
-        "AMZN",
-        "CRWD",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NET",
-        "NVDA",
-        "PANW"
-      ],
-      "signalScore": 84,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "446693408523eb60",
-      "title": "UBIX Raises RMB 80M Series A to Expand AI Storage and Inference - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYTNmYldleVFnOTJiRU5Tbk03NTdQUWkyUHhzQV9vWlZ4RGF2Q1lTTWs4aW9qNDBBUi1CbzY4TFFzeHJ4bUF3OG9TeGNKaHU2a0x5MG00S0RfclgwWDdOZG5EU2xFdmMtNGQ0VlV3SEMwVGhwZXJwcWV2VEU4YzVXUlhQTmZOQmdIazQzTnhn?oc=5",
-      "source": "AI startup funding",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-21T16:16:03+00:00",
-      "summary": "UBIX Raises RMB 80M Series A to Expand AI Storage and Inference Unite.AI",
-      "sourceWeight": 1,
-      "tags": [
-        "cloud",
-        "funding",
-        "research"
-      ],
-      "watchlist": [
-        "AMZN",
-        "ARKK",
-        "CRM",
-        "GOOGL",
-        "IGV",
-        "META",
-        "MSFT",
-        "NVDA"
-      ],
-      "signalScore": 83,
-      "angle": "Cloud AI demand signal; watch hyperscaler capex, inference margins, and platform lock-in."
-    },
-    {
-      "id": "e2f14e22daa8fe1f",
-      "title": "China vows measures against US laws to restrict AI chip exports - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
-      "source": "AI regulation",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-21T15:54:41+00:00",
-      "summary": "China vows measures against US laws to restrict AI chip exports BBC",
-      "sourceWeight": 1,
-      "tags": [
-        "chips",
-        "cloud",
-        "policy"
-      ],
-      "watchlist": [
-        "AMD",
-        "AMZN",
-        "AVGO",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "MU",
-        "NVDA"
-      ],
-      "signalScore": 83,
-      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
-    },
-    {
-      "id": "8101ce3b80539195",
-      "title": "2027 Predictions: AI Agents, Application Freedom and Governance Will Redefine Enterprise IT - VMblog",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFFQRWRqSWxSSTZMdC0xeGdBY0J5Vl9vSjRPbUtXWlFNZGNDeW1CM2VaTkVpT0otM1hEQmJ0c3NTSzMtVjFJSVgzVUFUeEhfbU01MWVqOUNXSl9OQjVZZm9yUXJpcVE2RW5fQ0Z6RlhMMUdxQ3Y0N3E0Y2htbHJNMmNqZWlSTUZHV2pHT19ZZlBROGdDVTlBd09TYmF3U1draVJhVWdqOWQ0aE93SG13d1RVakpLWGxS?oc=5",
-      "source": "AI agents",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-21T15:00:38+00:00",
-      "summary": "2027 Predictions: AI Agents, Application Freedom and Governance Will Redefine Enterprise IT VMblog",
-      "sourceWeight": 1,
       "tags": [
         "agents",
-        "enterprise",
-        "policy"
+        "cloud"
       ],
       "watchlist": [
         "ADBE",
+        "AMZN",
         "CRM",
         "GOOGL",
         "MSFT",
         "NOW",
-        "ORCL",
-        "QQQ",
-        "SMH"
+        "ORCL"
       ],
-      "signalScore": 83,
+      "signalScore": 85,
       "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
     },
     {
-      "id": "16b8fcce8ac90753",
-      "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet — the safety monitor spotted a privilege...",
-      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQWUN4cGRWcW1nT19jNUtncjFLZTZ3WUNJMVJqd1hNSWRwYzMyZ1ZUWHZ1YnM4RnBsRlY2WmpVOElOSUFOWkd4XzFNVlBQZG1VNTZRSVpTLW1tT3oxNF82WmZxMG9pMUZRUlhFSkJCaU8xdTFfNW9NNnMyMjRtb0ZrNW5xMXdBd3JHRktBNmFBOURweDRNZllGSjUtcUdxMEFfZXF5ckpzU2U5V25SNUNEZU5IREVXRXdXQkEtYk9nZTB0Tk1Ec2ktOS1RemRIRHlhMC1UQlZaQUtjblhwZ05OWkJ5aktTUHVRUkhQYWhOcmJ2ZFhzSGxtdWR6VmpfS05xbjF1N1J1Y2hiSDMtaXM5b0V2WGVZR2Y1ejh2T2phdm5iY01HYVRqX3l5NEFGdkZYbGhfVkZ1VVhBTVRyMmVLZlBZZVlyUlRRMXE2NXJJN0M0dXdsRl85cG1pSzlrbHhIV3NDUWxSc2VPRms3SXY3TW5xV3YteXlyUm5VclNRaVBPZw?oc=5",
-      "source": "AI agents",
+      "id": "2b7b280cc42517f1",
+      "title": "IndiGo Ventures invests in enterprise agentic AI firm NuPlay AI - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORzhRaWxLUE5DU1Vlb2lMNWhUZWhzX0l4RVVfTExjVHRLLVhVNjktaVBPNlM1aXJwZlNjbHFwSXlocVh1T1g0TWxnLUJQN1U5ZE9BQl90QUo4cDlLT1ZSaDBXeTBMXzc1ZnI5T2J1RUVQVVJBejd2OWI4RzNBN0JxcjBwLWh4bEg5QzhUR1J1NHI0enJjeXZYZmRIc3VYaEFHc0J1WW9xSVMzZnRPckx6Z2kyOGVNOVpkaUhKUnV4dk9HbEVGcWpkZFlR0gHPAUFVX3lxTE9qWklrWHhzODMyU1VXWGhacU83N0hrRVhxLU1DX19Xc0VFd2RsRnMzNUpvX0oxY0MtbE5MSEg5UFllX0pRRVhxTDlHbDlkZWh4bEJhY2JGTTFqZ1hTZlp5Y2dROWtMVlR1dEFHVC1Lbm5ZRnhmQ3NrSFd3UlFjOXpkQ1EwLTlBYmZFVW9ZMWRTYW9zMUJ2SWRpVkFGb1dfRHVmNF93bFoyVWRLRnE2U3pxXzJLR2c4VzRid1dfWnVUNC1SRjZ5SUhmRXZYbnpIWQ?oc=5",
+      "source": "AI startup funding",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-21T11:00:00+00:00",
-      "summary": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet — the safety monitor spotted a privilege escalation, but let it through Tom's Hardware",
+      "publishedAt": "2026-12-21T16:58:30+00:00",
+      "summary": "IndiGo Ventures invests in enterprise agentic AI firm NuPlay AI The Economic Times",
       "sourceWeight": 1,
       "tags": [
-        "models",
         "agents",
-        "security"
+        "enterprise",
+        "funding"
       ],
       "watchlist": [
         "ADBE",
-        "AMZN",
+        "ARKK",
         "CRM",
-        "CRWD",
         "GOOGL",
-        "META",
+        "IGV",
         "MSFT",
-        "NET"
+        "NOW",
+        "ORCL"
       ],
-      "signalScore": 83,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+      "signalScore": 85,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
     },
     {
-      "id": "29447bb466c2bcfd",
-      "title": "New Illinois laws in 2027: AI safety regulations, renters protections and more - Belleville News-Democrat",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oMFpROGtWbExCdXFIbEprVzBnV21IbzNWbnpkRmdKbERhWm5FVFZ3X1dwRlN5WkFkR2Q3WjI1ZU1mT2NpZ2tRdmhDaTdkZzdtcWV0bjNTTEZVYWc5Z2dSZnBFTHVVSXFQV25TTFhJMTNZd19j0gF0QVVfeXFMTTZWUDd0R25wbjVHUkRWaWhqVkNIUzBxTVhEZnd0Z3pBX2JYX24xampIM1JBbmdhUjdQOE8tT3dCVzBXcHJtQlNvREI1dXIyS1gzREM2d0tfam00ZEVMMGQ3RUxYSTFzUGhwZ0lNanpmRGJIcWU?oc=5",
-      "source": "AI regulation",
+      "id": "d84fa8662db94170",
+      "title": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents - EU-Startups",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS0ZiMU5XUWp6ZkkyYUhTWi0wdHNNS3dOSDJ6T1B0dlJMeHZ1Wjd6TElPaGR6dUJQVmZLRjNSeWRxcW9YQ281RXI0UlZQN2d6SlRiYXlrbXVCUVN4eVlRVXUySjJHOUxxWGViNW9RUks0eV9jdUNlYlplSHAtZHUtTm5WeFAyTkJIUmRxMXhxMHA5X195YWR6WmxQaFlrdVA5VF9xYUtBSVZxeWpfS2xxZ1ZqeVNYXzEw?oc=5",
+      "source": "AI startup funding",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-21T10:03:00+00:00",
-      "summary": "New Illinois laws in 2027: AI safety regulations, renters protections and more Belleville News-Democrat",
+      "publishedAt": "2026-12-22T10:29:33+00:00",
+      "summary": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents EU-Startups",
       "sourceWeight": 1,
       "tags": [
+        "agents",
+        "funding"
+      ],
+      "watchlist": [
+        "ADBE",
+        "ARKK",
+        "CRM",
+        "GOOGL",
+        "IGV",
+        "MSFT",
+        "NOW",
+        "QQQ"
+      ],
+      "signalScore": 84,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "0b48a414d66f9e18",
+      "title": "Korean AI Agent Startup Pickle Raises $73M in Funding - Emergent",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTU5DUXM4bUxMR2ZRYUt3cXJjdXQ2bFNaY3U3QUxwdHJQTnVUWmhyS2w0TmMyUmFsRzJXMXFNN1JILWZ1YmdKUVZHNGJkSThOOVoyWm1nRFpaMmI5RlZtVHNlM21FREd5R01NeDdkTVpCTHhX?oc=5",
+      "source": "AI startup funding",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-22T06:42:14+00:00",
+      "summary": "Korean AI Agent Startup Pickle Raises $73M in Funding Emergent",
+      "sourceWeight": 1,
+      "tags": [
+        "agents",
+        "funding"
+      ],
+      "watchlist": [
+        "ADBE",
+        "ARKK",
+        "CRM",
+        "GOOGL",
+        "IGV",
+        "MSFT",
+        "NOW",
+        "QQQ"
+      ],
+      "signalScore": 84,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "d3fa608ef8dad626",
+      "title": "House Passes AI Chip Export Bill with Cloud Access and Security Rules - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWmd3cHFlMUlxTlp4cmtjY2M3ZFRvc3RxeEx5ZGpfVVFudTRfVWV6bm15bGd6RmNfbFZkTGNZdmZBVVJDc2gwbVNkVXF4UHBUOG1MN2dfTzgtN0FPRlR2cllSa19idE92am1ZWkdnRDJ1Z203U1VRWUx0bEYwSFllWXE4T2RyS0F0MzVSN2E1a0daNUROQ1E?oc=5",
+      "source": "AI regulation",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-21T22:22:06+00:00",
+      "summary": "House Passes AI Chip Export Bill with Cloud Access and Security Rules Unite.AI",
+      "sourceWeight": 1,
+      "tags": [
+        "chips",
         "cloud",
         "security",
         "policy"
       ],
       "watchlist": [
-        "AMZN",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "MSFT",
-        "NET",
-        "ORCL",
-        "PANW"
-      ],
-      "signalScore": 83,
-      "angle": "Cloud AI demand signal; watch hyperscaler capex, inference margins, and platform lock-in."
-    },
-    {
-      "id": "834ab15814b486ab",
-      "title": "AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher - ET Enterprise AI",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPRWQ0QjEzYUlOd09IbVVseXdPWE1vRjNMUnZsNFJLSGtaSWE3bmNXRUsyT3hvbFlvS2ZVRXBRcUtEc0tXWmNuT3lNRFpoX25KaEdUWDJqWHhoVVZ2aktPNGVMQmtKUHBFZl9uNV9jT09KSXJjcmNtQS1tVHJHMUtoYmljRmExbEtzeV95eVJyVk90MldVVkY5dFM1VnRyMEttc0NJcGo2QW9WYWJLWThIVDNJTDJ6dVdfT1R4Q3VhaDRIajlfODA0aUNFdHFjN1VNR19wNGdacDY4WGMzZDRmRmRCdE01WUhKanZsZm9NcjBuNGRjOEp0M2NTdm1vTER2YlF6dnhreXdZV3diTURkNm1mUVJTVkRIYlpFNk1VZmV0c2RBMGRhWlpsNjBrOTjSAfgBQVVfeXFMTXQ3V1hBOHpOakpINThCbm5oUTN2dnpFQzBjMjlmWC1JbG45bnliWDliMlN4REhMZFR1RzlSNlRzUWQ5ajNZOWkzbjRYZ1Y2a1JTZC1xQjg1UXJFY1p3SDdhN2FpWTVTa2dwVldrUmg2eXozaVBPR2lYNzJxVjBySUhzYXlFR0hpZEROeFR4SmhnYTFwMXRqYktRa3NLcGJZUGFiYTlabDl2dW11UTJJbmp3MF9EX1gyVzNjc3MyRDFFY3k0QVlaalFNaFROVktfVVk4RzctbU01blBubkR2VVZsei1xbV82UlhBaWl5ZkRmdTlPcnVtaFY?oc=5",
-      "source": "Google DeepMind discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-21T07:50:50+00:00",
-      "summary": "AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher ET Enterprise AI",
-      "sourceWeight": 1,
-      "tags": [
-        "enterprise",
-        "security",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NET",
-        "NOW"
-      ],
-      "signalScore": 83,
-      "angle": "AI software monetization signal; watch SaaS attach rates and seat expansion."
-    },
-    {
-      "id": "afcfe66bcd214180",
-      "title": "AI agents were told to research computer chips. They made music and staged a wedding instead. - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOVNlRDA4aWJPOUFLRmpEbmFiOHNRYzJtM2lMUVpPNDZvWXhRSkJ0Q2V5eXFQM25qLXhpZkV3c3ZRWFdCMmduNERfaFNTZ2E0dEd3c1AyVHFuN1AxSXZGV3lhbHlSZGVyUmtfbEZBa1h4NnYzWnhWY0k0QnBGOW9GdFZLZVd3azRCZzBJWHNTaDh5Ty1KQVBJN3NDa1RDQ1c3cUhEMzRhbU0zdDhTemU2TUdna0VzQWc0T3QwWm0xWmNaMXZfMUtmZjQ3amx0UktHaXc?oc=5",
-      "source": "AI agents",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-21T07:12:00+00:00",
-      "summary": "AI agents were told to research computer chips. They made music and staged a wedding instead. The Washington Post",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "chips",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
         "AMD",
+        "AMZN",
         "AVGO",
         "CRM",
+        "CRWD",
         "GOOGL",
-        "META",
         "MSFT",
         "MU"
       ],
-      "signalScore": 83,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "6f841368ffc86fd1",
-      "title": "Senate unanimously passes AI chip control laws amid Nvidia scandal - upi",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSXV1RTNwU1YxeFl4enJ3d1ZwMXU5aVM4cFNOaWJUZlVFZ3hNX2J6RHlURHM2eGctYnR6NU1jRWFLU29rWFVTZmZJZkVwQ2lEckxXVmNGejF3MG03em1NOGNTbllZZDhTeTZrdjYxWWdwMUxPSjMwMXNvOVByRmVpVVVQUW52QnlHcWl1X01XOFMxUFdwc2NhUDlFTDlyc25iSHRONUFqOGdXSzVNQ05rQlVaYmhUR3ZmVGVGdjVpWWtVQdIBxwFBVV95cUxQblYwTTNacWtoUDRzRHBfWEhYZWpZWjBxb3BWY0s4QWtjMmh6Z3ZwVWo2VVFmSmZEVnZiTmxsbEtLRFVXV0ktajdBeHhUdlhSVTZQeU9rOVFXM19SS3diVUJBZFVPbHUxUklTOVhnaTVQNzlJVnhuYW9XX2dkZDVPWVVFWFBlY25Uc1pOeWpfeDl0VFhCWXpwQy1qWTVZU3c4WndGazBscEY2VFl5QXlKYzNINDhYM1FOSzlHMkp4SFJNc1RUNDNz?oc=5",
-      "source": "AI regulation",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-20T22:49:52+00:00",
-      "summary": "Senate unanimously passes AI chip control laws amid Nvidia scandal upi",
-      "sourceWeight": 1,
-      "tags": [
-        "chips",
-        "cloud",
-        "policy"
-      ],
-      "watchlist": [
-        "AMD",
-        "AMZN",
-        "AVGO",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "MU",
-        "NVDA"
-      ],
-      "signalScore": 82,
+      "signalScore": 84,
       "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
-    },
-    {
-      "id": "8348b48d34891921",
-      "title": "IndiGo Ventures backs enterprise AI startup NuPlay AI - Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb1JnaG9mN0MxY3ZacmhoMHFWcC1wdFdpQVZfOFF1NUJDSElQdWloYU92eGtmRmNjNFhXNl8zX2lvNTVSUEJzRW0wSFpRS3BOQnZzaWRYNm1GV2RWX1NsMGJlTXg2S3hMVmpOUnU4N2ZqZ3Y4bUc1YjloMUpJZGd0RVNfMnluZGdzZ1ZSZ1RXLXQ?oc=5",
-      "source": "AI startup funding",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-21T17:20:49+00:00",
-      "summary": "IndiGo Ventures backs enterprise AI startup NuPlay AI Dealroom",
-      "sourceWeight": 1,
-      "tags": [
-        "enterprise",
-        "funding"
-      ],
-      "watchlist": [
-        "ADBE",
-        "ARKK",
-        "CRM",
-        "IGV",
-        "MSFT",
-        "NOW",
-        "ORCL",
-        "QQQ"
-      ],
-      "signalScore": 81,
-      "angle": "AI software monetization signal; watch SaaS attach rates and seat expansion."
     }
   ],
   "failedSources": [
     {
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/rss.xml",
-      "error": "not well-formed (invalid token): line 1, column 0"
-    },
-    {
       "source": "Meta AI",
       "url": "https://ai.meta.com/blog/rss/",
-      "error": "not well-formed (invalid token): line 1, column 35016"
+      "error": "not well-formed (invalid token): line 1, column 34953"
     },
     {
       "source": "Microsoft AI Blog",
