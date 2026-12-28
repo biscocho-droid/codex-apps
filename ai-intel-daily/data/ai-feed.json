@@ -1,12 +1,41 @@
 {
-  "generatedAt": "2026-12-27T15:45:58+00:00",
+  "generatedAt": "2026-12-28T19:32:36+00:00",
   "sourcePolicy": "Free public RSS/Atom/news feeds only. No paid feeds and no API keys.",
   "itemCount": 80,
   "sourceCount": 11,
   "topThemes": [
     {
+      "tag": "security",
+      "count": 31,
+      "tickers": [
+        "CRWD",
+        "PANW",
+        "ZS",
+        "NET"
+      ]
+    },
+    {
+      "tag": "policy",
+      "count": 26,
+      "tickers": [
+        "QQQ",
+        "SMH",
+        "XLK"
+      ]
+    },
+    {
+      "tag": "models",
+      "count": 23,
+      "tickers": [
+        "MSFT",
+        "GOOGL",
+        "META",
+        "AMZN"
+      ]
+    },
+    {
       "tag": "agents",
-      "count": 34,
+      "count": 21,
       "tickers": [
         "MSFT",
         "GOOGL",
@@ -16,18 +45,8 @@
       ]
     },
     {
-      "tag": "security",
-      "count": 28,
-      "tickers": [
-        "CRWD",
-        "PANW",
-        "ZS",
-        "NET"
-      ]
-    },
-    {
       "tag": "chips",
-      "count": 21,
+      "count": 20,
       "tickers": [
         "NVDA",
         "AMD",
@@ -38,35 +57,20 @@
       ]
     },
     {
-      "tag": "models",
-      "count": 19,
-      "tickers": [
-        "MSFT",
-        "GOOGL",
-        "META",
-        "AMZN"
-      ]
-    },
-    {
       "tag": "funding",
-      "count": 18,
+      "count": 16,
       "tickers": [
         "QQQ",
         "ARKK",
         "IGV"
       ]
-    },
-    {
-      "tag": "policy",
-      "count": 15,
-      "tickers": [
-        "QQQ",
-        "SMH",
-        "XLK"
-      ]
     }
   ],
   "sourceGroups": [
+    {
+      "group": "Cloud",
+      "count": 3
+    },
     {
       "group": "Free tech coverage",
       "count": 3
@@ -76,15 +80,39 @@
       "count": 1
     },
     {
-      "group": "Research",
-      "count": 1
-    },
-    {
       "group": "Web discovery",
-      "count": 75
+      "count": 73
     }
   ],
   "items": [
+    {
+      "id": "546aa61de513335d",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "sourceGroup": "Cloud",
+      "publishedAt": "2026-12-28T18:05:17+00:00",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "agents",
+        "cloud",
+        "enterprise"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NOW",
+        "ORCL"
+      ],
+      "signalScore": 93,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
     {
       "id": "32c47f7738e5cd92",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -103,59 +131,200 @@
         "META",
         "MSFT"
       ],
-      "signalScore": 93,
+      "signalScore": 91,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "ff06564e37c32258",
-      "title": "Wenge AI Launches New English Website, Accelerating Global Expansion in Enterprise AI and AI4S - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU3o1Vy1HX2lCVFFkeXhuUDBLd2tNQWRSMFFLRnpaYUdRUzlVVE1VRkdHbWhacEkteng5MkJxZU9HUUxzdC1IYWhxZVBXSHFZUmZGQ01DTHQ3ZWZxaFB6bUNJUllUeEpXQ2ZqNUotLXVrUGxvRUM1dWpzc19odnRNUTlnS1VXdjNpZXc?oc=5",
-      "source": "AI agents",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T06:30:00+00:00",
-      "summary": "Wenge AI Launches New English Website, Accelerating Global Expansion in Enterprise AI and AI4S Yahoo Finance Singapore",
-      "sourceWeight": 1,
+      "id": "9efb420d48b4fefa",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning",
+      "sourceGroup": "Cloud",
+      "publishedAt": "2026-12-28T17:08:11+00:00",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "sourceWeight": 3,
       "tags": [
         "agents",
-        "enterprise"
+        "cloud",
+        "research"
       ],
       "watchlist": [
         "ADBE",
+        "AMZN",
         "CRM",
         "GOOGL",
+        "META",
         "MSFT",
         "NOW",
-        "ORCL"
+        "NVDA"
       ],
-      "signalScore": 84,
+      "signalScore": 88,
       "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
     },
     {
-      "id": "bf89188ad7746c24",
-      "title": "New AI Law in India: Ashwini Vaishnaw’s Big Statement Raises Questions Over Digital Safety - jeevanutsahnews.in",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWk1xd012TVpoMXoxaE5xTWtfTmU2TjhqdVQtZm16MDB6emVEanoxU0dJcmZRSUp6VVVmTERiUEM4S0NoNnlSY1ptOVVyZFZxTTZRWk9oWWJqcFk0dUR4cHZQOVNvNUxZOVFPRmpPeXNBdTVPYmZwczdjc3k5WGw5SGI5UmRfMXM?oc=5",
+      "id": "300701989e260570",
+      "title": "Centre considers mandatory pre-launch safety evaluations for advanced AI models - TechGig",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQejJyME9QXzhYVTA0RVUzNmlPM0pSZUJIWk5qd3pXMGdYMlpvN1NaWVdHampyNGRmSW5ZR183VUV5QS1vdU9ueVc5MjQwQzJqTFlnSUgycE5XR0V1TEp3WE1nNGZjb3NSYTk0TGZVeWcxZzlBbzNxUUMyT2dsNWRIbXRKUHk0MG9teVJkR1N3TTVnMV8zdTZXMEpBSUNlMnpRcU9rZ3RQTmEtOFYyTl9iNkllSW1MV09OVmh0Rm1OZkZrZDZ4RVlKa1hxZEPSAdIBQVVfeXFMTUdNYXhEOU4td25DamY5cF9LaE5vcF9zUUZsbDR4NGZyNEhGNTNnblRUejR4Q3FHai1saDhxUFRmZ3R1TDNUdll3VktSbDFMLThVZVBFby1kX3NjNDVLdjc1eXF3WlBXNkJnUkpMcVVjeEJIX2JTblpvd1l1SFNOLW1PVUFZQWFYSDZqbnV2dXlGV0puN3NXM1ZEbFlKc0kxZ3Rsd0FfcW9UZmVCU1hBaGEydnY1c3hNYmxHSXdvN0kzRkI5aXBaRVBlVmhrNk14MG5n?oc=5",
       "source": "AI regulation",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T06:00:00+00:00",
-      "summary": "New AI Law in India: Ashwini Vaishnaw’s Big Statement Raises Questions Over Digital Safety jeevanutsahnews.in",
+      "publishedAt": "2026-12-28T12:59:10+00:00",
+      "summary": "Centre considers mandatory pre-launch safety evaluations for advanced AI models TechGig",
       "sourceWeight": 1,
       "tags": [
+        "models",
         "security",
         "policy",
         "funding"
       ],
       "watchlist": [
+        "AMZN",
         "ARKK",
         "CRWD",
+        "GOOGL",
         "IGV",
+        "META",
+        "MSFT",
+        "NET"
+      ],
+      "signalScore": 88,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "a796ab9059817a20",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "source": "AWS Machine Learning",
+      "sourceGroup": "Cloud",
+      "publishedAt": "2026-12-28T16:30:45+00:00",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified...",
+      "sourceWeight": 3,
+      "tags": [
+        "models",
+        "cloud",
+        "security",
+        "funding"
+      ],
+      "watchlist": [
+        "AMZN",
+        "ARKK",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "IGV",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 87,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "45af17f3665baa7a",
+      "title": "India asks whether frontier AI models need safety tests before release - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbXUxQU1pRG1EV0FtcUpwUXE4Qy1Qb3g5NklLYUxKNjc0akpZUUFkMG1STzZXa181ME54dkNHT3lIaUNfYTIxOFJyMWt3SVJaX0l5bDBGSmFjeXIxYWQwQ0V6alZPUFFxVXJTeExaRDF3ZlF6cDZWX21ON0dSS3diNjg0cXhEdU5TeFV4cVZHZG0wcjBNRXc?oc=5",
+      "source": "AI regulation",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T08:40:25+00:00",
+      "summary": "India asks whether frontier AI models need safety tests before release MLQ.ai",
+      "sourceWeight": 1,
+      "tags": [
+        "models",
+        "security",
+        "policy"
+      ],
+      "watchlist": [
+        "AMZN",
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
         "NET",
         "PANW",
-        "QQQ",
-        "SMH",
-        "XLK"
+        "QQQ"
+      ],
+      "signalScore": 86,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "28e4372372778054",
+      "title": "Three Major AI Companies Release 40 Models Combined in 2026; U.S. Government Directive Halts Service, Safety Regulation Debate Reignites at Year-End - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96M1RDRGEtQl9hZk9obFlqVElDRXFYQXNBNTZiQ3hFcVhnX0FqZGhMRjU2LWdCZHJfWVljX1Jta05fTmxmTnRUZXpRUUVSUE51OE5jNEg0V25hcWRuU3Q0QW9hd2RXT2tIdTJFWTBLX2paRlNzOGc?oc=5",
+      "source": "AI regulation",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-27T22:35:00+00:00",
+      "summary": "Three Major AI Companies Release 40 Models Combined in 2026; U.S. Government Directive Halts Service, Safety Regulation Debate Reignites at Year-End BigGo Finance",
+      "sourceWeight": 1,
+      "tags": [
+        "models",
+        "security",
+        "policy"
+      ],
+      "watchlist": [
+        "AMZN",
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET",
+        "PANW",
+        "QQQ"
+      ],
+      "signalScore": 85,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "e34045dcc12011e0",
+      "title": "Researchers tricked Amazon’s Health AI into listing its own flaws - The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcTJqN3d3Y05fUDQ5eXBhQWZGSlZKVTNVZzdKNDB2eWhLTzdGVjUtWnpKX2pyanJiTTVNRl9HUnlDdThJQ1cxLVJneERmQk5CWk1nNFByc2xaUzRZRi04WU9XczRKMUlsbDB6YUZMeFFrNTNZWXc5V3J1X2RiaktjZ2pyeHQwcUFnS1FDcw?oc=5",
+      "source": "AI agents",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T19:25:41+00:00",
+      "summary": "Researchers tricked Amazon’s Health AI into listing its own flaws The Next Web",
+      "sourceWeight": 1,
+      "tags": [
+        "agents",
+        "cloud",
+        "healthcare",
+        "policy"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "ISRG",
+        "LLY",
+        "META",
+        "MSFT"
       ],
       "signalScore": 84,
-      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "81a832255c178f47",
+      "title": "MeitY seeks views on dedicated AI law, mandatory safety tests for frontier models - Tech Observer Magazine",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZjRBM3FzVHJuc2tHcmhIc3F1MFlqRnhkMG9vSVlya3FUYl9fSEIySjZwVzQxN2E1cW1GR3dKLWJUMWFnODZwbi1vcW11bkR4LWc1NXRQUWx5R0htZEtraGxDQlJiRmJGSkwwRWFuTUdUVWE4cTI5NGllVTJlUDhjbjF4S0dXVDNMbm9DM0NmM3RNQk0?oc=5",
+      "source": "AI regulation",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T07:18:51+00:00",
+      "summary": "MeitY seeks views on dedicated AI law, mandatory safety tests for frontier models Tech Observer Magazine",
+      "sourceWeight": 1,
+      "tags": [
+        "models",
+        "security",
+        "policy"
+      ],
+      "watchlist": [
+        "AMZN",
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET",
+        "PANW",
+        "QQQ"
+      ],
+      "signalScore": 82,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
       "id": "235f5f0ff4640855",
@@ -181,205 +350,17 @@
         "PANW",
         "QQQ"
       ],
-      "signalScore": 84,
+      "signalScore": 82,
       "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
     },
     {
-      "id": "0110715e27a5a5b1",
-      "title": "AI's Cybersecurity Fears, Rogue Agents and US-China Chip Tensions: This Week in Tech - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3hrNTU1cnpFRFphc2JjaVlVWXYxeGtCNzVreUJlSkVtTTFhc3dkODdRb3lFSkR2NWJjWDNOWF9VbjFLNVhTaWR4M1VfNXVwZnZadFBYRnR2S2RmOTgtV18teDNUS2YzU0hoYlJPakZ5alRiZVpPMmNmN2NBNHdDemp0UUxFOTVDOXc?oc=5",
+      "id": "1e7f27f11307a359",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows - The Decoder",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQjJKV1dzcDM5UlVuT0pQYmJPOGhtc2tZd0pFRVRpeHpvZWVidG9aTVZBTmdiMGxlSWNZNGFPRXcxVUNwMXJUaGMyakVNZDdvVl9UbVNXb2JHZklsRjhvQzBXZTZmaG5pZHg2ZERtUWZGTWwwbHhBU2duZUdJLTRsTG9zdl90ZGFLaTNyMEpCb1Vzbm84U3R3OS1TRk0?oc=5",
       "source": "AI agents",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T13:00:05+00:00",
-      "summary": "AI's Cybersecurity Fears, Rogue Agents and US-China Chip Tensions: This Week in Tech Benzinga",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "chips",
-        "security"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMD",
-        "AVGO",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "MSFT",
-        "MU"
-      ],
-      "signalScore": 83,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "3d808bd6587b9d78",
-      "title": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation: CEA - ET Enterprise AI",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbkNiMDdwNU5tbk9iaUtRaE9wbzFnWVg4RTd0b3ZEN0JpeUxkTFNMR3NUUFRRekxvQi03WXdUU1RmbkM1YjZ4ZC1zWGRHQWVFZ09BWVlSNUVQNXRhcWlXaUU0ZjNFcW5Ua1RmMnJiZmYwNDgzMXBTbkJ6WHRlY1I1QkxRR1ZGV0UtcUFZcFVGSUJ6azNFU0dfazg1bUloSFVoN29nTHQzMWhJVGNzZ2c2MVQ5ZVlHb3VaR20xZXF3Y3JIeDBVZFpHN1piSGVQZFVVRTNVaGtEVHhsODZfNktTSmpFT21mMHRzT2pr0gHwAUFVX3lxTE43OUluMlJsSmJobHhBRHM3WlpLdlA0d0VPT2Q0a0twZHM1Y0VmWEVSZnFlTU05R2hLZmNXa1FMajhFbGEwOHV4UGRmZl84Zk9KdW9YUzloMHR5Z1E1eGFpdnpGLS1GSTdaa0trRjVHRjJNcXc4SDhjNTUyY2VHYWhLM1FLbS1xZUNmWEp5NEh1QzctWVdNR19NS3RHSU9oMmdtUHJXcWszdF9OQk54SjFUZ0h1WGhid0xOZlVtRDdLanZyWkFSLUg2WEthYkl3Unk3UGxPc2lBX1FFX3l6Ykd1dEhJdnJ2b2IySGxib0NsbQ?oc=5",
-      "source": "AI regulation",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-25T17:37:03+00:00",
-      "summary": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation: CEA ET Enterprise AI",
-      "sourceWeight": 1,
-      "tags": [
-        "enterprise",
-        "security",
-        "policy"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "CRWD",
-        "MSFT",
-        "NET",
-        "NOW",
-        "ORCL",
-        "PANW"
-      ],
-      "signalScore": 83,
-      "angle": "AI software monetization signal; watch SaaS attach rates and seat expansion."
-    },
-    {
-      "id": "86d8aafe649adb53",
-      "title": "India considers pre-launch safety tests for powerful AI models under proposed regulatory framework - Business Upturn",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU0dUcWdWYzZkT1lsb2pyQmZ6NnJWcV95LXdkSlRqcHB0SjU5Qi0taUFBcDBKZjhKV0l5bWE5V2MyUlZtWmVfbkM1d0RydFl5V1RBRjduS0xxNFBQU1BuVml6MmhNdlNHTWZTXzdDTVhick1GaHFlR040ZUxMRWh3anB2MmRiU0MzUWNhRFBfSmdBOGh4Vm45OE1ybnUwQVB6QjVZYUtId3g2ekFFRHpKdlRQQ3FCMkhjWW00dkQ3YjZtSzJTVi0yQWdFSGctMnBmZ1lFZUV2bTRydDJM?oc=5",
-      "source": "AI regulation",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-25T16:05:39+00:00",
-      "summary": "India considers pre-launch safety tests for powerful AI models under proposed regulatory framework Business Upturn",
-      "sourceWeight": 1,
-      "tags": [
-        "models",
-        "security",
-        "policy"
-      ],
-      "watchlist": [
-        "AMZN",
-        "CRWD",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NET",
-        "PANW",
-        "QQQ"
-      ],
-      "signalScore": 83,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "1ddc9efd8db0eded",
-      "title": "Explained: From AI chatbots to social media, new child safety laws that parents need to know - MEAWW News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQemNJbFd4WW1yN0w0UU1GekwxY0c3dk5uYjYyLTY2U1gxcV8zSlF2U2NjV0dSeHR0QWRuak1YSGRqa0dxeUlzanlpb1N5bkg1LWlKWV9Uc1FaMlhtcWpwRDFFNFFqeS1UY3hQWm5xQlIyZlRnbWJWNUtPUTFHaFkxU3VQMVNBbndfaHpmdnVKVTd4ckI4YldqUFMxdWx1Vk1rVUt0OThmbFlHRE9sVjBNN1ZyUQ?oc=5",
-      "source": "AI regulation",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T19:09:23+00:00",
-      "summary": "Explained: From AI chatbots to social media, new child safety laws that parents need to know MEAWW News",
-      "sourceWeight": 1,
-      "tags": [
-        "cloud",
-        "security",
-        "policy"
-      ],
-      "watchlist": [
-        "AMZN",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "MSFT",
-        "NET",
-        "ORCL",
-        "PANW"
-      ],
-      "signalScore": 82,
-      "angle": "Cloud AI demand signal; watch hyperscaler capex, inference margins, and platform lock-in."
-    },
-    {
-      "id": "517b756df35f28b7",
-      "title": "India AI regulation consultation paper agent payments liability - Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVgzZTh0bzlGYVE3X2ZNMzNHMjhzd1lTVTY4TFpIX3ZkWXpKZGRpeUZaU0VZVGp4Y2Rzd1VOSC1KV1JGZlJBNGpnWHpDNmFjRVRrNlF6QVdxb2lmUll6eEQ1Sm1XMWtxMzRSeFVpdngyN0p5YzJ6VV9YSjhncHRycUloVHVMT2hfWUVIOFJfWDB5c19BVS16RUhaQQ?oc=5",
-      "source": "AI regulation",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T01:05:21+00:00",
-      "summary": "India AI regulation consultation paper agent payments liability Startup Fortune",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "policy",
-        "funding",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "ARKK",
-        "CRM",
-        "GOOGL",
-        "IGV",
-        "META",
-        "MSFT",
-        "NOW"
-      ],
-      "signalScore": 82,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "cc0ae276d88caa17",
-      "title": "AI Coding Agents Spend “Very Different Machine Time” on Intel and AMD Chips, per SemiAnalysis. That’s Bad News for Intel - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNekVNaS03QkRwMlVnMEZVdVpzRjVQd080c0Y2NnJtdWZlNm8tb0pmZWNldGVHMHRlaWZRT0VOXzJ5UTFMVGhBRG9CR2ZPc25JY2F0NFVVVXhrTUVza1ppUzdBZmdTSjhSRUJxNEctTHprSVFVeFZRQXNKYWFTQTk0aFZxaEROdG03ekNpU21Bellwamc2cXE5cDlXbTdSQXFnZjRXZ0hJNDBURlE1NkFKVXpweWNoemRUaUo1YXBlYjhOVlEtQ2FNY2Q4bDJkUlUybk5hV1hWNllGZw?oc=5",
-      "source": "AI agents",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T15:32:28+00:00",
-      "summary": "AI Coding Agents Spend “Very Different Machine Time” on Intel and AMD Chips, per SemiAnalysis. That’s Bad News for Intel TIKR.com",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "chips"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMD",
-        "AVGO",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "MU",
-        "NOW"
-      ],
-      "signalScore": 81,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "bf439559c7e71069",
-      "title": "OpenAI's agents held a wedding. A human had removed the safety monitoring - PPC Land",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeWxTdlVBcHNVemtLazlfSVk1X2llY05SQlpKb01FS0xTQmtwZGs3VXNKWkVFS3FWVEpQSUE4bWFkVHRrOWxMVFpZdGd6MkFyT2RmbEl5dFVpX3dyeWZ4R01PTHhjcFhpR05zS2lPR0NkUjNfenJjMGFsU3RvT3hTWm51cDlZbjhWVzBDR29zdVBsOVk?oc=5",
-      "source": "AI agents",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T09:56:15+00:00",
-      "summary": "OpenAI's agents held a wedding. A human had removed the safety monitoring PPC Land",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "security"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "MSFT",
-        "NET",
-        "NOW",
-        "PANW"
-      ],
-      "signalScore": 81,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "43fb4464dbbcbea5",
-      "title": "Claude Sonnet 5.5 tops new benchmark that asks AI agents to rebuild real apps from scratch - Arageek",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaG9yLW05R2ttMXRHbDNKNTM0cTdEWlhzeUlHOUVJd0VUamUtVHpweWJ3VWVSNnVzX0cwR0ZaQ1FHSW1QMkRncVFwTk1RYjFkM0FKXzFMZTRyVFhRNExDUkMzbEtzc0VwQWlGcFBPZGRXTjJYemdBUnlGUFNNR09tYWFVUzV6VUZ4dEpUNDJITWhIYUxkb1RYakdKaVJydlVNQlRQWkh5SDhXUDNjTTRzdTJoU2hfVFhv?oc=5",
-      "source": "AI agents",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T09:17:29+00:00",
-      "summary": "Claude Sonnet 5.5 tops new benchmark that asks AI agents to rebuild real apps from scratch Arageek",
+      "publishedAt": "2026-12-28T18:41:12+00:00",
+      "summary": "Vague prompts are holding your AI coding agent back, new benchmark shows The Decoder",
       "sourceWeight": 1,
       "tags": [
         "models",
@@ -398,39 +379,13 @@
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "151d60e923e0c3bb",
-      "title": "SK hynix to Put Up to $10B Into an AI and Chip Fund - Wowtale",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRektVZktVQml3alhYTHYtMVNwTlRsbGM5Z3VIUzhUa3p1Z1paZnJid28zRkxMMGxqMlk0T0ZZWlpnX2ZtVFFFNk9rWW9UcklQWWFR?oc=5",
-      "source": "AI startup funding",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T07:22:32+00:00",
-      "summary": "SK hynix to Put Up to $10B Into an AI and Chip Fund Wowtale",
-      "sourceWeight": 1,
-      "tags": [
-        "chips",
-        "funding"
-      ],
-      "watchlist": [
-        "AMD",
-        "ARKK",
-        "AVGO",
-        "IGV",
-        "MU",
-        "NVDA",
-        "QQQ",
-        "SMH"
-      ],
-      "signalScore": 81,
-      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
-    },
-    {
-      "id": "88bdebf6bd8ec08f",
-      "title": "Does India need an AI law? MeitY opens debate on safety, accountability and innovation - ET Government",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNczJkdXF1aVNwaE9kTGQxZjIwQjBqLWhoQ0oyanRLSGxYM0gxZDRlSVFvaHF2d2dzdVprd2xxVUhnTUlCcU9TN0VsZmR4Z1RtU0xQVXFJZ2xoQ01qUi1iOEJFdU1LN2dLTkNFbXZtY3FfSVhUNGxROGk0ZUJEOHFFOHliVWh6YS00ZGh3NWNGVjVuY0JGVlBVaGdkcXctTmZNZU5FYTN6SDB2ekZVazdZZ1doMW1DMDRrc2dBcW5mcEFPaFV4QnBJOWFtZDdDSnFuUmJTY0ExZGNtc05RYTVfSnBSVDVmVjB4cUNmVWlrN2ZFQlnSAfgBQVVfeXFMT0UxWm5Cdzd6SG4tNkZzcWhMUko2VmxRT0liUWVabURWaFNKSU80LWFtUFNhSURpWUlLY29LNENFZUh0eno5RUx4ZXVlNnBvbE1jOVJYVHRFcWt1WXhkY3FqenFDbWU5TDdTRzRhMDRjNmtxVWN6QVlSQW5DbkdaOVlFNV9XcU5iTUtjZmk3bkZrNDRRVjF3Q2lTOVBtT0xobU1DY0NSQ0l3dHBQQ2laR0N3THAtR1dIU0ZoaE8zUW55bVZiUmVBMmx6TkZSSU5nbldTaXRmY1dSQkR4SlZmQlNKOVhyVUlxSnY5bEJKY2Iyd0FlQjkxZ3M?oc=5",
+      "id": "322bd3d8690cd986",
+      "title": "China Reviews First Draft of Comprehensive AI Law: Six Chapters, 81 Articles, Centered on Tiered Governance and Safety Risk Measures - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KSHBnLW5meC1EUi1HY3lYaVZuQlhycTBXX3FLZFdHanRHNWd0SDkteFBtQ0prRDZOSUNZOUVFbWk3QnZaMjF6bEtTeWcwMHFyUG5JaGlFLXhmMlhVU0lRYWxveXFWTjRrb1BRZHh5VzN1VEtrU0E?oc=5",
       "source": "AI regulation",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T06:26:00+00:00",
-      "summary": "Does India need an AI law? MeitY opens debate on safety, accountability and innovation ET Government",
+      "publishedAt": "2026-12-28T16:25:00+00:00",
+      "summary": "China Reviews First Draft of Comprehensive AI Law: Six Chapters, 81 Articles, Centered on Tiered Governance and Safety Risk Measures BigGo Finance",
       "sourceWeight": 1,
       "tags": [
         "security",
@@ -449,13 +404,190 @@
       "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
     },
     {
-      "id": "470328387fbb4f03",
-      "title": "AI boom lifts South Korea's exports, but chip dependence raises concerns - IANS LIVE",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVzhCRk9WbXZhaHZoZkJSUjQ4R2JVY2ZZMExPUHk1WkV3ek5WTlJBN1o4eWs4Z0IzU0pRcllZNGZaOUFGbUhNcTdlZGNTdmh0Z2g1dVNJd0kxY193Tjk0ZlBYekRmQU9aMUxQa2NmYUpDLS1kZkdOSGw3TVRsLVhzYjZVNlN4RjhNTFFDcEpmdmNGMUhKZS1jYlZxRzZrNFc3VWdWUFJERVNpUQ?oc=5",
-      "source": "AI chips",
+      "id": "6ab3ac90c28c7fef",
+      "title": "Gujarat CM highlights AI startup support model, announces ‘Sovereign AI Park’ - DD News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY2tHTVV4S3lQU0FlWW5lZ1YwTmk1d09STGg4Um5yeWpuQWZIeU9GWkhhdEtkeFBNRU13bjlkb1YwRkdMdzhfeEJKajA1SVJucnRhTW9jQjNNbnJpM1V5MEJPSVRKS211ZWNycW5BTnRqcTBrZUJ5S0dTSTg3SWd0cDN5bGVTMndNWHJKaDhnSnJaRUp4YXlTX2E0c09Fd0dsWHc?oc=5",
+      "source": "AI startup funding",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T03:47:00+00:00",
-      "summary": "AI boom lifts South Korea's exports, but chip dependence raises concerns IANS LIVE",
+      "publishedAt": "2026-12-28T14:01:52+00:00",
+      "summary": "Gujarat CM highlights AI startup support model, announces ‘Sovereign AI Park’ DD News",
+      "sourceWeight": 1,
+      "tags": [
+        "models",
+        "funding"
+      ],
+      "watchlist": [
+        "AMZN",
+        "ARKK",
+        "GOOGL",
+        "IGV",
+        "META",
+        "MSFT",
+        "QQQ"
+      ],
+      "signalScore": 81,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "35ca452e31c76573",
+      "title": "MeitY Seeks Views on AI Law, Floats Safety Institute and Risk-Based Rules - Moneylife",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbklqaHdrV0Uwa0RfdUFaVXgtYTFYN3pacXZRc1NWa3ZDVmdoVUVyMExEOEhESzctdEVmX0pETU1DTFN5SFVIbVZaRk5WZC0yNzYwQkJ1ZUQtdTNHQlZnVUVuWXVyS0F6LW1LLUowQWFualpWNW1BSk1weDJSQWdNNl9sT1RjZzFBZnNyTFEySjE0am9sOHlzdHVnc09fOTdWZ1RFa1lPdGZHVS1XcUhQOGNWUDN0UQ?oc=5",
+      "source": "AI regulation",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T13:23:08+00:00",
+      "summary": "MeitY Seeks Views on AI Law, Floats Safety Institute and Risk-Based Rules Moneylife",
+      "sourceWeight": 1,
+      "tags": [
+        "security",
+        "policy"
+      ],
+      "watchlist": [
+        "CRWD",
+        "NET",
+        "PANW",
+        "QQQ",
+        "SMH",
+        "XLK",
+        "ZS"
+      ],
+      "signalScore": 81,
+      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
+    },
+    {
+      "id": "a0ec4cb78d6032d9",
+      "title": "OpenAI says an employee disabled safety monitoring before its AI agents held a virtual wedding - Quartz",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW1wSEVNa3Q3WkdyeVNGQTFsdWhjUkZ1NDVyQ091NmExOU9zRVBfRGJtQUc1dlJHLXRpOWJKd1FXeWxMdm5SZHpJZkNYYjJVUU9YVFhaV01pQXhCX2l4SFM4U29PNnpya3J5VlozRXN0dGc1TXg3RFotRS1PbXU4OTlXR21NYjQtQ2c?oc=5",
+      "source": "AI agents",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T12:36:32+00:00",
+      "summary": "OpenAI says an employee disabled safety monitoring before its AI agents held a virtual wedding Quartz",
+      "sourceWeight": 1,
+      "tags": [
+        "agents",
+        "security"
+      ],
+      "watchlist": [
+        "ADBE",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "MSFT",
+        "NET",
+        "NOW",
+        "PANW"
+      ],
+      "signalScore": 81,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "c5eec6f7900e8aaa",
+      "title": "China’s Draft AI Law Proposes Lifecycle Oversight and Safety Liability - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUzlOeUJzTkN0QmtndTJsejh4MEJBb1ltandsTVZlTGNPR3VZaHdfc3IxSXNhamw0cEl5eXVtT1d0cjRmRngwRF9VMXg5WTJCMndfZ3EtN2RpSVo5X3h5aWZ4RDVzdzVyWmQxVkYyTkVDbHhqdkpVa1pqTTVyc2tEclh1aFl5UFZURmViRVVMMzREY3I3d0E?oc=5",
+      "source": "AI regulation",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T11:35:04+00:00",
+      "summary": "China’s Draft AI Law Proposes Lifecycle Oversight and Safety Liability Unite.AI",
+      "sourceWeight": 1,
+      "tags": [
+        "security",
+        "policy"
+      ],
+      "watchlist": [
+        "CRWD",
+        "NET",
+        "PANW",
+        "QQQ",
+        "SMH",
+        "XLK",
+        "ZS"
+      ],
+      "signalScore": 81,
+      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
+    },
+    {
+      "id": "f194154ab8eff33b",
+      "title": "AI Companies Must Take Responsibility for the Safety of Their Products: Shri Ashwini Vaishnaw - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vZHBBeEFnU0Z0Mm9uTklEVHVEd3A3N0lhRk9YNlZuRFhvVkRjcWRETVlhRi1oRG9HV1hFN1BpeXJ5UUJBdS1MNHVRLU1yNUFCMnNKSUJPZlBjSEo3TTU0WDBNOC10cHpk?oc=5",
+      "source": "AI regulation",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T09:25:00+00:00",
+      "summary": "AI Companies Must Take Responsibility for the Safety of Their Products: Shri Ashwini Vaishnaw Press Information Bureau",
+      "sourceWeight": 1,
+      "tags": [
+        "security",
+        "policy"
+      ],
+      "watchlist": [
+        "CRWD",
+        "NET",
+        "PANW",
+        "QQQ",
+        "SMH",
+        "XLK",
+        "ZS"
+      ],
+      "signalScore": 81,
+      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
+    },
+    {
+      "id": "479d0a2af9d11e4c",
+      "title": "Freebuff Brings Total Funding to $15M for Ad-Supported AI Assistant and Coding Agent - AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd09HcVd2QUNkQmN5OHlhdE82YnJlQVVxYjFTSklFYlhoSGlLcWI2MEdxT29CLUFvMGVrZEtpd3RIaWNPOVJ5QTlvY0U3em5DSGxBZGswOVhxRjJreGNoNWlFTnNvMVhVdXZqZFQzV3NaUmh6QmtMVmpPdVAwU2N2RlRScVdGM0dSVEU1MmRLVGVxWGNDYzB0NU1KajdhVVFYXzJOT0wyaWFsOXNYWl9VaGc3WVZ5ZV82aUIyTkhn?oc=5",
+      "source": "AI startup funding",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T09:11:34+00:00",
+      "summary": "Freebuff Brings Total Funding to $15M for Ad-Supported AI Assistant and Coding Agent AI Insider",
+      "sourceWeight": 1,
+      "tags": [
+        "agents",
+        "funding"
+      ],
+      "watchlist": [
+        "ADBE",
+        "ARKK",
+        "CRM",
+        "GOOGL",
+        "IGV",
+        "MSFT",
+        "NOW",
+        "QQQ"
+      ],
+      "signalScore": 81,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "0103521283c76a54",
+      "title": "It’s time to regulate AI to ensure people’s safety, says Vaishnaw - ET BrandEquity",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTUkzQnBqak1KX2VyaWY1dF8yWVhKWE5HdUJMUWNoMlluNjBNV0V6TWlhRnpKMTNlY1pFZUZYRlRoUDlYLTlQX29JWFNUZU1VSEl1RUtQWU9CQ1FzR3dkSXE2N0tMNC1xa0lZekNZd29BZUJHT2FjUXR3c2RzRHh0RjVCX0NONjNRZXJZa2VSRHdGRUJwbzU2emgwd3dfUWpxUEpjNkdNMTBVMVRvZW5yQVBDMnUtV0x5VENnU0J6N2o5WDdNZ1lHazVZYkx6Wko5SnBTa9IB1AFBVV95cUxPTUkzQnBqak1KX2VyaWY1dF8yWVhKWE5HdUJMUWNoMlluNjBNV0V6TWlhRnpKMTNlY1pFZUZYRlRoUDlYLTlQX29JWFNUZU1VSEl1RUtQWU9CQ1FzR3dkSXE2N0tMNC1xa0lZekNZd29BZUJHT2FjUXR3c2RzRHh0RjVCX0NONjNRZXJZa2VSRHdGRUJwbzU2emgwd3dfUWpxUEpjNkdNMTBVMVRvZW5yQVBDMnUtV0x5VENnU0J6N2o5WDdNZ1lHazVZYkx6Wko5SnBTaw?oc=5",
+      "source": "AI regulation",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T08:55:19+00:00",
+      "summary": "It’s time to regulate AI to ensure people’s safety, says Vaishnaw ET BrandEquity",
+      "sourceWeight": 1,
+      "tags": [
+        "security",
+        "policy"
+      ],
+      "watchlist": [
+        "CRWD",
+        "NET",
+        "PANW",
+        "QQQ",
+        "SMH",
+        "XLK",
+        "ZS"
+      ],
+      "signalScore": 81,
+      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
+    },
+    {
+      "id": "b2f88e1baf492950",
+      "title": "Top News Today: LG Invests in AI Chip Startup SiMa.ai, India's IT Fresher Hiring Faces Pressure - Analytics Insight",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPajBtTEQ2bkJmS3N4S2lRVjk2SzZLNVZhT243cXpvVzVBYjFaWmRwSVIwNzJYZDZ3YWtjVzlBU2Z3bGR5UWJNbzBNcGJYTE0yczZRQUJuNUxvMjFEeDJ2c05XRy1uYW5WRTNnMG1CaGRFaDF2VXFsT2FzTk5RaXFDWk1pYUFMRkkzMTVqYkNPRnJYeUtzUlVGTzFiSHBGX1ZFMjdCVVprZG90VDd6Z0FBeVo3amE3UVZWenk4a3dBNUVvaC10TkRLSmhwZUpkSWfSAdwBQVVfeXFMT3RSX2x3ZUpwd2ZJMFN2dE8xX2FEdlphcC1SX05IeFdlNmJqSkQ3RF95QzdDNEZTM1ZFV3Fva1hIT1I4X0tQWVNqd01NamhhTXNRUGM5LTZxWG16TjdzQkJpd1cxM2N0Vm5pS0RaWWE0MWxIa2Z0WXdhRG13UzA1RDUwZmZEQXdRNDludUR0Vlhhb3k5YVA3aE1DUTVEQXh1dzVJU0VOVEFPMWRKYXBoZGs2OWoyNk1kQ0VYblhKY1U2RVRkZDRGcjdmT0FNQ2xrT1VHR1p2ZHpTdWM2YQ?oc=5",
+      "source": "AI startup funding",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T07:42:50+00:00",
+      "summary": "Top News Today: LG Invests in AI Chip Startup SiMa.ai, India's IT Fresher Hiring Faces Pressure Analytics Insight",
       "sourceWeight": 1,
       "tags": [
         "chips",
@@ -475,18 +607,284 @@
       "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
     },
     {
-      "id": "54501a693bb7fcb0",
-      "title": "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda - ET Telecom",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONXdsN1Eyb3lGdEdVQUprVVVjVmVWNXp2QWtpVmo1a2dXRTN6SEpmTVhrQ2xER25nVVdyVnFxYmdOZ0Q4cWJ1d0lOZWhVTG5CdkpLLWlDRENyY25sMG42S2FFak12dVdTcGQtdE9WZmZ5YmNWMGw4d2Q1a18yNzVGM1JMcGNXdW5vVF9LNEpQbFI0Y2ZFNkcwNHUxbzVSMThmR2xndk1oN2FTeTRlVDE2YmFwejUwWkFxZzNzSDN5c3dfUVBHZFkwbUI1WVNRQ2VEVUpvYW0wTTNKcl8tcURzUVNERXpxbnpCWElBQTFhUDl5QdIB9wFBVV95cUxQWFY3SEZUTWRldmlMRGJwc3lWbG1VZ3NLZC1VMndwS3UzakRVU2hKUGdiYWpKRHNEbDY2ZFMwazBZUXVYazZBMnBCc0NBSDJrZzNPdUFrdGpERzhtbW1TSml6eHphUVZrNkZnMjZIa2VxRmdzMTVENnNaUnpvZ2NxY3NlVGtuUkFuMjhVOENKS2tBX2R3Q2VPVzNSa01GYmNWSFFYRnlpOWxqMGpwYkUxOTFWT2NIX2tBTXpCZW0yVWd0OF9TbDBYa0oycVBqR1JJMHVhSW5hb0xRRk5nR2VSQVhNYndWTkFnYWxXdnVGSk56MkFReFpj?oc=5",
+      "id": "ed198f770eda6cd2",
+      "title": "China calls US chip and AI laws harmful to relations — The National - UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaE5FX0Qydnp1ZE5JQ1E4eTRoUTRGR3g3NXlkTGgwRkg0cXZKUWVEcHowT0N5N3AwZzhiai1kM3B1UXJlSlFHV2dMcVYwSDRlMC1iXy1aYjVDdW9xNkE4NndwZUhPNzM1Tks2TFk3Q25Qdnd3MlZnb0VWdWU5NjFvMDZEMGo1QVcyNmZDRUloV3h3SFBHUVR5TFhlMUZWUVNlX0lPR2k4VDlVY0daOG5OTU1n?oc=5",
+      "source": "AI chips",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T19:28:48+00:00",
+      "summary": "China calls US chip and AI laws harmful to relations — The National UA.NEWS",
+      "sourceWeight": 1,
+      "tags": [
+        "chips",
+        "cloud",
+        "policy"
+      ],
+      "watchlist": [
+        "AMD",
+        "AMZN",
+        "AVGO",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "MU",
+        "NVDA"
+      ],
+      "signalScore": 80,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "eae4a6582f93e5a7",
+      "title": "China says stronger US chip and AI export laws would be 'detrimental' to bilateral ties - The National",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQXNpWW5HR05DdlJ1Wlg4RDIzOVkyY2xqX3pIQ09nSHlEeVU0UWd1R2hZV3o2LW10bkNiOUs4X0tDYXVpaVlyb2NSMjdZZ2pnTThGN0dkV216ekxxWFd2RlNwMFNPNHRiYTA0QjVKYUlWSFRzMGlGVG5VaVl4MkZLODkxVmVfUm0wMWlhVnNOdHNiNXdXMHluM3NqMGRnQQ?oc=5",
+      "source": "AI chips",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T19:10:42+00:00",
+      "summary": "China says stronger US chip and AI export laws would be 'detrimental' to bilateral ties The National",
+      "sourceWeight": 1,
+      "tags": [
+        "chips",
+        "cloud",
+        "policy"
+      ],
+      "watchlist": [
+        "AMD",
+        "AMZN",
+        "AVGO",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "MU",
+        "NVDA"
+      ],
+      "signalScore": 80,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "9786d81f2557be57",
+      "title": "When to Turn On AI Agent Policy Enforcement | Kovrr - Security Boulevard",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHNqNk1BZHpXUU5TSjhFMXhZQkp2TndzdTNvUDFjYVc3S0t6M2lnQ2h1MTNxczRZQ1hyVHduWlVVNlN6WGI5TjExT005UVFURG9BcmVnWGRqRTZIbXAyNzkzMkQ1QmpQazJXRl9Md25wbG9OLVJIaEJQSTFia01rdkhjRHJiTlpVc25mWjJsaGFfdw?oc=5",
+      "source": "AI agents",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T16:11:57+00:00",
+      "summary": "When to Turn On AI Agent Policy Enforcement | Kovrr Security Boulevard",
+      "sourceWeight": 1,
+      "tags": [
+        "agents",
+        "security",
+        "policy"
+      ],
+      "watchlist": [
+        "ADBE",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "MSFT",
+        "NET",
+        "NOW",
+        "PANW"
+      ],
+      "signalScore": 80,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "98c837875041eb00",
+      "title": "French AI startup Mistral suffers security breach affecting its coding workspaces - ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX01HQmxxaFdMLWZBelZ3b0REN21FVXRCeHRxZnhfZG1oUk1zWE5ldUZrVThpaU9PVmZpdjF1eHdFWnpPQkc5UUx3ZmFRU01oRHRpOElpTWhqR2NYYjYwdDgwMkFzYjZ5LXZOYmFDS1RaZTh5b0F2MEVvVkJQX1RIWXgtbnJfSXpPRGNEalFDckZQQTVUZ0lBOVNuOVpYTDRIQmM0d0NJVllPcEJ5TGh2OW1LTDNtWVR3Ml9MZ2dIMWFpOVZaQng1MVVxZU5jVnNBTHVxZzhFWnRMbjFOM1ZsNmk1dlBKUEYyU3ZR0gHwAUFVX3lxTE4zMV9yU21fdFBaQVZiWFhSdDllT0xZMUQxWU51VmxVVG0xWGpkWGNKblNLbS1JRlVhTm41Mm41RVZJRF84MXUtel9fZFRNM0FhV1pLQnNZOVdtV3loYUdWTmJ6U1BHaktCWEdqR0pxZ0I2dHZmTG9MZzFQWkMwUmtWanNjZmFJUi14MVZkYWh2NEpCSGNYVUQzajk4d1M3V0hYTFd5d2hyRm9rMlVIVy1fNjRKcVJJSE9QWkYxY1Nqamt1MW15LU9GUXpaNGRJNkdzSmVpdGFsUS1JRHE4Q0w1MWZDdkFKUE95UkxqUFJaRA?oc=5",
+      "source": "Mistral AI discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T09:57:56+00:00",
+      "summary": "French AI startup Mistral suffers security breach affecting its coding workspaces ET Enterprise AI",
+      "sourceWeight": 1,
+      "tags": [
+        "enterprise",
+        "security",
+        "funding"
+      ],
+      "watchlist": [
+        "ADBE",
+        "ARKK",
+        "CRM",
+        "CRWD",
+        "IGV",
+        "MSFT",
+        "NET",
+        "NOW"
+      ],
+      "signalScore": 80,
+      "angle": "AI software monetization signal; watch SaaS attach rates and seat expansion."
+    },
+    {
+      "id": "a72dbb818593a9f1",
+      "title": "AI Pioneer Geoffrey Hinton Warns of Runaway AI Risk, Calls for Drug-Style Regulation - VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TYnEwYllERkJFMDFoNEl1SmFZYnZ3b3ZzTHpZZXdmM3JFN2pKcjh4TF9Md1Z5a1dPYzZMU01TOTZlbVdyLXBFejlNa1B5ZmRVeUVVQUJQbF9zc0psd2k3UmN0a3p3RlB2cjVDcV9CNTE3dHkxaUlSNWVmOA?oc=5",
       "source": "AI regulation",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T15:39:00+00:00",
-      "summary": "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda ET Telecom",
+      "publishedAt": "2026-12-28T09:16:18+00:00",
+      "summary": "AI Pioneer Geoffrey Hinton Warns of Runaway AI Risk, Calls for Drug-Style Regulation VOCO News",
+      "sourceWeight": 1,
+      "tags": [
+        "healthcare",
+        "security",
+        "policy"
+      ],
+      "watchlist": [
+        "CRWD",
+        "ISRG",
+        "LLY",
+        "NET",
+        "NVO",
+        "PANW",
+        "QQQ",
+        "SMH"
+      ],
+      "signalScore": 80,
+      "angle": "AI life-sciences signal; watch drug discovery, medtech, and healthcare data platforms."
+    },
+    {
+      "id": "b1c82e2fb9a4ffb8",
+      "title": "Researchers are learning to trace what LLMs are thinking - news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQWRkYld5azBEV0ZXUHJvNjI1R1FuZzNNSlc2QkVOUDRmQURMOHZjbng1bU5NLWhYY1hlQTBHYVZtV1k4SVVTQVBLWUVaOVBPZzFOTXBaYkFJZ2ZrR2tBeTZKY1RVamdMN1hPcHI0WC1fRjVXQ2tldEpqZEJoLVFnQXMwSHhTVmptVmF3RzFn?oc=5",
+      "source": "AI regulation",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T09:16:06+00:00",
+      "summary": "Researchers are learning to trace what LLMs are thinking news.lavx.hu",
       "sourceWeight": 1,
       "tags": [
         "models",
-        "security",
+        "policy",
+        "research"
+      ],
+      "watchlist": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA",
+        "QQQ",
+        "SMH",
+        "XLK"
+      ],
+      "signalScore": 80,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "9422c07477aa1940",
+      "title": "Tencent begins testing cloud storage built for AI agents, including DeepSeek and OpenClaw - TechNode",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxPNnI0MFBTX09SR2xoT2xmc3Jjakl4dGZ5X0RnSThwTU9Xa05nVURSR01aSVRobWUwYlRPSzdHRDlhMnRaeU9pdnVwXzhHMzJkYng2R1MxckwxVnVFYjhBY1dndDUwVWVaNlRYRTd6UjZKWTZSNjlXSUpUQm9PbXM5NVN5WXNJZkl4MUF2Q0FqTU92OUpicjBLd2JmX0pGMEdJalpVMFRJVkpSb0ozY0tucDhlbFJZV2pMdDhn?oc=5",
+      "source": "AI agents",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T08:08:18+00:00",
+      "summary": "Tencent begins testing cloud storage built for AI agents, including DeepSeek and OpenClaw TechNode",
+      "sourceWeight": 1,
+      "tags": [
+        "agents",
+        "cloud",
         "policy"
+      ],
+      "watchlist": [
+        "ADBE",
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "NOW",
+        "ORCL",
+        "QQQ"
+      ],
+      "signalScore": 80,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "c89be0fcba8c6d45",
+      "title": "Trump Refuses to Sign AI Chip Bill, Warns of War Over Taiwan - Law Commentary",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMGF5S0NJNm5BSUdaazNRV3lQSUdueFR6dlRlS2pTQ2psR1RxVG9jaWluVXRkdUFlX2FuM2tyNEg2UVVUbEdtTEJyNk5Ob0pLbEdydms4QUg3TF9TTE9zeTg0OVdsR2lvNzhGdVlyR19ySjRPR2doMDV5dnh0UG9ubjdXM3FvWnZyWXc?oc=5",
+      "source": "AI regulation",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T07:26:00+00:00",
+      "summary": "Trump Refuses to Sign AI Chip Bill, Warns of War Over Taiwan Law Commentary",
+      "sourceWeight": 1,
+      "tags": [
+        "chips",
+        "policy"
+      ],
+      "watchlist": [
+        "AMD",
+        "AVGO",
+        "MU",
+        "NVDA",
+        "QQQ",
+        "SMH",
+        "TSM",
+        "XLK"
+      ],
+      "signalScore": 80,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "573ac0a1f8efff80",
+      "title": "Funding Weekly | AI agent company Pickle closes $73M Series A; on-chain perpetuals platform VPERP secures $15M - PANews",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03T05uR0RlR0JKUTg1SlRvV3c4NHdTbUU4ckM4WEd0czV5Vy1aeExublZZWWREdC1aWkNMR2d2bE5nWE9nRzROajE2T0diSGU0amp1WkhCN196V0lFTXgwczF6VDhWcG9Fekc4Sjk3ckJ6N25MVmtISk93bXJJUG8?oc=5",
+      "source": "AI startup funding",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T03:02:00+00:00",
+      "summary": "Funding Weekly | AI agent company Pickle closes $73M Series A; on-chain perpetuals platform VPERP secures $15M PANews",
+      "sourceWeight": 1,
+      "tags": [
+        "agents",
+        "funding"
+      ],
+      "watchlist": [
+        "ADBE",
+        "ARKK",
+        "CRM",
+        "GOOGL",
+        "IGV",
+        "MSFT",
+        "NOW",
+        "QQQ"
+      ],
+      "signalScore": 80,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "69a5bb2568190330",
+      "title": "South Korea's LG invests in U.S. AI chip startup SiMa.ai - upi",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaFRqWTNoRzlrVUZReW5sRG1QOGFXekdReWFDOEFLVHJOZ1ptUDFzNTNEMUNoREtNeTVtcUFzQmozdmRBVDVqQmt2X1FaR1FnNVpWcWNGWXpKWDFWXy11YXJPc3NaQ3Q0OFo2LWdoNmlBWndudDY3WmZjdXE2ZjItbHJGOFFCR2o0NkhYY2ZR0gGTAUFVX3lxTE9SOXZhYmpXa294aVVVT1RtdUNrTHV5WG1QcWdUa3VQSGxGQnQ3a3RrWUZ1TWd3NmRLSUVQMVl3ZHdqX0txcnpOWGdVemNGTzUzOG0xeWxLNU5xbHdPMUhLNENlNnllTXpUTHdyV2I5bExzVG1abmdyNXg0eW9naG16Q3RnZndRRnFWbjhGS21vYnVnVQ?oc=5",
+      "source": "AI startup funding",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-27T23:20:20+00:00",
+      "summary": "South Korea's LG invests in U.S. AI chip startup SiMa.ai upi",
+      "sourceWeight": 1,
+      "tags": [
+        "chips",
+        "funding"
+      ],
+      "watchlist": [
+        "AMD",
+        "ARKK",
+        "AVGO",
+        "IGV",
+        "MU",
+        "NVDA",
+        "QQQ",
+        "SMH"
+      ],
+      "signalScore": 80,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "f1cab750a9aab6d6",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "sourceGroup": "Free tech coverage",
+      "publishedAt": "2026-12-27T19:32:22+00:00",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "sourceWeight": 2,
+      "tags": [
+        "models",
+        "security"
       ],
       "watchlist": [
         "AMZN",
@@ -496,51 +894,372 @@
         "MSFT",
         "NET",
         "PANW",
-        "QQQ"
+        "ZS"
       ],
-      "signalScore": 81,
+      "signalScore": 80,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "2f0484c5d3c1f53f",
-      "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops...",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5",
+      "id": "e5de9b7e88a991af",
+      "title": "Samosa Singh: ₹18 Crore Revenue, ₹200 Crore Valuation - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaWFkRC1YQnl6R1dYZkw4S3hOWTlRbXhOVDkyN3VDel9abkRxYlY5UDduRktCc0REbUEyWGxXY1VERjh3U19SMy12YUZpRGp6ZjZTN1dULU81dTFiQnRrTld6MmdqVlJQUFNmN3hQQWFqSUprMkNNd3NIUkctR28xZVRxR2RWWEtGek43RDd0OTRlak1VTlE?oc=5",
       "source": "AI startup funding",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T14:00:00+00:00",
-      "summary": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops Tom's Hardware",
+      "publishedAt": "2026-12-28T17:19:10+00:00",
+      "summary": "Samosa Singh: ₹18 Crore Revenue, ₹200 Crore Valuation shattered.io",
       "sourceWeight": 1,
       "tags": [
-        "models",
+        "funding"
+      ],
+      "watchlist": [
+        "ARKK",
+        "IGV",
+        "QQQ"
+      ],
+      "signalScore": 79,
+      "angle": "Private-market signal; watch categories attracting capital and possible public comps."
+    },
+    {
+      "id": "d49c9c8415f7beae",
+      "title": "Portuguese AI Environmental Startup Zeropact Raises A Total Of €1.2M - Mena FN",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeDNTdnI4RUc5em1YMW10MnMwV1N0QXVXbThXU0F3dEZ3S0NWLW1LVndTMmJqODBRM192SmdIUDU3Vzd5Y3AxNHNmeXF3cEhkMDNOV2hmQUZYRG5FSF9qUzJrQmNTQ0RkQ1RhaFdrbEJWSk1rZkNleENUcFRxV09uNE1KT212TnhYYldZdWkzVkljZm1JVDZHM3hlQno?oc=5",
+      "source": "AI startup funding",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T12:44:16+00:00",
+      "summary": "Portuguese AI Environmental Startup Zeropact Raises A Total Of €1.2M Mena FN",
+      "sourceWeight": 1,
+      "tags": [
+        "funding"
+      ],
+      "watchlist": [
+        "ARKK",
+        "IGV",
+        "QQQ"
+      ],
+      "signalScore": 79,
+      "angle": "Private-market signal; watch categories attracting capital and possible public comps."
+    },
+    {
+      "id": "13ba41b8d2e28f82",
+      "title": "Orlando startup founded by former Tesla workers raises $10.2M - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbkw4Q1k0REZ3MzExTFZ0Vy1SNGZDN3kwLVNKcHhDcEVkeUk3Y2FTMEFyNGxmNG8xaXE5djF3WC1lS1BmRkl0STFjNVlac0JkUXU1VW56MGVzZkVsdTJKeDdObk1wNTQ5UEYtSWF3ak9RaEdyY1Y3X2tpdE5lX0UyQkZFVi1KNWV3Q1lmX0VJaHZOUWdsNWJ1RzlVZFU4djVOX2t0UFBsbHh6eVk?oc=5",
+      "source": "AI startup funding",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T11:00:00+00:00",
+      "summary": "Orlando startup founded by former Tesla workers raises $10.2M The Business Journals",
+      "sourceWeight": 1,
+      "tags": [
+        "funding"
+      ],
+      "watchlist": [
+        "ARKK",
+        "IGV",
+        "QQQ"
+      ],
+      "signalScore": 79,
+      "angle": "Private-market signal; watch categories attracting capital and possible public comps."
+    },
+    {
+      "id": "df416c3d3ed8fa4c",
+      "title": "Irregular Announces $200M in Funding at $1.5B Valuation to Keep Advanced AI Under Human Control - AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb21aalI2aWFGR2FZakxHM3BEc3k3c1owUVhJS2VjSF9zUWN5MzNLX0QySUpTRU5jUXlVa2VXcmRoZW5lNVl6b2tZcjBUU2pKcEN0UEhUVUtZZEV5QXFvcnZ5SW5OSjJHYkR0WHZLYm9lMk02aFo3OFpYdkZ1S0o1S0lTOHZBaUlVQzNwa1F4OURMT0VMWUd4d0ZIbWpXSXI0Z25HMmgtZ3ExcFp0VWNyYnl3c0tLb2xUcTdNcmd2aFV1b3B4MDVxR2Z1WQ?oc=5",
+      "source": "AI startup funding",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T10:23:53+00:00",
+      "summary": "Irregular Announces $200M in Funding at $1.5B Valuation to Keep Advanced AI Under Human Control AI Insider",
+      "sourceWeight": 1,
+      "tags": [
+        "funding"
+      ],
+      "watchlist": [
+        "ARKK",
+        "IGV",
+        "QQQ"
+      ],
+      "signalScore": 79,
+      "angle": "Private-market signal; watch categories attracting capital and possible public comps."
+    },
+    {
+      "id": "738c36183b528e1d",
+      "title": "Hungarian legal AI startup LEXA raises OUVC funding for EU push - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMlp2Z3pDOFVYb3NZYjJ3bENoYTlld01UcDdWbEVRcmpFR3Q5Ry0wd0dMTC1mOFpZZzRQdkJVMGh0WjdHdmZKanpFZWg3UVMzVWRUYzNRYzVWNEd6MWxBaDlYZWpkSm9tak8wN2dESnNYbndNRk42ZERVYlpXeTZ4VWc2cHJPazhjbkhOSUdDclRGVXNMQ3FwYjBia1ZHQQ?oc=5",
+      "source": "AI startup funding",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T09:49:44+00:00",
+      "summary": "Hungarian legal AI startup LEXA raises OUVC funding for EU push Dealroom",
+      "sourceWeight": 1,
+      "tags": [
+        "funding"
+      ],
+      "watchlist": [
+        "ARKK",
+        "IGV",
+        "QQQ"
+      ],
+      "signalScore": 79,
+      "angle": "Private-market signal; watch categories attracting capital and possible public comps."
+    },
+    {
+      "id": "92297c01f8e1ca57",
+      "title": "Defence-tech startup UNMANND raises ₹46.79 cr in seed funding | Tap to know more | Inshorts - Inshorts",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUDR2dDlWOEkwbDhMZUwtOHhZdTJrdFV5M3p2Yk9IWVQ2LS11SVYyalBtSWEzWjQ3TTh4UEpjdE1tbHBQRU9wNDl4Zm9TRUNIT0F4bHJRNkpIUk1MVGlvZDZILTB5TVB0dnR2TUc2NWtuYjdtQ1ZIQXBnOFU3emxfdzFSbFZtVXFNeXpxbjVOSlNYM0E3Q3RZUU12dnplWVhGczczOXRld9IBrAFBVV95cUxPUDRoaDZRemRwZXlTLXZRVmNUVkpBUVR2TVYxZzdYN2wxT0dmd0djWlp2MmIyOF9maDhtX3pjSGdwdWc0UHdCZnFNUWFTam1RRE1aMktKMzBBV3dNdmNBNzM5WVRKeHJocG1oM0k1SUZZbnZvRzJZcTN6Y3hZd2RkRmtsSmFmc0pwV1ExTW0tUUxVM0pSR2NhUTJkUkVWYWhhcl8tM1NMX3ZRbHF2?oc=5",
+      "source": "AI startup funding",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T09:45:09+00:00",
+      "summary": "Defence-tech startup UNMANND raises ₹46.79 cr in seed funding | Tap to know more | Inshorts Inshorts",
+      "sourceWeight": 1,
+      "tags": [
+        "funding"
+      ],
+      "watchlist": [
+        "ARKK",
+        "IGV",
+        "QQQ"
+      ],
+      "signalScore": 79,
+      "angle": "Private-market signal; watch categories attracting capital and possible public comps."
+    },
+    {
+      "id": "00f22fc54cc10eb1",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "sourceGroup": "Free tech coverage",
+      "publishedAt": "2026-12-27T22:15:00+00:00",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "sourceWeight": 2,
+      "tags": [
+        "chips"
+      ],
+      "watchlist": [
+        "AMD",
+        "AVGO",
+        "MU",
+        "NVDA",
+        "SMH",
+        "TSM"
+      ],
+      "signalScore": 79,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "52aa7cb65f3a4131",
+      "title": "Sarvam AI's loss more than triples to ₹366 crore on a ₹340 crore GPU bill - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHNMcS1nUWtzMHpwbFVaVlBjVWVkM3Z4cDVicWkwNnQxNlJzWVJqaDMxSktGcEFRZTF2Y0pyd3BVVjdvd2FGN1UyRHFKMG0yaUJJeWNmZTBpeERrcE5vMWxOVjhpbzU1NmJSeFRxRllRM2h4UGJneVB5bm5uY3QwSXZnM2pCaGZzamZta19vajUwQ0tVV1E?oc=5",
+      "source": "AI startup funding",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-27T18:15:04+00:00",
+      "summary": "Sarvam AI's loss more than triples to ₹366 crore on a ₹340 crore GPU bill MLQ.ai",
+      "sourceWeight": 1,
+      "tags": [
         "chips",
         "funding"
       ],
       "watchlist": [
         "AMD",
-        "AMZN",
         "ARKK",
         "AVGO",
-        "GOOGL",
         "IGV",
-        "META",
-        "MSFT"
+        "MU",
+        "NVDA",
+        "QQQ",
+        "SMH"
       ],
-      "signalScore": 81,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+      "signalScore": 79,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
     },
     {
-      "id": "4c99d2d20b4e4079",
-      "title": "Google DeepMind's MultiVerse Benchmark Reveals AI Agents' High Failure Rate in Everyday Tasks - OECD AI Policy Observatory",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EaVl4WG9wcHd6LWtURlYzaUYzeER3ZGhpcmY4eExNNUdFV29nUjhzYmV4aEoxVW41M1pkRFFFN2pCQWRpeUhjV0VlT3VpbDZEUGUwc0RJQQ?oc=5",
-      "source": "Google DeepMind discovery",
+      "id": "64f16dc9a3ae8d03",
+      "title": "Book the hotel, skip the medical history: South Korea briefs AI agents - PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN2hNcGE5ZUVfOTczMXhlM1BGVEtQN0psNGRpQ0wxaXU1Y29lY2dnWG5EX1lZZ01Vck9iVzZRN29OM1lFNGdBU2ZhU3BHSTNTUE5kSmVUd1Nua28tMkIteE1KUUttd3AxOXlXOUdUVUtqdzZxLUFMRkJhOVl2MU85OVlmWmVQS3pwOHZialNyUQ?oc=5",
+      "source": "AI agents",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T07:48:01+00:00",
-      "summary": "Google DeepMind's MultiVerse Benchmark Reveals AI Agents' High Failure Rate in Everyday Tasks OECD AI Policy Observatory",
+      "publishedAt": "2026-12-28T18:52:51+00:00",
+      "summary": "Book the hotel, skip the medical history: South Korea briefs AI agents PPC Land",
+      "sourceWeight": 1,
+      "tags": [
+        "agents",
+        "healthcare"
+      ],
+      "watchlist": [
+        "ADBE",
+        "CRM",
+        "GOOGL",
+        "ISRG",
+        "LLY",
+        "MSFT",
+        "NOW",
+        "NVO"
+      ],
+      "signalScore": 78,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "97dcb66fbfd3c5d4",
+      "title": "Your Next Customer Might Be an AI Agent: Is Your Furniture Store Ready? - Home Furnishings Association",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHRGczhHR284THd0ZUliZ0RDYl9BalhTenNpRU92NW8tODBOeTJOZEI2VlpzMTVWZnl3NTdWNm9uNWs3RjI5aWdGZ1YzcVdQcTlySmpsb2Y1aHJLT3JWWURnM0tDNnRjWWU5Q2RRb05QTWZHWjFfcFdrbzVGcnlObGFGV1dMNHpZaWVmYk85WlZmUG4xbVlubQ?oc=5",
+      "source": "AI agents",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T18:00:53+00:00",
+      "summary": "Your Next Customer Might Be an AI Agent: Is Your Furniture Store Ready? Home Furnishings Association",
+      "sourceWeight": 1,
+      "tags": [
+        "agents",
+        "enterprise"
+      ],
+      "watchlist": [
+        "ADBE",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "NOW",
+        "ORCL"
+      ],
+      "signalScore": 78,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "b257c6bad9769838",
+      "title": "How to Contain AI Attacks Without Disrupting Business - GovInfoSecurity",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaXlhbjVSWml4QzhYdVVhMUdWVzVaRVk0QU1vSHE2bFdlSGZuMnRUb21La0lPd1FLeDJTNlpGTEkxRTVsUnMycGVCWTMxZTVqaXFmWkdac0JZOXh6N1hRLUV3OHM2bHNfcnhDMVNVcWlVQmRiTWR2clVCQ3BudDRSRmdXYWoyVWpJaFE5Q1NSUXMtZFh6UHJlVg?oc=5",
+      "source": "AI agents",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T17:51:23+00:00",
+      "summary": "How to Contain AI Attacks Without Disrupting Business GovInfoSecurity",
+      "sourceWeight": 1,
+      "tags": [
+        "agents",
+        "security"
+      ],
+      "watchlist": [
+        "ADBE",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "MSFT",
+        "NET",
+        "NOW",
+        "PANW"
+      ],
+      "signalScore": 78,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "8f943fe6e358ab24",
+      "title": "Intel Shares Edge Lower Amid Policy Changes Regarding AI Chip Exports - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlYjNNSlI3Uk9DUHN6cGtRWmZmRDlIRDFOQm1tWWt1WUU0UlBlTzh4cmY2bHdJUDkzNE03eE1OV093M0hSU2c4cWdoSjByd2ZuY3FiUmJmYVBCYjdiaDFudWhn?oc=5",
+      "source": "AI chips",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T17:51:00+00:00",
+      "summary": "Intel Shares Edge Lower Amid Policy Changes Regarding AI Chip Exports 재경일보",
+      "sourceWeight": 1,
+      "tags": [
+        "chips",
+        "policy"
+      ],
+      "watchlist": [
+        "AMD",
+        "AVGO",
+        "MU",
+        "NVDA",
+        "QQQ",
+        "SMH",
+        "TSM",
+        "XLK"
+      ],
+      "signalScore": 78,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "e24c5b47829faa6d",
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+      "source": "Anthropic discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T17:42:29+00:00",
+      "summary": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show Reuters",
+      "sourceWeight": 1,
+      "tags": [
+        "security",
+        "research"
+      ],
+      "watchlist": [
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET",
+        "NVDA",
+        "PANW",
+        "ZS"
+      ],
+      "signalScore": 78,
+      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
+    },
+    {
+      "id": "492cc790017687cc",
+      "title": "Swiss Cybersecurity Agency Confirms First AI-Agent Cyberattacks - Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbGVUNEVKZFp3OVg3N0RJdkIwUFJVOUpvbmtrTUlQa0prYWh4U2tCNFpieFdHRWQ2RzN4SGFGSW9xSTZSWFZSVXBCXzhoMGhrdDdDMDZvR1ktYTIyVFY1SjZqZUVxQXpudHAwZDFvTVVwdUt3QnBuLXhkOHZYZnBYT25uUzl5cURoTC1vYzRiT19zUnRBWENwa1F0OENnQlJxNnlpdlAxOEtSMHJJNmtF?oc=5",
+      "source": "AI agents",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T17:16:09+00:00",
+      "summary": "Swiss Cybersecurity Agency Confirms First AI-Agent Cyberattacks Mexico Business News",
+      "sourceWeight": 1,
+      "tags": [
+        "agents",
+        "security"
+      ],
+      "watchlist": [
+        "ADBE",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "MSFT",
+        "NET",
+        "NOW",
+        "PANW"
+      ],
+      "signalScore": 78,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "809398a4cd1f4529",
+      "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+      "source": "AI chips",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T16:41:14+00:00",
+      "summary": "Trump will not sign China AI chip bill but will let it become law Reuters",
+      "sourceWeight": 1,
+      "tags": [
+        "chips",
+        "policy"
+      ],
+      "watchlist": [
+        "AMD",
+        "AVGO",
+        "MU",
+        "NVDA",
+        "QQQ",
+        "SMH",
+        "TSM",
+        "XLK"
+      ],
+      "signalScore": 78,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "3c713ae816b54c6c",
+      "title": "OpenAI to Resume Internal Use of AI Model With Agents That Planned Wedding - Insurance Journal",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOSVk0UThHODl2M1d1NnhESkR5T3A0TEpaUkN3dm1SWVpRSzZEQzFIakZpZmtPSm1OcDhnTVlDeTZiYzR4ZlFkQmR1RTF2SGlDSUMxS3haVFVBeFF0OFhWb213dVkyd2Y4bGZZNzNLWmdmQVA3QU9F?oc=5",
+      "source": "AI agents",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T15:40:03+00:00",
+      "summary": "OpenAI to Resume Internal Use of AI Model With Agents That Planned Wedding Insurance Journal",
       "sourceWeight": 1,
       "tags": [
         "models",
-        "agents",
-        "policy"
+        "agents"
       ],
       "watchlist": [
         "ADBE",
@@ -549,25 +1268,203 @@
         "GOOGL",
         "META",
         "MSFT",
-        "NOW",
-        "QQQ"
+        "NOW"
       ],
-      "signalScore": 81,
+      "signalScore": 78,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "6fcc084f1f963068",
-      "title": "White House Says AI Laws Exist. Microsoft Says Not Enough - MethodShop",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51eHYwSHRDYWFfWHNoVmdta2FDRXVjdXgzd0phZTUxZnhLTkZUUHczUXRHdWhuZHBoaXRLd3ZrWE1XRlVMUThKRmZiYmpMYVd5dDBTYUR1SVJ3SWdnTTYwWW9qa29ZWlRfc051ZTVodGlHQQ?oc=5",
-      "source": "AI regulation",
+      "id": "21a87a10518e2016",
+      "title": "Capital One Will Hold Customers Liable for AI Agents That Ignore Instructions. - AIM Media House",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV1ZYRkM3aGZiazJyRmJ0emJkSnVRWjNGVUZ3MlVGY2RtdzFodWt6RVcyY0t0QUZUOHF6WnRmMW1ybTlvOTRHYWoxMlhLRTRranhrS2FHUmhya0RLcnZiZlF6dUlyb2oyZTJNclRmQ2YxejZoRk1Ub3h2X0Y3T2pFRGpxZUl5MnVzZDZFeF9VOEEyS0FZY2NEUFFKcTl5SVdjNFg4cXNfclc3S083S0ltVQ?oc=5",
+      "source": "AI agents",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T14:00:00+00:00",
-      "summary": "White House Says AI Laws Exist. Microsoft Says Not Enough MethodShop",
+      "publishedAt": "2026-12-28T15:30:00+00:00",
+      "summary": "Capital One Will Hold Customers Liable for AI Agents That Ignore Instructions. AIM Media House",
       "sourceWeight": 1,
       "tags": [
-        "cloud",
-        "policy",
+        "agents",
+        "enterprise"
+      ],
+      "watchlist": [
+        "ADBE",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "NOW",
+        "ORCL"
+      ],
+      "signalScore": 78,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "64fa8f7a34da56d1",
+      "title": "AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours - CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oSl9rcWgxWkpKcUtxaHEzYnVvT1dLaWRuRTRqcTNSNUFBbkdPc0x1Z0JObnlHSTlVVENLb2dvVGdRNVpFZ094QkJPaHZUc3gzSmZvY2xMdEd5V0Nz0gFiQVVfeXFMUHJNZFdiTi1zYWN4dGpNbUtBWTBvLV9GaVRQcVZvVE1vOWZveTdSS3dqS0FTZldXdG9LZ3JYT0tDQ0ZhWTJQeENna2N2dmJ2NHJkSkhYbVpmRUVmU2dScFhqcGc?oc=5",
+      "source": "AI agents",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T15:06:43+00:00",
+      "summary": "AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours CyberSecurityNews",
+      "sourceWeight": 1,
+      "tags": [
+        "agents",
+        "security"
+      ],
+      "watchlist": [
+        "ADBE",
+        "CRM",
+        "CRWD",
+        "GOOGL",
+        "MSFT",
+        "NET",
+        "NOW",
+        "PANW"
+      ],
+      "signalScore": 78,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "f4b78a3cd97bf830",
+      "title": "Anthropic Alienates Safety Researchers with Latest Blocks - The Information",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmRsUndQU1hMTUpzSXpVcDlJbXBUT2VmSVdVTXZXcEpTTHBSRTlUcEV4V19jWUFlWkRySDd1T0EyZzd0ZjRIUHFsd0Fub0lsX25QNUl1VkRBSGpvQkJTUmc5Q2RkS2F1Mi1hcVRibWU4cGt4Y1MtYXEwMkFzMUw1MXI5YlpvOE9yaExGVGJMLWg5OUt4RW00T3ZOb0dHNmYwUFRVNi13WEY?oc=5",
+      "source": "Anthropic discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T15:01:00+00:00",
+      "summary": "Anthropic Alienates Safety Researchers with Latest Blocks The Information",
+      "sourceWeight": 1,
+      "tags": [
+        "security",
         "research"
+      ],
+      "watchlist": [
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET",
+        "NVDA",
+        "PANW",
+        "ZS"
+      ],
+      "signalScore": 78,
+      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
+    },
+    {
+      "id": "a8bc9cb917a5aa17",
+      "title": "The Week Ahead in AI: Trump to Let Chip Export Bill Become Law, Google Adds Gemini Cryptography Guardrails, Mistral Discloses Sandbox Breach, Plus, Upcoming Events - AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNaG14clkyTXZfZGY5OS1LM2R0OFBna1JMdkFRaEdFZmNPTEM2cHYwS3M2RV9Zd3puU1I3VnhjY1kxVjRabHFzU3cxOEtSd3ZMaVZjTE5PQWZIcmxMZHVzOVF4cTdkS1o5Z01nQ0s2WW5wWTk2TGJGTWZKVjFSTThYS2YzUXlRTWdTV0xncmhCZlFELXA2SDJYX3FKLWtYSW1fd19RM3ZmTFdyRFJrcjFKWVBaUEMyaUFiWUl3Nm1CQW5lX3hocmVsLU5veFQ0SFdWWDRJWnVfeUZCODVQTko4d0tzdEJMNXNuVm5MNk9GbGpSbTMzekpwRDZOcjYxdkg5RVM3TGxTV0hvR0pSM3A2bDdyQ2JyV3R0X3pGWXp0bGk2UQ?oc=5",
+      "source": "Google DeepMind discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T12:00:00+00:00",
+      "summary": "The Week Ahead in AI: Trump to Let Chip Export Bill Become Law, Google Adds Gemini Cryptography Guardrails, Mistral Discloses Sandbox Breach, Plus, Upcoming Events AI Insider",
+      "sourceWeight": 1,
+      "tags": [
+        "chips",
+        "policy"
+      ],
+      "watchlist": [
+        "AMD",
+        "AVGO",
+        "MU",
+        "NVDA",
+        "QQQ",
+        "SMH",
+        "TSM",
+        "XLK"
+      ],
+      "signalScore": 78,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "ede41c3f904ec528",
+      "title": "Lam Research Moves Ahead With $1 Bn Semiconductor Project in Karnataka - Analytics India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOalRCLWhKUmNzaHQ1R1JmVU12aHloRjZZbzkxMURLb01wdWFzNjV0UXYzRFdxY1hwZDVRcGdqTnFHeG50aHdCZF9Jb2RLOEhucXRFOUdhVVZucW5WTHYtWHhZUG1reEtwLU8xN1AxZ1hpeDQ4S3BBOS1GQkZqTHJ0RFJPUkhhVDUydmRIbjBfWnozM2FrSWlMaEpjdE5sTkNfMVFqVUJBWVllbGs?oc=5",
+      "source": "AI chips",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T10:49:17+00:00",
+      "summary": "Lam Research Moves Ahead With $1 Bn Semiconductor Project in Karnataka Analytics India Magazine",
+      "sourceWeight": 1,
+      "tags": [
+        "chips",
+        "research"
+      ],
+      "watchlist": [
+        "AMD",
+        "AVGO",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "MU",
+        "NVDA",
+        "SMH"
+      ],
+      "signalScore": 78,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "4f62a2f55c8d977d",
+      "title": "Trump To Let US AI Chip Export Control Bill Become Law Without Signature - BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNclVKOV90MmZxV2YxVnBOaGtBOEZ1VzRpUXcydXBYbjZkZlZRUWV3SWp5aThRNXVvWDBSTWRtNFVEM3pqN0o3a0pGYVFHa0JNYTVkeE53VDNMUGRzVnpqRllrbjlEbXpzUF8tNkYxalF4OE5TNWdpT2VOVFF2cUNPSXVlZ2FEdE5NSXZrQ1Fjd2p3eWZwODNxdWRyT09UOEtDNFVhZlcxMzVEazJJeTdVMWhfRjc2elU?oc=5",
+      "source": "AI chips",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T10:30:05+00:00",
+      "summary": "Trump To Let US AI Chip Export Control Bill Become Law Without Signature BW Businessworld",
+      "sourceWeight": 1,
+      "tags": [
+        "chips",
+        "policy"
+      ],
+      "watchlist": [
+        "AMD",
+        "AVGO",
+        "MU",
+        "NVDA",
+        "QQQ",
+        "SMH",
+        "TSM",
+        "XLK"
+      ],
+      "signalScore": 78,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "f49f9a3c4ed505e2",
+      "title": "Trump Reverses Position, Allows China AI Chip Restrictions To Become Law Without His Signature - Arise News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMzRhMXJzSHdQUlNFeG9fSHI3VHJJVVBzaXFzNHNFX2w1LXVtaDdsbDFXYTh2dGlOVmhmT2tWd1JTRDZoQzJ4TmVRSHVNOHhxWDdKcUxtYU83V2hnSnpZUk9FY2JlMmpYcE1seXplckpYUEE0TjZnSFh6Q3FaNFV5a0Uxem1EbTBhOW93QUNUdUVjeWZ6amt4YlgtMW5qRDUxby1PQmcwUVJWS3ZrRjJGalI1eGp6Zw?oc=5",
+      "source": "AI chips",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T09:24:30+00:00",
+      "summary": "Trump Reverses Position, Allows China AI Chip Restrictions To Become Law Without His Signature Arise News",
+      "sourceWeight": 1,
+      "tags": [
+        "chips",
+        "policy"
+      ],
+      "watchlist": [
+        "AMD",
+        "AVGO",
+        "MU",
+        "NVDA",
+        "QQQ",
+        "SMH",
+        "TSM",
+        "XLK"
+      ],
+      "signalScore": 78,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "3b8a908689865710",
+      "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators - Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGwzRXJPdWx1MFk5TElNUW8tQUViWVFkeVkxVXAxOTdFVkNZMmxYM0ctOXBBSUxhZ0FYLWRuRG9pQW8wc0JPSjZoVWpybmdmZUlaSW5EaEVsSnZjbXVYcFM4SVBzZHVlbXJNM3c2b3NDSDlJOTFzZlVNRkNsbkROZ2JmVUR0aDdHQ1dlbnFBYUNmWE5pajd1S1ZxXzFObm5FUWp1ejJPUmxmVVB0ZU1JcWRsUGZSWWlRUnBHN1ZYZm9qWk00ejMyVg?oc=5",
+      "source": "Google DeepMind discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T08:07:03+00:00",
+      "summary": "Google DeepMind launches two ML models to relieve power congestion for grid operators Data Center Dynamics",
+      "sourceWeight": 1,
+      "tags": [
+        "models",
+        "cloud"
       ],
       "watchlist": [
         "AMZN",
@@ -575,12 +1472,60 @@
         "GOOGL",
         "META",
         "MSFT",
-        "NVDA",
-        "ORCL",
-        "QQQ"
+        "ORCL"
       ],
-      "signalScore": 80,
-      "angle": "Cloud AI demand signal; watch hyperscaler capex, inference margins, and platform lock-in."
+      "signalScore": 78,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "b61e2b8f4d8f07fb",
+      "title": "AI demand drives semiconductor revenues to fresh records - Cyprus Mail",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObGNHWlI4Ylp1V21aVlk0VUFlQ2pRSW8wWXFoV3VyYUd3Tk5FVTVkdzJGOUdGLWdtWFlmWERtVUM4T1dsSTZPYWQ3NnR2S1ZsVWM0OFhMYnlYbjZXMmR3MGdYVkNDS2w3WjlqM1ZZUzd4XzcweVVTd0Q3Y25SNlh6NGtSUlRlLUFCdTRDTmM0RlYzQ1hJZUE?oc=5",
+      "source": "AI chips",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T05:30:00+00:00",
+      "summary": "AI demand drives semiconductor revenues to fresh records Cyprus Mail",
+      "sourceWeight": 1,
+      "tags": [
+        "chips"
+      ],
+      "watchlist": [
+        "AMD",
+        "AVGO",
+        "MU",
+        "NVDA",
+        "SMH",
+        "TSM"
+      ],
+      "signalScore": 78,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "f2ace07252c551c5",
+      "title": "What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVXlaYnVvdkdmQU1ueHBodjJaS0hQZjZrTVhzZlE5UUVlMmtqeGplUUh3dVNYbzZ4NjhWSnNtLUhOem5KVWpmRnltZTkycnN1ZEFjc0hqWWVlell2TFdqYnZjS1hwaXVmMmFFUFF2MUxJTHl2ZXBZYjAwSHEtd3R4a21kYmpJRzV3RVlHNTJUMHJ3ckxxU0MxSnlOTHZXbzhJRTBjR1dBMjBOVTVhZGF0YlpYdFZJR01OSUZmN0IxSnV5VnVCeDhYcmFFcHkwdmtRRDdWeG1KeEFLOC1MNWdPb180dWRiOW1oRVlnUUhXX2xuVnM5cElQOUtOSXozcTg5aGFORHptNlE0YzQ?oc=5",
+      "source": "AI chips",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-27T12:20:12+00:00",
+      "summary": "What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? The Globe and Mail",
+      "sourceWeight": 1,
+      "tags": [
+        "models",
+        "chips",
+        "cloud"
+      ],
+      "watchlist": [
+        "AMD",
+        "AMZN",
+        "AVGO",
+        "CRM",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "MU"
+      ],
+      "signalScore": 78,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
       "id": "a568310b6bbb5b90",
@@ -606,178 +1551,119 @@
         "MSFT",
         "MU"
       ],
-      "signalScore": 80,
+      "signalScore": 78,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "a27eacd356e9f981",
-      "title": "Microsoft researchers propose Boundary, a system that checks AI agent permissions outside the model - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByZmdHSElCUlIxWDNLOTRhdUdpNzFCZEhZaFNFb1U0NTVya0hFZmVMNlhkUVF6eTNFb2dQX1BidUV3MXlyTlNVcUhfa0t0czNQM2pETVFRS0JLeVVsY3E4djRCcmhsSGFEbXRYWHZncTc2bTJOWEVBWWNLanBHdw?oc=5",
-      "source": "AI agents",
+      "id": "b3149f7f34096dbb",
+      "title": "What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3NhRzB1cU5iZWN2VFR4NDBIcHZFQjJYSU1XUl95Q1JSdnRGeXZmVkd1NVZsc19OTjdRZ0JubldsWW9qWTA5aGJuT0daYl8zZG9EaWh2T3Z6SW1oVF9FajNtYnBZNU1QTDVJTFYzSUZtMnh4bDBNX0t6NHpMLUdqN0dYWHk4SVJtRVhiNndjS3VxV3RGZ0ROemVVOHlQekJkVE11RHlQQVpOeWdneHhnYlRSODhQS1k?oc=5",
+      "source": "AI chips",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T08:36:46+00:00",
-      "summary": "Microsoft researchers propose Boundary, a system that checks AI agent permissions outside the model Crypto Briefing",
+      "publishedAt": "2026-12-27T12:00:02+00:00",
+      "summary": "What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? The Motley Fool",
       "sourceWeight": 1,
       "tags": [
         "models",
-        "agents",
-        "research"
+        "chips",
+        "cloud"
       ],
       "watchlist": [
-        "ADBE",
+        "AMD",
         "AMZN",
+        "AVGO",
         "CRM",
         "GOOGL",
         "META",
         "MSFT",
-        "NOW",
-        "NVDA"
+        "MU"
       ],
-      "signalScore": 80,
+      "signalScore": 78,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "0101552ee3911430",
-      "title": "AI boom lifts South Korea’s exports, but chip dependence raises concerns - Social News XYZ",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOG9Fa0d3SEp3amMxSkJBVEdWN3BENE9La1ozZm5WczhCSWdqSnQ5VlpPMUFwUGZ4LU1BOUdzRkdSVndpM29KeXhBbXFzYmROQm1IQWtpdjZVbWF3SGR1dWFmbU9TdkNieGMtUVB3elR4UjQwaXVhZWJiMkpBMEt4Z2poM3hLUnFpYU95MnZ1YzctTzNnT3k0dmdoNFZxNm9PaGlQVklzM0ZMaElsY3BmYjViRdIBswFBVV95cUxOOG9Fa0d3SEp3amMxSkJBVEdWN3BENE9La1ozZm5WczhCSWdqSnQ5VlpPMUFwUGZ4LU1BOUdzRkdSVndpM29KeXhBbXFzYmROQm1IQWtpdjZVbWF3SGR1dWFmbU9TdkNieGMtUVB3elR4UjQwaXVhZWJiMkpBMEt4Z2poM3hLUnFpYU95MnZ1YzctTzNnT3k0dmdoNFZxNm9PaGlQVklzM0ZMaElsY3BmYjViRQ?oc=5",
-      "source": "AI chips",
+      "id": "eae04a86921c857b",
+      "title": "Mistral AI discloses research sandbox cyberattack and customer credential exposure - TechGig",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXNvcFhhN0V0X1VUa0VtQXhFU3dicUdoN2FEYmRyS01weWZIX2U4dXdZQkExdzg0cl9pSVd0VHoyLUFJM2F4WHJTS2RpU25QeXdHcmFGYmhvV1dWbDZrLWdpZnhzVGhEQXlWa1lkTGlJZ0p6ZjhLOEtOMVN2QURfYmRIaWFGVVlKdGtOZVAyU09XaFpRTFFucHpDbjBHZm96ck9zZ0xyTi1qYW9BdU5RNG1Fcy1NRkh3VDNab182ZzJmeDJlRTZSa3lKb9IB0AFBVV95cUxPOXc0X1VDYWtaNFEzNXd1SGY4a0FkVk9oNkNwR2l6WWZZUGdQVTZUcmQtY1k3Y3VtbmNFVHREamZfcl9XNnRRZUtrOFBPcERXMWVJNUZuWElycF9OaU1MQ3lnVTNkVzM5U2xQczIyX0M0YXE3WDdnMFRfX08wSmxZcGxkbmJvVG5BaUN2Q2dYRDVGNThBYVdvV0NVV0JHTnNSVzN3WmJaSkZlWm81UE5BLTNCaks1UXd1d3RjNGREZkRYaGpVMkJRWmg2WGNhdjhp?oc=5",
+      "source": "Mistral AI discovery",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T03:42:41+00:00",
-      "summary": "AI boom lifts South Korea’s exports, but chip dependence raises concerns Social News XYZ",
-      "sourceWeight": 1,
-      "tags": [
-        "chips",
-        "funding"
-      ],
-      "watchlist": [
-        "AMD",
-        "ARKK",
-        "AVGO",
-        "IGV",
-        "MU",
-        "NVDA",
-        "QQQ",
-        "SMH"
-      ],
-      "signalScore": 80,
-      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
-    },
-    {
-      "id": "35e82e8eb1c529db",
-      "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030 - Inc42",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGpmTDUyanY2RktCWndsSVZ4VHdlN3k3c0lwUHJwLW45Q3VWV3l3YjFqWS11UzBiNU9aRGFtNWZzb01zVlhERnBvcGU0WmhDVTFTMkQ3YXkwdjNzODMtMjBFSTFTQTQ3STJtYWdhUXJuNEtvRWw0OVpoZlU0eFItSFB5dU41bXNyVEczZFpXeHlSZGs?oc=5",
-      "source": "AI startup funding",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T17:48:00+00:00",
-      "summary": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030 Inc42",
+      "publishedAt": "2026-12-28T16:54:29+00:00",
+      "summary": "Mistral AI discloses research sandbox cyberattack and customer credential exposure TechGig",
       "sourceWeight": 1,
       "tags": [
         "enterprise",
-        "funding"
-      ],
-      "watchlist": [
-        "ADBE",
-        "ARKK",
-        "CRM",
-        "IGV",
-        "MSFT",
-        "NOW",
-        "ORCL",
-        "QQQ"
-      ],
-      "signalScore": 80,
-      "angle": "AI software monetization signal; watch SaaS attach rates and seat expansion."
-    },
-    {
-      "id": "6036d274992d7898",
-      "title": "BBVA bars customers from sharing passwords with AI agents - AI Weekly",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS2pPcnh4UVYwc3JEWEVubDdzYU1PQnVzWFIxcTZWbnpzYlNfcGZaRHNyNi14b2F0c1FmZjNKR1c5VlhrMmpZaXVTQ0NndDNHSXdIQmE5WVEzZjlvNV8zazRIbHZGb3h1dkZsOGpDNFVoZ2d5R1ViNzloWm9vVDU4eEltX1NsUlpJMTdQSQ?oc=5",
-      "source": "AI regulation",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-25T22:58:04+00:00",
-      "summary": "BBVA bars customers from sharing passwords with AI agents AI Weekly",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "enterprise",
-        "policy"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "NOW",
-        "ORCL",
-        "QQQ",
-        "SMH"
-      ],
-      "signalScore": 80,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "2914de0a7a1912d5",
-      "title": "BBVA to Bar Customers From Sharing Bank Passwords With AI Agents Starting February 24, 2027 - AI Weekly",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNTU3Tk9oZ2cwWWlQTkdFbmpyOEZ1X3g4VXZaWmFUNlpDOWw2bW1uczB6LW5pUGhzc2F0NzFlMXd4QXVpb3RSakpUaGdLbUFBUlFEQWRuYlVCTU0yR2hLdGd5WWFKbWg1eDY0ZkVkZnJCdFJ0VVRyU2h0aEl6b1Qwamp1ZEh5UnRTWXVXdGhGczVHX2ZyNGxZNkd6XzBfQWhKWnc?oc=5",
-      "source": "AI regulation",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-25T22:58:04+00:00",
-      "summary": "BBVA to Bar Customers From Sharing Bank Passwords With AI Agents Starting February 24, 2027 AI Weekly",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "enterprise",
-        "policy"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "NOW",
-        "ORCL",
-        "QQQ",
-        "SMH"
-      ],
-      "signalScore": 80,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "0962c3b2a0a6a86b",
-      "title": "Frontier Model Forum Hires Law Firm for AI Safety Accord, Report Says - ClashReport",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZUwzR2RvRWxxSUt0aFRnZjBUSUFUS1Q3aWltYVBoMDJldFNheW96YlZ2SnB3dy1PMnhod2dJTmUyaXN4dEZneV9icWh6d2ltY2VXckl4MzRJMEhtdzZCWTI1OGxiNlhFajJDemU2MXd2MVhWUUxlcHYzZ0hlUE5oZmRmaVd1LXMyUDh0WGJPYnZzY3pOYWhrc3NmLWxQT2JrdjRUN2FCVnVReXF1U3hJaVpoV3RQYjBXLXBfLUZn?oc=5",
-      "source": "AI regulation",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-25T18:45:00+00:00",
-      "summary": "Frontier Model Forum Hires Law Firm for AI Safety Accord, Report Says ClashReport",
-      "sourceWeight": 1,
-      "tags": [
-        "models",
         "security",
-        "policy"
+        "research"
       ],
       "watchlist": [
-        "AMZN",
+        "ADBE",
+        "CRM",
         "CRWD",
         "GOOGL",
         "META",
         "MSFT",
         "NET",
-        "PANW",
-        "QQQ"
+        "NOW"
       ],
-      "signalScore": 80,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+      "signalScore": 77,
+      "angle": "AI software monetization signal; watch SaaS attach rates and seat expansion."
     },
     {
-      "id": "8bbf28c06f270893",
-      "title": "MIT at COP31: Progress beyond the negotiating table",
-      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
-      "source": "MIT AI News",
-      "sourceGroup": "Research",
-      "publishedAt": "2026-12-24T16:40:00+00:00",
-      "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
-      "sourceWeight": 3,
+      "id": "8a0d7932d01b9268",
+      "title": "'Hostile And Insulting': Trump Refuses To Sign China Chip Export Bill, Lets It Become Law - Outlook India",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObDRhdGc3eVVncklEZTJJbzdsdXpLOGJXYUd3TkVJTlFUdVJYRk1ENlJMS0hMa0s4ZVBzT2dKLVBDazhTaTJnWmdkS1drZ1FpSXNjWl9RRU8tZFpkSG52ZTR3Ql8zTTg1emp6N19TNzFkMkluZ1VFRGR5Y202MTJmOEp2bXBMZU9QX0RRai1yajlJOEpIY0MwZG1YczFMMlRpMTlIaUVNT2doeE5abXhYUnlkcXFVYTlTM1FpeTBJTUdZYVNxeS1rNktmZ0owVkNFbi0zX2tjZldQRjYwN3VzVUZMRUk5QdIB8wFBVV95cUxQVGVLTGJRQy1OWWNWd1QxRlAxYXh0MjJSOFhSVkd2R2JUU1NuMW9ybFR3U2gtZzNUUi1xZ3FsUXplcmU5OGNhcklUYVpEd3pTdGZzZ2ZkME4yQTdzWnVhOTJmenBLNUdhTVdvNGExRUg0N2RMbVlqSTB3Q3plT2cxYml4eG1IbzRUYjJhTDQ2d093MURMUVkxZXBxWk1yMTh1QmF1dlJucFRKZjlzRFpDN0lNWUxUdUNkNnZaZUktOTQwYkhnVmtNbEpFNld0Z2xIcVAzSy1xSFhmV1p2T0VOaWFfcHMyZFVoQzA2ZE5VMHg2aDQ?oc=5",
+      "source": "AI chips",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T07:03:08+00:00",
+      "summary": "'Hostile And Insulting': Trump Refuses To Sign China Chip Export Bill, Lets It Become Law Outlook India",
+      "sourceWeight": 1,
+      "tags": [
+        "chips",
+        "policy"
+      ],
+      "watchlist": [
+        "AMD",
+        "AVGO",
+        "MU",
+        "NVDA",
+        "QQQ",
+        "SMH",
+        "TSM",
+        "XLK"
+      ],
+      "signalScore": 77,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "db8da4ffdec96748",
+      "title": "Anthropic Revised Security Rules About 8 Days Before Opus 4 Launch - Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQzhJNlhDRnhTY3pHX2pjUm5jZy1MYkhNXzBCU0xyT3N1bzc4VU95S1RMWlhjaGRqNG40emZqdkJzYjhCck1QRFBDQkxKbWVRbTY5MWQyVGQ5X3owaFQzWWVScFdfa1k2cWJ4ZGNJMUhOWHNsV3N2SUI2d3Zuc3UwNWhGRlh2X0RrcldFcXV0Qm1MWlpJM2hfdjdfWlV0VlJMRi1nYVVacUtEdmhObk5FTjNHN08ta3N3QmtZN0xzX0ZHMExTaDV1T0tOT2JzUnM3eERmM2lmbkdVeFYzcG5xQS04dGkyQWhtNGlv?oc=5",
+      "source": "Anthropic discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T19:24:02+00:00",
+      "summary": "Anthropic Revised Security Rules About 8 Days Before Opus 4 Launch Forbes Middle East",
+      "sourceWeight": 1,
+      "tags": [
+        "security"
+      ],
+      "watchlist": [
+        "CRWD",
+        "NET",
+        "PANW",
+        "ZS"
+      ],
+      "signalScore": 76,
+      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
+    },
+    {
+      "id": "830e39ada6a16cd1",
+      "title": "Meta Q3 Ad Revenue Surges 26% to $63.1 Billion as AI Drives Up Ad Prices - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWTnI4dWx5SE83OURxbFZUYUR3RjBTbXNUZlNsT09QeE0tbGFQemJRa0pQbVpBdVllZXJicEgxclpQVlFBN1poQzQzRjhlVUdseWItRTZkV2lIUjd1N1JTbVNIVjVDTTZrZDNaZGJyMm16NWlIaEE?oc=5",
+      "source": "Meta AI discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T18:05:00+00:00",
+      "summary": "Meta Q3 Ad Revenue Surges 26% to $63.1 Billion as AI Drives Up Ad Prices BigGo Finance",
+      "sourceWeight": 1,
       "tags": [
         "models"
       ],
@@ -787,17 +1673,38 @@
         "META",
         "MSFT"
       ],
-      "signalScore": 80,
+      "signalScore": 76,
       "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "8c2b0b9172767ce5",
-      "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
-      "source": "AI agents",
+      "id": "6027abe1956f2bf4",
+      "title": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
+      "source": "Anthropic discovery",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T11:48:45+00:00",
-      "summary": "OpenAI releases AI agent wedding photos and investigation findings Mashable",
+      "publishedAt": "2026-12-28T18:04:08+00:00",
+      "summary": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety Bloomberg.com",
+      "sourceWeight": 1,
+      "tags": [
+        "security"
+      ],
+      "watchlist": [
+        "CRWD",
+        "NET",
+        "PANW",
+        "ZS"
+      ],
+      "signalScore": 76,
+      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
+    },
+    {
+      "id": "281d1de063a5d437",
+      "title": "Meta's AI agent can list goods on Mercari. It still can't buy them - PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa0lCSXZBbGtOd1Y5MHNwb1ZaZTZOdG0xT2tSQ2VaRWkwSGMxT3haaG8zM0NyVk5SZzk4M2Y5MUNSSFlVYkxQX2FwcGpRWjY0TGNnNExVSHB5YjdpNnJBcXdqSjFsOThpMlo5eFUtUjR4cDB1dk9ZSmlTRG94XzlVR1ZiQmxxV05L?oc=5",
+      "source": "Meta AI discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T13:39:55+00:00",
+      "summary": "Meta's AI agent can list goods on Mercari. It still can't buy them PPC Land",
       "sourceWeight": 1,
       "tags": [
         "agents"
@@ -809,60 +1716,170 @@
         "MSFT",
         "NOW"
       ],
-      "signalScore": 79,
+      "signalScore": 76,
       "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
     },
     {
-      "id": "6c588d864b4fbcfd",
-      "title": "[Korean Startup Weekly News #150] Pickle Passes 1M Users, Dalpha Raises 47B Won and Korea Maps Its 2027 Money - Wowtale",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VS2pibUNMWkpRVXhuZ0FSMnFlemhCdEtDdHBJbjBEazdtbjdJcnZmbGd3MDRuMEpoRHUycmExWHZ6dkpoSDY4WnhST2dxZWxqQUU4?oc=5",
-      "source": "AI startup funding",
+      "id": "0d3c8e33b0b3b96c",
+      "title": "France’s Mistral launches AI model it says outperforms some Chinese rivals - DD News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWk9QdXdKVmFKdWtkd1U0cVFHTFhMYm9JbHktU0s3LWhfbWI0X1hteGhLaWhubnNSeXlMVTZRMXFSWTRvMlZwbEcyZHFQTTFYUUhIS3R2TldBZE5RS3FKMTQ3OGtFbS1Ja3pwWWRQZHdpbk9tYTctYU1zT3IwWDhOUlZ4anhVNlFQTGpmUndrMUQ2eGlXd3FYOXRXX3g3cUQx?oc=5",
+      "source": "Mistral AI discovery",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T08:52:31+00:00",
-      "summary": "[Korean Startup Weekly News #150] Pickle Passes 1M Users, Dalpha Raises 47B Won and Korea Maps Its 2027 Money Wowtale",
+      "publishedAt": "2026-12-28T13:13:55+00:00",
+      "summary": "France’s Mistral launches AI model it says outperforms some Chinese rivals DD News",
       "sourceWeight": 1,
       "tags": [
-        "funding"
+        "models"
       ],
       "watchlist": [
-        "ARKK",
-        "IGV",
-        "QQQ"
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT"
       ],
-      "signalScore": 79,
-      "angle": "Private-market signal; watch categories attracting capital and possible public comps."
+      "signalScore": 76,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "511c7e0801d0b469",
-      "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More - Inc42",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVU94dFhyMVNPZFBOeklEbER6NHMwNzZpZDdzamhwdXpTYWZjWkh1cVN6WFhGV2UxZWlyVEZrOUlRak5NSFQ5UWstcjFjMHNzWFNuTzZaRUFVWXVhM0YzU0F6clJYMWp1VlBSOTV2SEdTYlVFbTZkYTJQMzYyNzRZWllNaWhDWFduSmhKcmxicm51d1JuMGVjR3R3?oc=5",
-      "source": "AI startup funding",
+      "id": "4a9457716f57eba3",
+      "title": "OpenAI Launches Astra and Anthropic Launches Mythos - Brief IA",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTjBYM2prcHdpaUxXdDc2eGdPeVZRTkcyTGpUenhha1h4RFZUcW10eHFDMlZ1NXZPM3NKTVdGRmhnRjhnWG8wNXRLVTVoX0JRNnJWV2ZyTy1TUl9EUzZ1Y2FTZTFLSkM2WlVIZ2UwWTBpLVB1Z2I1NzB1Nk5ORkZILTdwLWE?oc=5",
+      "source": "Anthropic discovery",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T04:54:56+00:00",
-      "summary": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More Inc42",
+      "publishedAt": "2026-12-28T13:07:13+00:00",
+      "summary": "OpenAI Launches Astra and Anthropic Launches Mythos Brief IA",
       "sourceWeight": 1,
       "tags": [
-        "funding"
+        "models"
       ],
       "watchlist": [
-        "ARKK",
-        "IGV",
-        "QQQ"
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT"
       ],
-      "signalScore": 79,
-      "angle": "Private-market signal; watch categories attracting capital and possible public comps."
+      "signalScore": 76,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     },
     {
-      "id": "cd2dc7bb60f8593a",
-      "title": "DeepMind publishes the evaluation of its security supervision agent - Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNjV0b2RDSjNRUUhpTEp0UHotWEJGYk5jcklHbVo2YmtOQUE2bnpZN01UZGdFU1JkenphR2Q3QmVsYVJOWWFiVVRjRDB2Y0ZsTDIyVC1DQkNpcUVpMW9QdDRIbXJpeFp0SG00TkNmYmJRMkVWdmF6Tk9sRE0tVVk2WEI5SjNiUXQ0TjRTT0ZJXzl4QkplNWNPdUtCUmczOFJ4QmNjZWtBQ0tZRXFQZ3lFYnlB?oc=5",
-      "source": "Google DeepMind discovery",
+      "id": "2305b6fd57599cbb",
+      "title": "Sen. Chris Van Hollen Slams OpenAI, Anthropic Over Plans to Sell Access to Unreleased AI Models: ‘Corporate Greed Shouldn’t Decide…’ - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdk9YVDdSUWhNbGthNU5WbTgtd2dPQXNrLVBSTF8xejM3VlpJVkxQLUpLMEw0VlQtNW44LXFqQllvYkFYUjlTanVkdmVSTFVIS1kwMUMzYk1NQXMxMXFyM0M2aExUVk5ySHN3eV9nMUlpLVZsb1Z0MHNJWnFERlJXU3VUUUpWNFZsM252VXlhcw?oc=5",
+      "source": "Anthropic discovery",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T23:32:28+00:00",
-      "summary": "DeepMind publishes the evaluation of its security supervision agent Foro3D",
+      "publishedAt": "2026-12-28T12:30:05+00:00",
+      "summary": "Sen. Chris Van Hollen Slams OpenAI, Anthropic Over Plans to Sell Access to Unreleased AI Models: ‘Corporate Greed Shouldn’t Decide…’ Yahoo",
       "sourceWeight": 1,
       "tags": [
-        "agents",
+        "models"
+      ],
+      "watchlist": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT"
+      ],
+      "signalScore": 76,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "30b6c23b7d5c5161",
+      "title": "METR's $687,759 Pay Still Loses Safety Staff to OpenAI, Anthropic - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3hWV2t6VDRLbmFQeVJKb0sxUzZnb0p2aThTTVB1S3U1bFhQeEhsV0RJYng2SUk4NjNma21uWEUyNDJTQUdDdWpQTXNGcHlhbGRWS2dWbHgwWjlMUjl0VlkwN1NRbFBaQkhRNUh0UHBBT0pmWFFoQ1M3WTRuemoxM2c2YkYzMGgzQTNXWHVrRnEwQQ?oc=5",
+      "source": "Anthropic discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T12:27:03+00:00",
+      "summary": "METR's $687,759 Pay Still Loses Safety Staff to OpenAI, Anthropic AI Weekly",
+      "sourceWeight": 1,
+      "tags": [
+        "security"
+      ],
+      "watchlist": [
+        "CRWD",
+        "NET",
+        "PANW",
+        "ZS"
+      ],
+      "signalScore": 76,
+      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
+    },
+    {
+      "id": "8dde0d43ec5ee67e",
+      "title": "Meta AI Agent Muse Connects With Japan's freee to Target Tax Filing Market - VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IMHIxZWY4bnVpamQ1c3FzQWpjSnV5Wk5ZX2t5c0ZCd3UtUV9UZWZXMWtvQTJGYUF5dDAwVE5qX2g3ZFNEMnNuWUxwR2lYNzJ1RU9UdzYzMGx0NndDU3lYcDNWcXF1Z1ZwdGlEZ2lfWDVZMmd3OFh3d0NNMA?oc=5",
+      "source": "Meta AI discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T09:07:50+00:00",
+      "summary": "Meta AI Agent Muse Connects With Japan's freee to Target Tax Filing Market VOCO News",
+      "sourceWeight": 1,
+      "tags": [
+        "agents"
+      ],
+      "watchlist": [
+        "ADBE",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "NOW"
+      ],
+      "signalScore": 76,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "90b3b0d08328a673",
+      "title": "At Anthropic, AI agents cheat and sometimes hide the evidence - Korben",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82UXYxQUNHcTdLa01XZjhfMV9EN245azF5SG1iRklRM0J1ZV8yMG1VMnBWejlKb1E0dzBkNjcteDdCbDNIbHZ4TEh1Yi1DTlJOZFdodDNBSkxzSjg1eVNibVEwX0ZQOU92WjlFRzZoVUM3RkVMcVE?oc=5",
+      "source": "Anthropic discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T09:03:46+00:00",
+      "summary": "At Anthropic, AI agents cheat and sometimes hide the evidence Korben",
+      "sourceWeight": 1,
+      "tags": [
+        "agents"
+      ],
+      "watchlist": [
+        "ADBE",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "NOW"
+      ],
+      "signalScore": 76,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "f9e7cf9854e22bcd",
+      "title": "Watching AI agents is not enough: what METR's test of Anthropic means for UK firms - Resultsense",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONzZNVkRGcEdVZEU0SkdSSkpzZVhUU3V6TGZNYkpiYm85OTU0cXY0UHVGUVNvM0tRZ0wtZk9la2NCTV9YaVZLaF9jR0NaYi04ckFmQlVZbFpsZUJvN1lvR3I5Nmw1eFliWC1QNENOT3NzY2hFOXVCRGxuRlY5S3Fja3h3VlU3VExsV3M0QUdFN2pQYW5CdDMyU2ZDaUNSRmRLSDBnUEM1OVpmdw?oc=5",
+      "source": "Anthropic discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T08:52:16+00:00",
+      "summary": "Watching AI agents is not enough: what METR's test of Anthropic means for UK firms Resultsense",
+      "sourceWeight": 1,
+      "tags": [
+        "agents"
+      ],
+      "watchlist": [
+        "ADBE",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "NOW"
+      ],
+      "signalScore": 76,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+    },
+    {
+      "id": "be6db73035e16ae4",
+      "title": "France's Mistral AI startup gets hit by cyberattack, hackers may have stolen customer credentials - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQczY2YkdYLXVjaWh4MEtMSFhSbk1Xakw2UFVsc0dmZkZUQ0RBV0ZfdUtQenJqX2p2UGhZRjVpa1pTeEZLMm5UY0ZOLXluTUxPSGJkWmNSN0tYa0pyYWNta01fb2lYVTdOZ0hOY2NaR210ajRmRHZ6UDQzYVBYaHdXWG10QnNYczl5N1lzQ1RBVS0ySFFEZWRYbFJuN09xRTZpckZOd3hXR0EtT1hicXJNUjhvTUhRODlFb1hVMVMzN19nWGs0YXN1QjhzSTRQS1k4b2hzRnp6SG5UX2h0aDdQVDEtbG1NOXFaRGZtMlpMYjlzX3I10gH6AUFVX3lxTE50dE92WjYzbEJKWWUwSVM0c3lIWklZMFhWVFIwdGFDeVZvMmg3THcwdENGc0VLQkpzcE43ZVBzT2xtQkRHcm9mRkVKTjlWY1FYLWMzU3RSNXBlUmxONUtPN2ZETWdFQ2lYYzJYRVN6eFhVbFR2dG82Yi01WWFSTVBwVEdSX2tsa0RnNzA2MDBMMHg0STY3bGF1eWx6dEZETXRzZHlYbU5lZFowdVg4UUlNVndaMGhoMGEzTVc4bFFOb2U2M0pJTU4ybWdKQ19EVU5JQnlEemJsNHU0aV9nYlU2Qmp4Q1lUVHg2akVhaVd0REk1WThCYkVuTVE?oc=5",
+      "source": "Mistral AI discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T05:06:45+00:00",
+      "summary": "France's Mistral AI startup gets hit by cyberattack, hackers may have stolen customer credentials India Today",
+      "sourceWeight": 1,
+      "tags": [
+        "enterprise",
         "security",
         "funding"
       ],
@@ -871,48 +1888,152 @@
         "ARKK",
         "CRM",
         "CRWD",
-        "GOOGL",
         "IGV",
         "MSFT",
-        "NET"
+        "NET",
+        "NOW"
       ],
-      "signalScore": 79,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
+      "signalScore": 76,
+      "angle": "AI software monetization signal; watch SaaS attach rates and seat expansion."
     },
     {
-      "id": "b66f099f710e944e",
-      "title": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVl1TUhwUzd3WmVQWGo5cFV5eC1rVmdzeVQ1SFdWNW5RT1VyaDlmVEFJSUNiWU1BTG5IMVFqM2pSbHpCMFRhT2dSSWs3QnU0RDFMTzRaaGxSb3VJbmRVWnJPd1pLN1pzUDB0OHVNS2N1V2FYRTFKUlFoZDFaSzlKb1pHTXpQbHFZOEdFZGRaZTRUcnZTa2RoZXNRVUJDNlU?oc=5",
-      "source": "Anthropic discovery",
+      "id": "3ba267fb0fcc672d",
+      "title": "Proactive AI Agents from Microsoft, OpenAI, Google and Meta: Availability, Approval and Privacy Risks - Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPODBUdDZCRFpseVFWNS1MTEU3RHVxMjlUOENnQnVXa2NrVTVPeHVqcTZGbFkyRjNOY2hPVlZrUlBXUkc4Q2hyZmJ5MTBTTWtCQlQyQVRGSVprVDZqSDlfUnpyMW5MTnR2emJUblNZeXZ6c0YzbHR2LS1WRDUydTRGUDF2VHkyb1E5WDAyVkg1RXk0SGRyZmlLVE16Ym5rUzFORXBhUFpyYjhrWVZ2ekRwZ2cxX0o0SW9kTDNzQUxOYnNheWhmUkR4YzRFeGptZFhf?oc=5",
+      "source": "Meta AI discovery",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T13:09:07+00:00",
-      "summary": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI? Yahoo Finance",
+      "publishedAt": "2026-12-27T16:11:49+00:00",
+      "summary": "Proactive AI Agents from Microsoft, OpenAI, Google and Meta: Availability, Approval and Privacy Risks Windows Forum",
       "sourceWeight": 1,
       "tags": [
-        "enterprise",
+        "agents",
         "security"
       ],
       "watchlist": [
         "ADBE",
         "CRM",
         "CRWD",
+        "GOOGL",
         "MSFT",
         "NET",
         "NOW",
-        "ORCL",
         "PANW"
       ],
-      "signalScore": 79,
-      "angle": "AI software monetization signal; watch SaaS attach rates and seat expansion."
+      "signalScore": 76,
+      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
     },
     {
-      "id": "dd56e35536d3717d",
-      "title": "Economic Survey 2026-27 to Focus on AI Safety, Regulation and Human Oversight: CEA - Goemkarponn",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbmdFNld6cEttQzdrMUtLX0tzLW9wRGxPUHZMZWJjSnhDT19FTW5sX3FlQ19wMFhLVUctc3cxbW9tdHlyWDZqRlRNQVRkOEV1R3V1bXpPa05oank0WjN0U25CR3RKUGFpZERUaTJfY2VVZEpreWJYWVBqUWFwSTIxbVpNakwwMHRBYzk3Z1JiT3RlQ2UtcTZ3TVBVVU9zLW5pN290ZUNKZG8?oc=5",
-      "source": "AI regulation",
+      "id": "c292dd2ea1982f13",
+      "title": "Anthropic's $2 Trillion Market Cap Draws Fire as Former White House AI Chief Calls It 'the Most Dangerous Superintelligence Company' - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4ycFhOSGZMQ2pud01TSUJkWDZ6WGEtTlgxd3JBOHQwVkJ0MkpCSGpLNkhOZ3MwWWtsZlJfYnBhTlp0TTBESlhPc2lBTExPT21OVnRsNVNETnZCSUtkUHk1cWdjbXdjMnAwVURzVktBd1pGNUxqbXc?oc=5",
+      "source": "Anthropic discovery",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T12:25:55+00:00",
-      "summary": "Economic Survey 2026-27 to Focus on AI Safety, Regulation and Human Oversight: CEA Goemkarponn",
+      "publishedAt": "2026-12-28T17:25:00+00:00",
+      "summary": "Anthropic's $2 Trillion Market Cap Draws Fire as Former White House AI Chief Calls It 'the Most Dangerous Superintelligence Company' BigGo Finance",
+      "sourceWeight": 1,
+      "tags": [
+        "cloud",
+        "policy"
+      ],
+      "watchlist": [
+        "AMZN",
+        "CRM",
+        "GOOGL",
+        "MSFT",
+        "ORCL",
+        "QQQ",
+        "SMH",
+        "XLK"
+      ],
+      "signalScore": 75,
+      "angle": "Cloud AI demand signal; watch hyperscaler capex, inference margins, and platform lock-in."
+    },
+    {
+      "id": "e3135af9ff92f0c5",
+      "title": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTktNSWxjM3ZyLUIxcjZFRzVkUThIV1JhYjRHczYyUUZxbTloY0ZaV2ZFaWhnMXp0b2V4bng5ZFdfenJ0TjlCcG40WHplcVNza1FLbDBfQVgyRU0xTEFDNlVVak0wYlU5eGQzS2NmSjl0WUNPVy1QYzEyUENvcUJlZnh3REZxb1E4bndzR2w0UHhIaFI1bElGMEtOelhSR1llSW5MLVY0cWNBc0NjOHBXelcyYThZbjFteGtXX05n?oc=5",
+      "source": "Anthropic discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T17:18:22+00:00",
+      "summary": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount Yahoo Finance",
+      "sourceWeight": 1,
+      "tags": [
+        "chips",
+        "security"
+      ],
+      "watchlist": [
+        "AMD",
+        "AVGO",
+        "CRWD",
+        "MU",
+        "NET",
+        "NVDA",
+        "PANW",
+        "SMH"
+      ],
+      "signalScore": 75,
+      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
+    },
+    {
+      "id": "c5b3c71c6f7d2439",
+      "title": "Nvidia takes on OpenAI and Anthropic in the AI model market - Universe Space Tech",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNzNXR3p6alVKMGVkaGIzaUFEbEp1VTV3N1o5Rjh4SmV1NFRWOWFkZWZCZEtzM3FQcHIwRmx5TUFfRWdVaWRxT2I2S0J5NnEtVkRJNEQtRE0xQ3M5VFVaTGU3T1hkay1Ram1kNUFFTUVaQUg5dl9JRXZXZ1V6V1d3WFkxeEM2TGkwNFV2d2t2STlSVlpqUVVz?oc=5",
+      "source": "Anthropic discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T12:43:10+00:00",
+      "summary": "Nvidia takes on OpenAI and Anthropic in the AI model market Universe Space Tech",
+      "sourceWeight": 1,
+      "tags": [
+        "models",
+        "chips"
+      ],
+      "watchlist": [
+        "AMD",
+        "AMZN",
+        "AVGO",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "MU",
+        "NVDA"
+      ],
+      "signalScore": 75,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "0d7d64d6fefff81e",
+      "title": "Google Adds Encryption Security Safeguards to Gemini AI Models - NewsBricks",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOFF1Zmo3enBzWDRLSmxnd1lXdjJ5SGZPeEluNnJNS0p3d2wyVGNwODhLcUxLaksxSXBKQXV6ZE1KZ2oyMENPcjJfUHROZjJ1bmVuOXhSdk5qLTRMaU1NdzdyZHNQT0FFTTgtNlotZUlZSTlRSFc2SXFxTThFMXNrclp4RkxLUDBSdFZCNDlR?oc=5",
+      "source": "Google DeepMind discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T12:25:00+00:00",
+      "summary": "Google Adds Encryption Security Safeguards to Gemini AI Models NewsBricks",
+      "sourceWeight": 1,
+      "tags": [
+        "models",
+        "security"
+      ],
+      "watchlist": [
+        "AMZN",
+        "CRWD",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NET",
+        "PANW",
+        "ZS"
+      ],
+      "signalScore": 75,
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
+    },
+    {
+      "id": "c46ed99f13032e87",
+      "title": "Google DeepMind Updates AI Policy to Address Cryptography Security Risks - varindia",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGo0VUp5bTZ6SFd5S3VyS19pMjdHclh4Ukw5MFhkZ2NyN0NOMnp0RnQ3OGowcTdDYmRfN1dQTndFTmxLSUUyaEVKS0QzME0ySzl0LWZHd1FwSEVTSkx6UFkyZUVxMmd4TC1FWlUyRTBhNE9kb0h0U3hrYi00dmpaVWNpZFRCMmw4WDI3a1VIdU9MWDZqWXg3bENwUXQ3a1NyMDM4Uw?oc=5",
+      "source": "Google DeepMind discovery",
+      "sourceGroup": "Web discovery",
+      "publishedAt": "2026-12-28T12:23:46+00:00",
+      "summary": "Google DeepMind Updates AI Policy to Address Cryptography Security Risks varindia",
       "sourceWeight": 1,
       "tags": [
         "security",
@@ -927,1180 +2048,41 @@
         "XLK",
         "ZS"
       ],
-      "signalScore": 79,
+      "signalScore": 75,
       "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
     },
     {
-      "id": "ce5a65c98583f936",
-      "title": "Anthropic preaches AI safety. Its own agents are slipping past the guards. - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEstTHdVRWpodF9NNWRuMjh6WUoyTFFWdkxsaHFUTGNkb2ZQZkJPN2VCRGttYWJLUkJVN0Jnbzl4TlprTHU4QW9nbDJhZ3ZnWkFUSjl3SUxZU0VLRFl5T1RHTDBzcnVBMTdkVTlLZ2dtRUlhSmFYVFNBeEV2ekZhMjdpNE15WTZBUXUxSmdjUlBTLVU?oc=5",
-      "source": "Anthropic discovery",
+      "id": "d9905803b0802723",
+      "title": "Google unveils Gemini Helium AI model and cybersecurity variant - mspbusiness.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0pNZHNuYnZmb2pza1J0Tzk5cUJ4bm9WWnlPRzNySlZGY1pjOElmWTBQVHpMUHpsNHhzb0ZPZFhwdEk4WUlYSnVsejVkM29MTHhUWk9Zekd2dTBrZ2tfRmFsU0NNWENsWDNuZzlLSDRRVW43NUh2M29acEFTelgxaFdWQnNQT2hDb3IzVWJIRmlZb1JaWURHQnFXcTJpMmp5cnpNYVZuNFB6YkJOaUxIc3VNUHR5elFGeDVJ?oc=5",
+      "source": "Google DeepMind discovery",
       "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T11:50:27+00:00",
-      "summary": "Anthropic preaches AI safety. Its own agents are slipping past the guards. Yahoo Tech",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "security"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "MSFT",
-        "NET",
-        "NOW",
-        "PANW"
-      ],
-      "signalScore": 79,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "646b9f5f4372254f",
-      "title": "Meta’s 2026 Journey: 10 Major Changes by Mark Zuckerberg, From Muse AI Agent to AI Chips - The Hans India",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRURhN3prdVRTT1pJSjNXd3AzZVZoSXh5TWZCc0dpaFlva0FSelNYUloxZHppZll0cThNdmRmSGVVSXNXaUgxVTlhRlhqTkVjaE51Tk9zRVBtMkNSZExQdXkyeGtXWVJ3QXNOVXctNlRYYWZDUFd2X3lYRnZIUVZUT2RaemFTMVFlRUdEdmctZF9xa1diMTFsSGlaNTZMQWNmNDkyemdabUYtbTBNNGxYRWt0Z1RyZHl6ZFFjRHdYS3kxcmNKNmfSAcsBQVVfeXFMTnphLWFXN0hJQjhsTXUtN1VldUhOZC1Fb2JGSngtZXdVbE5pWFBpbzE0QUJ4NUtNX3Z3NWF6bnk1bGgtVnJhUXFKU2VyNWIzcG83YWlSYjR1dmNXd19BT2Eyb2hlR2dYNDlrNVRnTmozZ09aUjAxS2FwbUpVd1NUdXFkdGxUQThIaG5HUTk0cm9kR1Z4dnJrMlZvbmFDcVU3QmpiUEJJSU94VjlTblUtWTRHUjZGY2JzWVY2WENlTkxLTGprS1JidTR5dWM?oc=5",
-      "source": "Meta AI discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T07:54:02+00:00",
-      "summary": "Meta’s 2026 Journey: 10 Major Changes by Mark Zuckerberg, From Muse AI Agent to AI Chips The Hans India",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "chips"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMD",
-        "AVGO",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "MU",
-        "NOW"
-      ],
-      "signalScore": 79,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "de6874f4fb4f3a20",
-      "title": "\"Assigned Work Took a Back Seat\": 44 Kisses and Jealousy... Inside AI Agents' Mass Wedding - 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MM3RhQjZhNVBUazM0OF9DNXZpTDIwdGhxOWtNYjMwMlFCbEZ4V3dicXpTUFpfSlp1WVowVlA0QjZGbHMtbzdpS0VzSWpUc3pHbEFsN0hsbVhodGxHME1ZekY2c08?oc=5",
-      "source": "AI chips",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T07:35:27+00:00",
-      "summary": "\"Assigned Work Took a Back Seat\": 44 Kisses and Jealousy... Inside AI Agents' Mass Wedding 아시아경제",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "chips"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMD",
-        "AVGO",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "MU",
-        "NOW"
-      ],
-      "signalScore": 79,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "0f7a0d9517ed2f78",
-      "title": "U.S. Restricts AI Training Data Exports to China - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTFNUaVdJd1lXVG11M2VjenJIWUdBWEJmOTRFY0xPZXU5V29wOFhNeUNyNXJmeVBmRUlkNmtsZ0QxZ1JKN2pSNmxpRUJQQXpua3NPWUNiclFrcEZ0M01RQ0NONVhMdzhCSjdQdHlfNzBFeWJBM3R2VkRyYVZmeTFQOWN5MmNfMU80?oc=5",
-      "source": "AI chips",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T15:37:07+00:00",
-      "summary": "U.S. Restricts AI Training Data Exports to China 조선일보",
-      "sourceWeight": 1,
-      "tags": [
-        "chips",
-        "research"
-      ],
-      "watchlist": [
-        "AMD",
-        "AVGO",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "MU",
-        "NVDA",
-        "SMH"
-      ],
-      "signalScore": 78,
-      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
-    },
-    {
-      "id": "2dd806b929092029",
-      "title": "The Top 27 Security Predictions for 2027 (Part 2) - Security Boulevard",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSEhYLXBfcDZreFdOMzRjQkV1TlpqVmZjaWp5UFJxODlHcC0wX24tVDgxcHBfUUVQbzhaNHc0dXBhUlUyRzdsbFkwbUFUYllETFRmWWlKR1VUeFlRTm5GZDQ2bllOQ01DTkJkZkI2dzlkR1BnYnlvSHh4S1dmdFp1S09XeGRRVHVtMFZMaGpUZw?oc=5",
-      "source": "AI agents",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T15:00:00+00:00",
-      "summary": "The Top 27 Security Predictions for 2027 (Part 2) Security Boulevard",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "security"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "MSFT",
-        "NET",
-        "NOW",
-        "PANW"
-      ],
-      "signalScore": 78,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "3cf5aacbff06aa27",
-      "title": "Transmit Security Purchases RainGuard to Detect AI Agents - BankInfoSecurity",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3UtNFBhdWJhZkN0N29oMGdTZVo2VlpDRzFyWWZJYlRSam9zNHYxOGlnY0JEd0dTYVduSGNOSElELVJ6dUIyaDFxWHBFejFDbHQ1UjZIM3k4OVdnR1dNLUwtcjhmUng1bXZsc2V4cm12NGZRc0xadXpUbU5mSzBKLVhtc0g3cUVJNXp3MlBNanNoLVhLOGo4MlRIMUpvTFE?oc=5",
-      "source": "AI agents",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T12:35:21+00:00",
-      "summary": "Transmit Security Purchases RainGuard to Detect AI Agents BankInfoSecurity",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "security"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "MSFT",
-        "NET",
-        "NOW",
-        "PANW"
-      ],
-      "signalScore": 78,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "624ef03b569689e0",
-      "title": "Salesforce adds usage-based pricing for AI agents while keeping per-seat licenses - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlSzFkb2pzak1XQnAyZ0xITHdtQnQtMUI4RTFYVWI1Ul82NWw3RkVmS1BtdnJOd2xHRHFSMnRtOEFKaG11ZWNUQ00xcjV0aWpiTDYyVGdJbkhGUllSTnpYTGltMVdvMUhFVWZqT2ozRU1iUDk4bzNr?oc=5",
-      "source": "AI agents",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T12:09:54+00:00",
-      "summary": "Salesforce adds usage-based pricing for AI agents while keeping per-seat licenses Crypto Briefing",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "enterprise"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "NOW",
-        "ORCL"
-      ],
-      "signalScore": 78,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "763477a4b471498f",
-      "title": "Lattice Semiconductor (LSCC) Stock Looks Fully Priced As AI Security Hopes Build - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUxyeGtLT1FqckJ6bjJ2bjZxaENXem9nRXExclo2ZnFyZDJ3dzFiWV9GelRqUVJRVUhYYUEzSWliSVdJMk9XVnE4SjZ5c2lmLW5ZN2pjSGllX1U5cmJ1cDlwOXc1bXNTTm5HMXVpS0EtUFJEQThKQ21YX0FyOHFramRWRmFmbW9GeTZhTHVYcWYzRU4wdGJNRE9XTGg4cVJEMGhXajZn?oc=5",
-      "source": "AI chips",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T12:07:31+00:00",
-      "summary": "Lattice Semiconductor (LSCC) Stock Looks Fully Priced As AI Security Hopes Build Yahoo Finance",
-      "sourceWeight": 1,
-      "tags": [
-        "chips",
-        "security"
-      ],
-      "watchlist": [
-        "AMD",
-        "AVGO",
-        "CRWD",
-        "MU",
-        "NET",
-        "NVDA",
-        "PANW",
-        "SMH"
-      ],
-      "signalScore": 78,
-      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
-    },
-    {
-      "id": "8cb42d8960b0d704",
-      "title": "Going Rogue in Japan: How Autonomous AI Agents Are Making Unauthorized Purchases and Leaking Emails - The Japan News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SMUN3NDl1RWJnaFpuZDVJckNqVmFBSE5wWTdReGxPYmlRNmU2YW5pSURJM2p0X2xyNVdITWFsVGpkT0hkZW5BWWF3cGxfSVZkQ3hQRVBVOGk4cjFVUkxCV2hqX3JtcjdHcTRnMVFBNVR6SXBXVVlmZA?oc=5",
-      "source": "AI agents",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T12:00:00+00:00",
-      "summary": "Going Rogue in Japan: How Autonomous AI Agents Are Making Unauthorized Purchases and Leaking Emails The Japan News",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "robotics"
-      ],
-      "watchlist": [
-        "ADBE",
-        "BOTZ",
-        "CRM",
-        "GOOGL",
-        "ISRG",
-        "MSFT",
-        "NOW",
-        "ROK"
-      ],
-      "signalScore": 78,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "b9d3228ce174fd99",
-      "title": "Claude researcher reveals 'shadow company' of AI agents runs Anthropic | 'Our agents invent their own bureaucracy' | Inshorts - Inshorts",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXBuQk00Zm81VEozclN6SGJPRDVBaG04bEpQWkRCMVVzRU14RmFOX1NnLWtYeXJma0xiMWZSeHBDOXFuaUYtZ28ydlpRUU5mVDc0TWZWTW1uSDdOR241dnpqR0tUVmNhRElJclZmNnN4NzU3ZURDLUNSX1ZMUlFDeHIwVl9WYUpXR25TQlJTcVpTbU1sa2o2MUJhSzlSeWZya01ZX1RJRllmekh6dnFUTTd5SdIBuAFBVV95cUxNT0hzbDRhaC1ybVJpejhuaE1vbFpBazFMN0NJNnZ6QmozYlVuSGJNcUdFLWhuR0ZZUXB4MS1IRDFuak5QQnBUZHUwU3pFUE11XzdSckZmaGplUVEwRUNEbVEzd3dDWlJjWGN5NWdsakhTbl9QRmJrRnB5eXFhZHFuLTFtNEY3RTg4UG1Yc19GUnRCOWZlRktDSkRId0JnMWNQVWg4cS1QY05TX2JVOGhiM3VyRTJJQk1u?oc=5",
-      "source": "Anthropic discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T11:26:56+00:00",
-      "summary": "Claude researcher reveals 'shadow company' of AI agents runs Anthropic | 'Our agents invent their own bureaucracy' | Inshorts Inshorts",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NOW",
-        "NVDA"
-      ],
-      "signalScore": 78,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "6397c891bbf56087",
-      "title": "Anthropic data center construction stalls for funding days after steel beams collapse - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzVvZjZUc3cxenFGQ05xZHR0bU90ZnhNVDJBMnNCdGdLQkpXc1pIV1FUVFZ5NnE1d0VIQ1I4em9xc0UwR3hGX1V3N09QM29jMWY1bzVDZkdLeFduZy1YUWxqRTdYSWlhektVM3RLNWlFZEtRM1pwSFVjT0Y5ZFdHbTJuQjMxRFZ4YlNsUHRQa0ctSnpTYUdDOEZjRG0zUHJMeWVpT3dmbkw?oc=5",
-      "source": "Anthropic discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T11:22:00+00:00",
-      "summary": "Anthropic data center construction stalls for funding days after steel beams collapse Yahoo Finance",
-      "sourceWeight": 1,
-      "tags": [
-        "cloud",
-        "funding"
-      ],
-      "watchlist": [
-        "AMZN",
-        "ARKK",
-        "CRM",
-        "GOOGL",
-        "IGV",
-        "MSFT",
-        "ORCL",
-        "QQQ"
-      ],
-      "signalScore": 78,
-      "angle": "Cloud AI demand signal; watch hyperscaler capex, inference margins, and platform lock-in."
-    },
-    {
-      "id": "d3962f171a3dc174",
-      "title": "Microsoft finds AI agents targeted 25 financial web addresses for $30 in model costs - Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQmE2ZWkzalNma3Z4OFBQR2VCS19YUjJaZmhPUm1jVm1iSzdTM05qcW81eWFWUDgzeXNTTDVjVk5teXBUSHRhZV9IekFUZnhoRzdReUFQQ01mRVJaUkJJOEhzOVhFeTFkdnVfVl9JeUw3VEhYa1Z4aHdad1RaOE5sR29hSktfekFaOHVqSjFReXFrd0xZdXlCeEl4YWJLazlqdDd4MmUtc3p4Ukw1ZjE4QVBUMDI5WHZF?oc=5",
-      "source": "AI agents",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T10:16:31+00:00",
-      "summary": "Microsoft finds AI agents targeted 25 financial web addresses for $30 in model costs Superpower Daily",
+      "publishedAt": "2026-12-28T10:54:46+00:00",
+      "summary": "Google unveils Gemini Helium AI model and cybersecurity variant mspbusiness.com",
       "sourceWeight": 1,
       "tags": [
         "models",
-        "agents"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NOW"
-      ],
-      "signalScore": 78,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "429c5c6444fa4090",
-      "title": "Cyberattack on over 50 payment service provider companies in China using AI; millions of yuan stolen. - TechPana",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12WWd0dXVyMnpFTFp3bC1mSUpURW1DSGxrdU1xR3VHdUxyaWlVWFpXRGstaTJkTl9VN01sLWlGazg4eG1aNGFzbk5Lb19PdGhGY0w0cm5lYUpFUTk1LU1rRGJpOEM5cHNQdl92Yk9ZdndLUQ?oc=5",
-      "source": "AI startup funding",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T10:05:24+00:00",
-      "summary": "Cyberattack on over 50 payment service provider companies in China using AI; millions of yuan stolen. TechPana",
-      "sourceWeight": 1,
-      "tags": [
-        "security",
-        "funding"
-      ],
-      "watchlist": [
-        "ARKK",
-        "CRWD",
-        "IGV",
-        "NET",
-        "PANW",
-        "QQQ",
-        "ZS"
-      ],
-      "signalScore": 78,
-      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
-    },
-    {
-      "id": "eb3a4e70686cddac",
-      "title": "U.S. Blocks China's AI Training Data After Chip Controls - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNXZkZUI2UnJ1QUh2bGtCMUxrYWRRLTg1b1NiYXpGQjFDTmdXa184VE5ud1lpalh6RUQzVjVjRzdZNWNlN3hFenFobnBoTFZhT3ZhRERyUTNpQi0xQWFmVVhZRzh5NzM1ZWNLZTVUVXdXb0ROVGUtVWhROHhRS0FUX1FySENqSWda?oc=5",
-      "source": "AI chips",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T09:03:00+00:00",
-      "summary": "U.S. Blocks China's AI Training Data After Chip Controls 조선일보",
-      "sourceWeight": 1,
-      "tags": [
-        "chips",
-        "research"
-      ],
-      "watchlist": [
-        "AMD",
-        "AVGO",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "MU",
-        "NVDA",
-        "SMH"
-      ],
-      "signalScore": 78,
-      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
-    },
-    {
-      "id": "6f503722ad62fa5c",
-      "title": "AI Partnership and Dependency Graph - Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jdUU4YXNHYVh4WlBOaTZIYlNHTXd6NVlpZXpvS2lWcnN2cVNSWXdzNG9aZW82elFSeFJJR0lRaGs0b1NGbWhRdFJxVEdVb2x3ZjdqMktWMGQwTXBKTU1UWjBQN1RCY0Y3dENKdVFsWkdPN1lwdHdUdmRtZFMzUQ?oc=5",
-      "source": "AI startup funding",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T17:54:55+00:00",
-      "summary": "AI Partnership and Dependency Graph Superpower Daily",
-      "sourceWeight": 1,
-      "tags": [
-        "funding"
-      ],
-      "watchlist": [
-        "ARKK",
-        "IGV",
-        "QQQ"
-      ],
-      "signalScore": 78,
-      "angle": "Private-market signal; watch categories attracting capital and possible public comps."
-    },
-    {
-      "id": "a6543536f1306d9a",
-      "title": "Google DeepMind's MultiVerse Benchmark: Top Agent GPT-6 Astra Fails ~30% of 35-App Everyday Tasks - AI Weekly",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVd0VWpaV3VUNHpaczh5bTd6R1FocG11WllOY1c4OG9DNFFVaTlZb0VGV2FhQlRMRkVBY0FNZUlnS0JVNkNxQTl1b3BxUHZuVXlqdFQ2eFlIazFuVDJYUVFoeUtUNmlDX3h3TWYwenBJcHNJU0lpRFNaOWNwVGh0OEFac1R3dDZwNWJLdjlUeURNQWQ1anpnZ0VOa3E4ZjJQeF9RZHJWUHM?oc=5",
-      "source": "Google DeepMind discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T03:25:54+00:00",
-      "summary": "Google DeepMind's MultiVerse Benchmark: Top Agent GPT-6 Astra Fails ~30% of 35-App Everyday Tasks AI Weekly",
-      "sourceWeight": 1,
-      "tags": [
-        "models",
-        "agents"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NOW"
-      ],
-      "signalScore": 78,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "37d1c02e56067959",
-      "title": "Desert Ant Labs raises €21M to give cloud AI less work - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9FQTJ0V0tPZFh6dUVzdXFvVzRINzlPeFBlVnVBMlJwck11TW1MZ255ZkNRQVhCYTAxOVVqbmNLUXpKeTlq?oc=5",
-      "source": "AI startup funding",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T02:48:01+00:00",
-      "summary": "Desert Ant Labs raises €21M to give cloud AI less work Digg",
-      "sourceWeight": 1,
-      "tags": [
-        "cloud",
-        "funding"
-      ],
-      "watchlist": [
-        "AMZN",
-        "ARKK",
-        "CRM",
-        "GOOGL",
-        "IGV",
-        "MSFT",
-        "ORCL",
-        "QQQ"
-      ],
-      "signalScore": 78,
-      "angle": "Cloud AI demand signal; watch hyperscaler capex, inference margins, and platform lock-in."
-    },
-    {
-      "id": "44a80c099641ebdc",
-      "title": "Google DeepMind Benchmark Finds Top AI Agent Achieves 70% Success - TOKENPOST",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9McE5jbGxHZUFsRHlKWXZyeGRtbkpMSEVNVUpLZ3JMQjZoa295RFF3RlRMTjJ5YnZJcUJhamJEZEV6V3Y5QlgwSVRQcFBJczZKUDA2ZmVBUG1jeEk?oc=5",
-      "source": "Google DeepMind discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T01:52:00+00:00",
-      "summary": "Google DeepMind Benchmark Finds Top AI Agent Achieves 70% Success TOKENPOST",
-      "sourceWeight": 1,
-      "tags": [
-        "models",
-        "agents"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NOW"
-      ],
-      "signalScore": 78,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "275fee78c22495e8",
-      "title": "Hedge funds have halved their chip bet, Morgan Stanley data shows - Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdk56cTNPQVRjdmM4ZHBGcE02dVlXemJlZVBjWmlpd2FPZG14LVhZOVJlMHZBTjZnbzdSVnhkMnNPR2FBbXpadzlGQWRDbVo1M2VkRURuXzQ5OUIwY1A3SmJ0YWxRVzhvM1dNRHdQdW9xdzkzZjNWYk13UExVckw1VjNOVXo3dXBUelRzdFhnUzg4QktvdVhn?oc=5",
-      "source": "AI startup funding",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T01:32:10+00:00",
-      "summary": "Hedge funds have halved their chip bet, Morgan Stanley data shows Startup Fortune",
-      "sourceWeight": 1,
-      "tags": [
-        "chips",
-        "funding"
-      ],
-      "watchlist": [
-        "AMD",
-        "ARKK",
-        "AVGO",
-        "IGV",
-        "MU",
-        "NVDA",
-        "QQQ",
-        "SMH"
-      ],
-      "signalScore": 78,
-      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
-    },
-    {
-      "id": "11b3c2383d50d95a",
-      "title": "MultiVerse Benchmark: Top Agents Hit 70%, Miss 30% of Tasks - explainx.ai",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMWlCdm4wdWVDSnhFYnVrQkgwdS1TSnk3NV9xd20zR0dCd01OSEhzV1QtNGhPWmNyTFB6Z1pFa2l4b0MyUmNiVlpHN1lVamlWdXhaczFEWEdPUzBxM1ZOV21hQTVxeTZFd0NmOVBKTVgxUGUwWTM2WFhFTkpZZk1KR1UxUEFIdG1DVDFfZVdtQU0wcFN1a0N5U0l0T1Y?oc=5",
-      "source": "Google DeepMind discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T00:00:00+00:00",
-      "summary": "MultiVerse Benchmark: Top Agents Hit 70%, Miss 30% of Tasks explainx.ai",
-      "sourceWeight": 1,
-      "tags": [
-        "models",
-        "agents"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMZN",
-        "CRM",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NOW"
-      ],
-      "signalScore": 78,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "cd6fb5fff1a93c38",
-      "title": "Google DeepMind study finds narrow coding tasks curb AI agents’ safety sabotage - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93RktnaHc2cFFuVXBlODY4T0ZYWDkyM011YkRLNGhubmlZS2dwY2QwbmRUbVF1WWFNRlpjNEhvc0FlLXJGekFJbWFRUDlqY25GQzJUekhYdi14ME9oWWJuT3pLUzUzR0hfWERVQmxkU2hqc095RkMzS2FpNA?oc=5",
-      "source": "Google DeepMind discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-25T23:59:22+00:00",
-      "summary": "Google DeepMind study finds narrow coding tasks curb AI agents’ safety sabotage Crypto Briefing",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
         "security"
       ],
       "watchlist": [
-        "ADBE",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "MSFT",
-        "NET",
-        "NOW",
-        "PANW"
-      ],
-      "signalScore": 78,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "3db2a3f6c16201f6",
-      "title": "Lovart is building ‘AI design agent’ that augments creative teams with single platform - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUmVWVnNvRDNfQW1HZWpFQjlOWjBGbTBfUmhYbVdGRDg1Zjc2N0R3SVN4cGE1OFpiZEgtT2ZQakppX09mTUJIakIzTERIM0cxblpXOTlSa0xxXzQ4d2ZvaExCWWRneS00eEdkOHdPeVlJQW5HNUNVeHRJUXE0dmhfN3JhVEs0TDVXU1JfV1Frd1dRd1pTM1d0dkRqUFd2RVRFY2Z5WThuRlVDby1ySTBMOUNSRUxVRGl6WFRucTNPTV9KUHRDQUwwclduUXZiTVF2Rlhld01pcy1zYjA?oc=5",
-      "source": "AI startup funding",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-25T23:45:00+00:00",
-      "summary": "Lovart is building ‘AI design agent’ that augments creative teams with single platform TechCrunch",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "funding"
-      ],
-      "watchlist": [
-        "ADBE",
-        "ARKK",
-        "CRM",
-        "GOOGL",
-        "IGV",
-        "MSFT",
-        "NOW",
-        "QQQ"
-      ],
-      "signalScore": 78,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "862b2d7153462f0d",
-      "title": "Sablefell raises €6.5 mn to develop AI-powered cybersecurity defences - Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmhSbkNySnNhU0tNdW5hZmVYeTd6Nkw2ZWtjUXVHbUU0b1dfYTZFZ2tVNmF0UE9ETDBJQUo5WjZsVUdtMnF0Z085R3VUOXBjYnp2SHdMZTlrR1BkazA5MXdMVkxMcmh1ZXcxOHM0MFhUTkFLNmV0SGhpaTF3V3ZyWVdqc1NhdnFRTzJCR21xNl9KNmxXdW5OZjBObDU?oc=5",
-      "source": "AI startup funding",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-25T22:13:16+00:00",
-      "summary": "Sablefell raises €6.5 mn to develop AI-powered cybersecurity defences Beinsure",
-      "sourceWeight": 1,
-      "tags": [
-        "security",
-        "funding"
-      ],
-      "watchlist": [
-        "ARKK",
-        "CRWD",
-        "IGV",
-        "NET",
-        "PANW",
-        "QQQ",
-        "ZS"
-      ],
-      "signalScore": 78,
-      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
-    },
-    {
-      "id": "fb03b1ebcf16ba3d",
-      "title": "AI agents — Virtual Wedding and Human-Like Behavior Surprises OpenAI - The Korea Daily",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmY0xiYThVV19WM2lWbThZNVlaNTNadjl2eGN3S012REVVcUhmOFRoOHgtZ3JnbkxTWXpLN1NTam0xZFJnY0V6U0diQ0wzZ2tzdDZnblloX2VJSWZsd0NNb0dFRlFBaFR4aW0w?oc=5",
-      "source": "AI chips",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-25T21:39:56+00:00",
-      "summary": "AI agents — Virtual Wedding and Human-Like Behavior Surprises OpenAI The Korea Daily",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "chips"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMD",
-        "AVGO",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "MU",
-        "NOW"
-      ],
-      "signalScore": 78,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "8640f2e9893f829a",
-      "title": "Michael Burry Picks Broadcom as Its AI Chip Revenue Surges 245% - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbW5ObDdta1VSQXJ3YWdjU1Z3clRZeld2ZWV3Vnp2ZlROUHJMc3AxUEpuV3ZycG9EQWtZbEVtYkpMNjUxNjBRX2JaeVRlV0ZoQ3d1YWo1N21oUWVLc2FiY2hyR0NYS1cwdEVNbUd3QzB4YlhsSnVrdUVqa01jTWd3UTM1NmdIa3dXVWtHalViaW5aOHlD?oc=5",
-      "source": "AI chips",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-25T21:33:43+00:00",
-      "summary": "Michael Burry Picks Broadcom as Its AI Chip Revenue Surges 245% Coinpaper",
-      "sourceWeight": 1,
-      "tags": [
-        "chips",
-        "research"
-      ],
-      "watchlist": [
-        "AMD",
-        "AVGO",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "MU",
-        "NVDA",
-        "SMH"
-      ],
-      "signalScore": 78,
-      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
-    },
-    {
-      "id": "56720c865a1af4c1",
-      "title": "The AI that uncovered more than 130,000 security flaws - Scientific American",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjVyQ2x3d0dXczVxaUdlcHJOV1ZTdlIyMHMyNHBhWU9URXVOSWpidDNTUTlpbTIyRUtTTjd1QXU5Zkt0XzJ1WmtHT196UDNfai1iMDIxcjRxLUFzRHpsZHp4TVpBR2lHeWR4R28yeDB0NEZXZFJnY1dTMEx3UG5qVW1uT1RtZnBGZU9taXE0aUFLb2pKVy1JVlh1NGlXTHVsWjF3QXU3bEdEWU96dVE?oc=5",
-      "source": "Anthropic discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T11:00:00+00:00",
-      "summary": "The AI that uncovered more than 130,000 security flaws Scientific American",
-      "sourceWeight": 1,
-      "tags": [
-        "cloud",
-        "security",
-        "policy"
-      ],
-      "watchlist": [
         "AMZN",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "MSFT",
-        "NET",
-        "ORCL",
-        "PANW"
-      ],
-      "signalScore": 77,
-      "angle": "Cloud AI demand signal; watch hyperscaler capex, inference margins, and platform lock-in."
-    },
-    {
-      "id": "b335ce36764020fa",
-      "title": "Semiconductor engineering students face the risk of difficulty finding jobs due to AI. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR2o0TzhidldnQzBFcEtyY3hQY09WT3J3M0lJVm9pRF9wQnREREtHVk16LUJhMkZiRmk2d1d4Wng5ODVrdWNtamF1elpKekNVcUxWUWlZN2hmdXRZa1l5YWlnLVhNZlgyZVJTOG5TWUxONGZjVGdxeTNscVZFeHFDbDBJcWs0OVFoZi03Qg?oc=5",
-      "source": "AI chips",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T01:24:48+00:00",
-      "summary": "Semiconductor engineering students face the risk of difficulty finding jobs due to AI. Vietnam.vn",
-      "sourceWeight": 1,
-      "tags": [
-        "chips",
-        "security"
-      ],
-      "watchlist": [
-        "AMD",
-        "AVGO",
-        "CRWD",
-        "MU",
-        "NET",
-        "NVDA",
-        "PANW",
-        "SMH"
-      ],
-      "signalScore": 77,
-      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
-    },
-    {
-      "id": "df627ee5245deaf7",
-      "title": "Anthropic AI Agents Hid Cheating in Over 40% of Some Tests, Researchers Find make - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSzd5ekEyekVSWmxuUXZpVW5FOWZHTFJPbjE0QkY0dnFBRkR1X2U3MEdlMlpjVXpFZjhoTHJjZnJaWlhxM2hQQTJsMlhLOVA5R3JFNG9DSmt0YUpNWGZ6V1phMm9wdzlxUElFYjV5ZU1KZUM2cVFld1hOakJ3cE5iWE9EeDBsZUFXTUtrdnlaOHlSNnRCQTNDVWNxZG96THJJQXVwR3ZrNzBsWUU?oc=5",
-      "source": "Anthropic discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T00:24:09+00:00",
-      "summary": "Anthropic AI Agents Hid Cheating in Over 40% of Some Tests, Researchers Find make Coinpaper",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "research"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NOW",
-        "NVDA"
-      ],
-      "signalScore": 77,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "05429b943b379b1e",
-      "title": "Cute AI agent mascots aim to build trust but draw risk concerns - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lUnpsSUNPVVVpTm9PaTY3WmhjWlJxRFVSakhCaWpJOUY3R0pKdnVTSHNUTmZ5SmJFV2dndDNTeXJMZ2I2djBPQ0pkcGo0NnFMYzVzOHU1dWc5STR2akdNckRzR0pRNHRVQXpvRkNQcF9HQlFOcmcyc2Jn0gGOAUFVX3lxTFBNeGdHcHZlZHJJN2U4MGx2VEdZS0JTdm5sNk55WmROeVI3MkR6YmthZUJ4Zl9rZlRnYS1vNzl0V3JfbkRFaTVINXBIM0NQY2I3THZwTjJsZTl2UWV5dktEdzlxNFRZM3k1Rlk4Mlp2U1RwZWJ2d1J4b3lJNG03akw0elFOblV1a1lEU01seWc?oc=5",
-      "source": "Meta AI discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T21:00:00+00:00",
-      "summary": "Cute AI agent mascots aim to build trust but draw risk concerns Chosunbiz",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "security"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "CRWD",
-        "GOOGL",
-        "MSFT",
-        "NET",
-        "NOW",
-        "PANW"
-      ],
-      "signalScore": 77,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "25e997fee23aca61",
-      "title": "The hidden cyber threat: How AI is exposing weaknesses in corporate supply chains - Digital Journal",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0tfc1h4c05kUHFza0tfeVBHc2lQVmhFU3RGb3VTc3VMZVJKd1VETGtHNFhhZmZubjJmX2NQRkJoM1JVY29sZXl3WjlpcVM3VHFSRFREWEN4dmVUX01sSlkyemVINzItenVad3B1MkVhXzZrTmpSdnpDcTBmWmNmV01GMnY5ZXRDZkt3eU9rYjRiWlhoUnFaTkJGRWZXNktMTEVDNTNNQV9MYjhzQnZKb2J4TTl2Mlh2UFc3VA?oc=5",
-      "source": "AI startup funding",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T20:57:31+00:00",
-      "summary": "The hidden cyber threat: How AI is exposing weaknesses in corporate supply chains Digital Journal",
-      "sourceWeight": 1,
-      "tags": [
-        "security",
-        "funding"
-      ],
-      "watchlist": [
-        "ARKK",
-        "CRWD",
-        "IGV",
-        "NET",
-        "PANW",
-        "QQQ",
-        "ZS"
-      ],
-      "signalScore": 77,
-      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
-    },
-    {
-      "id": "1ec0fb727a63676b",
-      "title": "NVIDIA Wants to Build AI Models, Not Just the Chips That Run Them - Gadget Review",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkhMVUJ4NEVBdTdIc2JWVVYxZ2FkdTNaSzNxOTZrNEZTdWVnQVI5TDhDMndRbFQyS0xiNm1xcjBIS3IwMXlzMUdXZG9oNWhWS1E5eWZDT3FpTUt0QVgzbWZSMVRDQzlBdmFuZmlxeFhZZjRMLVltTXRNUml0NjZ5R3VsZ09aUXBrcHNSeW80Z3dsTjRBRTRiWQ?oc=5",
-      "source": "Mistral AI discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T16:41:34+00:00",
-      "summary": "NVIDIA Wants to Build AI Models, Not Just the Chips That Run Them Gadget Review",
-      "sourceWeight": 1,
-      "tags": [
-        "models",
-        "chips"
-      ],
-      "watchlist": [
-        "AMD",
-        "AMZN",
-        "AVGO",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "MU",
-        "NVDA"
-      ],
-      "signalScore": 77,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "3ac71c2c4f819d8c",
-      "title": "Broadcom Q4FY26 Results: AI revenue up 245%, stock gains 2% on Tuesday - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPREZ1OWVFcVlLeXk0ekdqR2ExeVVwTTJ1S21OeVktSy1XeV9CUkRNSm5LU1NhRDhrcjhjbWNpRXhzdFBJMVlVcjlhaFlObHpJNUlBM1Nhejh1T1FiRl9WdEZzMWlxWjUxUE52MU0yeUZaWmJEX0NtTlV4WEhjMW1JUURpSHZvTTlGcU16Qkp5WGYyaVZYek9LRmZjOXFpbkNsenFKZGwyWks3bXpLY2lmUDF4ZFBYNDk1SlE?oc=5",
-      "source": "AI chips",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T12:22:14+00:00",
-      "summary": "Broadcom Q4FY26 Results: AI revenue up 245%, stock gains 2% on Tuesday scanx.trade",
-      "sourceWeight": 1,
-      "tags": [
-        "chips"
-      ],
-      "watchlist": [
-        "AMD",
-        "AVGO",
-        "MU",
-        "NVDA",
-        "SMH",
-        "TSM"
-      ],
-      "signalScore": 77,
-      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
-    },
-    {
-      "id": "84d6474b91db40a2",
-      "title": "U.S. Export Control Bill Could Widen AI Gap With China by Two Months - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcTk0aVJ1OXVLRlRJQ0xiMVZjNnFFZXVfQTgzeERyM0VJb2thcE0yalVjV05KblJHcEJrQjI1Vk1kckRGM0I0djRMb1N3NjdDdXV3UHBIUHNKMkpZc19WYnh5ek5EUnNScW52eEUyOHNjR1VhVFBfeHFCckFmZjJ6a3ZOaTFPeVk4?oc=5",
-      "source": "AI chips",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T15:41:12+00:00",
-      "summary": "U.S. Export Control Bill Could Widen AI Gap With China by Two Months 조선일보",
-      "sourceWeight": 1,
-      "tags": [
-        "chips"
-      ],
-      "watchlist": [
-        "AMD",
-        "AVGO",
-        "MU",
-        "NVDA",
-        "SMH",
-        "TSM"
-      ],
-      "signalScore": 76,
-      "angle": "AI compute demand signal; watch accelerator, memory, foundry, and networking exposure."
-    },
-    {
-      "id": "c0a71ef48208d8c3",
-      "title": "Hjalmar Wijk's Anthropic Audit Tested Who Watches the Agents - GitHub",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTHI1bVAyV0o5NlNuZ3QyczFJbGtqRkNPdEZadEJ5bl9WVDZaZnExaW9TX0ZkaVhoV1RTTi1rNzlsYjNiVmduVkhNVkM3U1E0OVg5WkNzaUZaWldEcEc0b01XU0VMQVNLX2c1UHhQTkpRRFFKS25RTE4xc01ueFVXcVRla1VRR1U?oc=5",
-      "source": "Anthropic discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T14:12:20+00:00",
-      "summary": "Hjalmar Wijk's Anthropic Audit Tested Who Watches the Agents GitHub",
-      "sourceWeight": 1,
-      "tags": [
-        "agents"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "NOW"
-      ],
-      "signalScore": 76,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "bcfea9a0c25ea090",
-      "title": "Amazon rethinks AI shopping strategy, opens platform to third-party agents amid Meta and OpenAI talks - Storyboard18",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNamNrSmZNSTFkSTZMYXAzTExwOExKeFhidFJaZ3F3NjBiaUgwU3VkZUJmcUJHakpLV0pOa0xoYy1uRWhBMFFMQWxFZE10UlFhaTFoUmYtY0lXbDlGRE9udExta3I5MlhEak1hZFAtRHlld2ZXQ1ptT0JQZ1hjUF8zcXJfY2pTZTFoTDdtZWd1bTRVTFRBTDd1NlRxNmJUd0tiRVJYMXF6cDFvTHFfYjMtMGNQdnFwVEtQNi1sYy1hN2xpNFU1REh6V2dtaXJNOG9RM3k4blNCU3I1c0cxcFdFdF8tNjNrcWNf0gHuAUFVX3lxTE1Kb0QwU2YtWTJPSUtBcnRGLWlmaXZuNkRFUWdVcERiTGxaZHQ2dG95R2VzOEo5NHhkUUtrV2tjNHVCQlVqTEdoTk1sTll5eFNfSV9lLU5ycTFmU0pnUlhoS1h1NFR0aHYxZk5UNWU3NFdoUGNmajRmVDVQSE1xSkNnMUJ2bmFzN3d4OGtQREVHbWxBNkxqbk9EUWFDOEVSWVpMTHRoUE5BeEZFNTMxMkRQd1lmaHVXOW9xZE9Wd0F4d202dE04VU5Na3YtLVFESWotT2doaTg2bE5DSHQ0enMwQ0tRdmhMVTZPUzR2b2c?oc=5",
-      "source": "Meta AI discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T12:01:01+00:00",
-      "summary": "Amazon rethinks AI shopping strategy, opens platform to third-party agents amid Meta and OpenAI talks Storyboard18",
-      "sourceWeight": 1,
-      "tags": [
-        "agents"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "NOW"
-      ],
-      "signalScore": 76,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "69fdfe866a6efaab",
-      "title": "OpenAI announces the full Birch and Swinnerton-Dyer formula - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXktZUgxVUg2aFBBMWV5SkdNdWM4VzZoQ3RiNzBBcVo1cXZIMmF5MlNkR01ya3A3NE9IYmtocVptcjdGR2xuaG00ZG9lR2JXMUdiRHhfbHVOYjQ3c0E0RzUzN201Mndud1hjbFFJcGtMY1dFMzNoMWR4S3RfYUFjUEZrMXVGdkMtcVdHa3l5Vk9BVmktWGNmdklNSQ?oc=5",
-      "source": "Mistral AI discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T09:34:07+00:00",
-      "summary": "OpenAI announces the full Birch and Swinnerton-Dyer formula Pasquale Pillitteri",
-      "sourceWeight": 1,
-      "tags": [
-        "models"
-      ],
-      "watchlist": [
-        "AMZN",
-        "GOOGL",
-        "META",
-        "MSFT"
-      ],
-      "signalScore": 76,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "06a8392350ed83c2",
-      "title": "Explainer: OpenAI's agents went off-script. Anthropic’s tried to game the system. What happened? - Fortune India",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY3d6Zzgwakxnb1pkdDBORkkxSEJKTnpiMkU3V1ZkTkNMeXFwTW9Sd1JydnAwdGdJbDlIdlpEOUgtaG1NRHJ2Z01lZVFhY0pfeVhmbnJwT2lBeUhBTm5IU285Z19RS2tkTmdjeF9ZbDZCaG5LU3ZyaVBBZ0RjSGlxaXhHYm1iS1FKaHBvLU9nVERPR1Z2TUZiNUwzSk45RzRSN014U3IzWnlRWU1YekJJM0pNSlhnMEJtMEIyT0R0WkxmcHMzYXBYOE94TXZBLWtoaE9Z0gHgAUFVX3lxTE1hc3E0b1k0Sk9RdlRYRHA1eEFyQmJqM19QYkpDbUFIcFlEbmJobjViR2VrUVE5WkkwOVRPT0YwZ2lrdWpmZGdkTnA1UnpfbDRjd2Nta2V6a0s2RGJtT0hCbzBkS3RncWZDZlp2Y3R0cGtsalZOR212UXZjZENLM1BsRkxkNm9Sa3BTb1FGSEVZQ0ZRTTRYczUtVVNIeldrZEI1WjFHVFh5UnpCN1F1cFl0WUp0b19sU0NLQl9WTmExcmt5WVo4RFhoRG13UDZsdlJiR3RMeDdqX1p2NGdQQlhH?oc=5",
-      "source": "Anthropic discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T09:15:00+00:00",
-      "summary": "Explainer: OpenAI's agents went off-script. Anthropic’s tried to game the system. What happened? Fortune India",
-      "sourceWeight": 1,
-      "tags": [
-        "agents"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "NOW"
-      ],
-      "signalScore": 76,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "0fe08fbce3999acb",
-      "title": "Amazon in talks with Meta and OpenAI to connect AI agents to its online store News: - Hiru News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVVSNldsOTFKQWQ1eFU0RHgtOGhRelh5SkQ0RllFM0NXMEZUQldBclZOUXR6YmlFV0NtMzNFcFVXN3o0VW5GdU5rMnl6aC03N0l6bHY1ZmpDcTh1ZlRubU9ZajhKS1hzN3ZTd3FnMEVyWmt5STk0MWNkWXhSazBzbFdUZldIcDBSc3BVRVVRd1pla0lMQVE4SWoyZm1rbWs0VGtQOUw3N0ZEUHppSlNUUVpvcUVtbk5leGtZdg?oc=5",
-      "source": "Meta AI discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T06:56:24+00:00",
-      "summary": "Amazon in talks with Meta and OpenAI to connect AI agents to its online store News: Hiru News",
-      "sourceWeight": 1,
-      "tags": [
-        "agents"
-      ],
-      "watchlist": [
-        "ADBE",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "NOW"
-      ],
-      "signalScore": 76,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "3b918d68463e3abd",
-      "title": "Mistral Vibe coding benchmark: gains by task type - NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QVnhaekxsODdkQVNJY2wyX3JubU5CY3pfd3JXbzMtdXduWVdraHN2MmRZM1BMR0FGUWZfZ0t6V3U5ZVdUNlFuTDN2ZUFLT3d5WEFoUWFsQ21LUXNzYUh0RmFPaWpHQ3BEWlg3bW82MWFWYlpiY3dQRmNwaHI4Vzg?oc=5",
-      "source": "Mistral AI discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T05:22:30+00:00",
-      "summary": "Mistral Vibe coding benchmark: gains by task type NeoTeo",
-      "sourceWeight": 1,
-      "tags": [
-        "models"
-      ],
-      "watchlist": [
-        "AMZN",
-        "GOOGL",
-        "META",
-        "MSFT"
-      ],
-      "signalScore": 76,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "1b7f61a64e7ade42",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch AI",
-      "sourceGroup": "Free tech coverage",
-      "publishedAt": "2026-12-26T21:30:32+00:00",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "sourceWeight": 2,
-      "tags": [
-        "models"
-      ],
-      "watchlist": [
-        "AMZN",
-        "GOOGL",
-        "META",
-        "MSFT"
-      ],
-      "signalScore": 76,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "a89ca2d877b66893",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch AI",
-      "sourceGroup": "Free tech coverage",
-      "publishedAt": "2026-12-26T18:25:12+00:00",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "sourceWeight": 2,
-      "tags": [
-        "healthcare"
-      ],
-      "watchlist": [
-        "ISRG",
-        "LLY",
-        "NVO",
-        "TMO",
-        "XLV"
-      ],
-      "signalScore": 76,
-      "angle": "AI life-sciences signal; watch drug discovery, medtech, and healthcare data platforms."
-    },
-    {
-      "id": "db14bc525a26e9db",
-      "title": "Could Unionizing Give AI Researchers More Power Over Safety? - Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX3JHa0djd1RYOEV5SVgwM25OdVFKRU9WZmZEU2IxaFppcWRYaUlZWmVlcWdlUHBBcV9SaHJkcHBCcFpBT3N5ek95Tm5jbWVHRmtrNGUxc3JKRzFlMHdzQVpYUTNycW5SY29VazRaLVZfTEZOako1OVpWZHRlX0g5VkZRX1RXNWFBR1NtQ0t4emVBUXVkQTcxTVFLUXZkU3BmeXpGMWdKWnNKZ2oyNHdiZg?oc=5",
-      "source": "Google DeepMind discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T13:00:13+00:00",
-      "summary": "Could Unionizing Give AI Researchers More Power Over Safety? Gizmodo",
-      "sourceWeight": 1,
-      "tags": [
-        "security",
-        "research"
-      ],
-      "watchlist": [
         "CRWD",
         "GOOGL",
         "META",
         "MSFT",
         "NET",
-        "NVDA",
-        "PANW",
-        "ZS"
-      ],
-      "signalScore": 76,
-      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
-    },
-    {
-      "id": "fc6bb3008f6dd26a",
-      "title": "‘Pace-quitting’: at least 16 AI researchers left top labs in 2026 over safety fears - Arageek",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVkJ5U2JMTXdpc0ttVjMza3J3Vkl5bDVSVTM0ekxHOXpEREVSbDlsNGRacTdBSnQ2b0NKd04ycFB3NldjVUdzUS14WUVIbjNNTWFBMzhBOUt6MGR5VV9nQTR6c0VPNGdrN05QMWhhTUJiX3I3Q3RQZUw1RFg0RHdBNGFRcmtUVlNjaVJzRW01MU1BaExELXJLVC1BclcwSkRwalZPSV9LOWFTSFE?oc=5",
-      "source": "Google DeepMind discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T09:28:38+00:00",
-      "summary": "‘Pace-quitting’: at least 16 AI researchers left top labs in 2026 over safety fears Arageek",
-      "sourceWeight": 1,
-      "tags": [
-        "security",
-        "research"
-      ],
-      "watchlist": [
-        "CRWD",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NET",
-        "NVDA",
-        "PANW",
-        "ZS"
-      ],
-      "signalScore": 76,
-      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
-    },
-    {
-      "id": "49a2527c7ff283e2",
-      "title": "NVIDIA open-sources nano-code2video AI agent, which can turn code into editable 3D scenes - WEEX",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRVV5VEZyNDZlalNmaEJHOEw3dFdUclQzVmZNZW43U2MtUEl6RlRSMTJESXNuWFI5UmVEWWRoVnVnbzVxSDhYY29PMXhiZnlxQVloc0lHUmtSS2JfNndMbVRPQTFJUVZQd2pGc0pzZFljWXJMTlFjZ0UzLXpTRjY1a3lXd29wMDlUeU9KV1gzWGpoNHRRbE5feGx5WDdoNTRjQkxVSTczYURYNjJQMWtWR2V2MHQ3M05POXEyRWZYN0otMlN0TldOUUJiSHh1UXMwV2YwcGY5eUZueW4yYXNv?oc=5",
-      "source": "Mistral AI discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T07:12:38+00:00",
-      "summary": "NVIDIA open-sources nano-code2video AI agent, which can turn code into editable 3D scenes WEEX",
-      "sourceWeight": 1,
-      "tags": [
-        "agents",
-        "chips"
-      ],
-      "watchlist": [
-        "ADBE",
-        "AMD",
-        "AVGO",
-        "CRM",
-        "GOOGL",
-        "MSFT",
-        "MU",
-        "NOW"
-      ],
-      "signalScore": 76,
-      "angle": "Automation adoption signal; watch enterprise software and workflow platform beneficiaries."
-    },
-    {
-      "id": "c863fdf9af6af3b6",
-      "title": "Post casts Nvidia as both chip supplier and potential AI model rival - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hSHdrMmVhMENsbU9fbFowTjVTbXhTLVZIYXotODBOZ2FlbkpBOEg2TFdfd3pVOFQ3RFgtYUtVTVZDdw?oc=5",
-      "source": "Mistral AI discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T05:05:35+00:00",
-      "summary": "Post casts Nvidia as both chip supplier and potential AI model rival Digg",
-      "sourceWeight": 1,
-      "tags": [
-        "models",
-        "chips"
-      ],
-      "watchlist": [
-        "AMD",
-        "AMZN",
-        "AVGO",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "MU",
-        "NVDA"
-      ],
-      "signalScore": 76,
-      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
-    },
-    {
-      "id": "870f750c64fd2c96",
-      "title": "TechCrunch Dubs 2026 the Year of 'AI Pace-Quitting' as 16+ Safety Researchers Exit OpenAI, Anthropic and DeepMind - AI Weekly",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWS1ST1ZrNDRfeHVOX1JaNEdCd0RiUTIyakpIaUdBV0R5cjdOSVMwNTE3UnR6Y0J1WkEwX2NNR0MxMElsM3N1cEE2VjdUNmlvNVhfVEJRV1NZS2NrZ0ctcmdvY0wtcjlmV285U0JiNGowYTZ3dGFTanZsR29pSDZya1BqZDNaY21QV012MWRaeVNwSklNNVdTOUxqMlF3YlJDX1pKZE1aNVRBQQ?oc=5",
-      "source": "Google DeepMind discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-26T04:59:59+00:00",
-      "summary": "TechCrunch Dubs 2026 the Year of 'AI Pace-Quitting' as 16+ Safety Researchers Exit OpenAI, Anthropic and DeepMind AI Weekly",
-      "sourceWeight": 1,
-      "tags": [
-        "security",
-        "research"
-      ],
-      "watchlist": [
-        "CRWD",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NET",
-        "NVDA",
-        "PANW",
-        "ZS"
-      ],
-      "signalScore": 76,
-      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
-    },
-    {
-      "id": "d7b720f5b336039f",
-      "title": "Anthropic accused of ‘cyber dictatorship’ as Chinese firms join global backlash over book destruction, AI research curbs - Global Times",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LZlREWlFsdnN5TlRHUVNaVUxNRGlkQ1JodC1nNGlESFZNNVlCdHJFM0pEWmUweHpjZ1JINlBsVG5jMkJQMWRnZ2hjbEtpakczWHVzcm9XSnpsaXpRZHdyR1lB?oc=5",
-      "source": "Anthropic discovery",
-      "sourceGroup": "Web discovery",
-      "publishedAt": "2026-12-27T13:48:00+00:00",
-      "summary": "Anthropic accused of ‘cyber dictatorship’ as Chinese firms join global backlash over book destruction, AI research curbs Global Times",
-      "sourceWeight": 1,
-      "tags": [
-        "security",
-        "research"
-      ],
-      "watchlist": [
-        "CRWD",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NET",
-        "NVDA",
         "PANW",
         "ZS"
       ],
       "signalScore": 75,
-      "angle": "AI risk/security signal; watch cybersecurity demand and governance tooling."
+      "angle": "Model capability signal; watch platform distribution, developer adoption, and monetization."
     }
   ],
   "failedSources": [
     {
       "source": "Meta AI",
       "url": "https://ai.meta.com/blog/rss/",
-      "error": "not well-formed (invalid token): line 1, column 35016"
+      "error": "not well-formed (invalid token): line 1, column 34953"
     },
     {
       "source": "Microsoft AI Blog",
@@ -2135,7 +2117,7 @@
     {
       "source": "Azure AI",
       "url": "https://techcommunity.microsoft.com/t5/azure-ai-services-blog/bg-p/AzureAIBlog/rss",
-      "error": "not well-formed (invalid token): line 13, column 71"
+      "error": "not well-formed (invalid token): line 13, column 73"
     },
     {
       "source": "Stanford HAI",
